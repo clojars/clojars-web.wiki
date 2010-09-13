@@ -2,11 +2,11 @@ Clojars uses "SSH":http://en.wikipedia.org/wiki/Secure_Shell for authenticating 
 
 h2. Creating a key
 
-First check whether you already have one, usually it will be located in <code>~/.ssh/</code> and called <code>id_rsa.pub</code>, <code>id_dsa.pub</code> or <code>identity.pub</code>. It's perfectly safe to give the same public key to multiple websites or servers (that's why it's called __public__).
+First check whether you already have one, usually it will be located in <code>~/.ssh/</code> and named <code>id_rsa.pub</code>, <code>id_dsa.pub</code> or <code>identity.pub</code>. It's perfectly safe to give the same public key to multiple websites or servers (that's why it's called __public__).
 
 h3. Unix-like systems
 
-On most unix systems, SSH is already installed and you can use the <code>ssh-keygen</code> tool to create one.  Simply type
+On most unix systems, SSH is already installed and you can use the __ssh-keygen__ tool to create one.  Simply type
 
 <code>ssh-keygen -t rsa</code>
 
