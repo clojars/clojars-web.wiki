@@ -1,7 +1,9 @@
-__Pushing__ is the process of uploading a jar to the Clojars repository so that others can use it. Clojars simply uses the scp (secure copy) protocol for authentication and file transfer.  First "setup your SSH key":ssh-keys and then you can simply do:
+__Pushing__ is the process of uploading a jar to the Clojars repository so that others can use it. Clojars simply uses the scp (secure copy) protocol for authentication and file transfer.  First "setup your SSH key":ssh-keys.  Then generate a Maven-compatible POM file using your build tool and scp the pom and your jar to <code>clojars@clojars.org:</code>.
 
 bc. lein pom
- scp pom.xml myjar-1.0.jar clojars@clojars.org:
+scp pom.xml myjar-1.0.jar clojars@clojars.org:
+
+See [[groups]] for how choose a groupId for your project and allow other project members to push jars for your project.
 
 **Note:** You shouldn't change the username to your own username, just leave it as __clojars__. Clojars will also expect the jar file to be called <code>artifactId-version.jar</code> or <code>artifactId.jar</code>.
 
