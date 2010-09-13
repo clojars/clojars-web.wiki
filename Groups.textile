@@ -1,0 +1,25 @@
+Every jar uploaded to Clojars.org belongs to a _group_, which corresponds to the Maven groupId. Groups act as a namespacing mechanism so that multiple users can upload different forks of a project. They are also used as a simple access-control mechanism: only users that are members of the group can push jars to it.
+
+h2. Canonical group
+
+A canonical group is for the main, official version of a project.  The group name is simply the same as the project or jar name.  In Leingingen you can simply specify the project name <code>foobar</code> as a shorthand for canonical version of a project <code>foobar/foobar</code>.
+
+h2. Personal groups
+
+Each user automatically gets their own group named <code>org.clojars.username</code>. Personal groups are designed to hold things like throwaway alpha versions and forks of other projects.
+
+h2. Creating a group
+
+Groups are created automatically when you push a jar to the repository. Simply specify the name you would like in your Leiningen project.clj:
+
+<pre>
+(defproject mygroup/myproject "1.0"
+  ...)
+</pre>
+
+or as the groupId in your Maven pom.xml:
+<pre>&lt;project&gt;
+    &lt;groupId&gt;mygroup&lt;/groupId&gt;
+    &lt;artifactId&gt;myproject&lt;/artifactId&gt;
+    &lt;version&gt;1.0&lt;/version&gt;
+&lt;/project&gt;</pre>
