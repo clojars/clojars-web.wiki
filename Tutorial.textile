@@ -18,7 +18,7 @@ bc.  lein deps
 
 Now you can fire up your editor of choice and start working on the library.  I use Emacs so hit M-x swank-clojure-project and select the too-hot project directory so that SLIME adds the jars in lib directory to the classpath.
 
-As an Australian if I complain to an American friend about how it's 40 degrees outside and way **too hot** they're often confused.  So our example library is going to be a Celsius to Fahrenheit converter.  Create a file <code>too-hot/src/too_hot.clj</code>:
+As an Australian if I complain to an American friend about how it's 40 degrees outside and way they usually just give me a puzzled look.  So our example library is going to be a Celsius to Fahrenheit converter.  Create a file <code>too-hot/src/too_hot.clj</code>:
 
 <script src="http://gist.github.com/238648.js?file=too_hot.clj"></script>
 
