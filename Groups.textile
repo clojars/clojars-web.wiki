@@ -20,11 +20,11 @@ Groups are created automatically when you "push":pushing a jar to the repository
 </pre>
 
 or as the groupId in your Maven pom.xml:
-<pre><code>&lt;project&gt;
-    &lt;groupId&gt;mygroup&lt;/groupId&gt;
-    &lt;artifactId&gt;myproject&lt;/artifactId&gt;
-    &lt;version&gt;1.0&lt;/version&gt;
-&lt;/project&gt;</code></pre>
+<pre><code><project>
+    <groupId>mygroup</groupId>
+    <artifactId>myproject</artifactId>
+    <version>1.0</version>
+</project></code></pre>
 
 You can't create a group with the same name as an existing group or user.
 
