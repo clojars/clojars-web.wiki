@@ -1,4 +1,4 @@
-Every jar uploaded to Clojars.org belongs to a _group_, which corresponds to the Maven groupId. Groups act as a namespacing mechanism so that multiple users can upload different forks of a project. They are also used as a simple access-control mechanism: only users that are members of the group can push jars to it.
+Every jar uploaded to Clojars.org belongs to a _group_, which corresponds to the Maven groupId. Groups act as a namespacing mechanism so that multiple users can upload different forks of a project. They are also used as a simple access-control mechanism: only users that are members of a group can push jars to it.
 
 By convention the Maven community uses a reversed domain name (like __org.apache.maven__) as the group name for a project to ensure uniqueness.  For Clojars we think this is overkill, but you're welcome to use a group name like that if you prefer.
 
