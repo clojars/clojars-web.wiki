@@ -28,4 +28,4 @@ You can't create a group with the same name as existing group or user.
 
 h2. Adding members to a group
 
-You can add a member to a group by clicking the group's name on your dashboard and selecting "add new member" at the end of the member lists.
+You can add a member to a group by clicking the group's name on your dashboard and selecting "add new member" at the end of the member lists. Enter the person's username.
