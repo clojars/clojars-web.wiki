@@ -1,0 +1,16 @@
+**Pushing** is the process of uploading a jar to the Clojars repository so that others can use it. Clojars simply uses the scp (secure copy) protocol for authentication and file transfer.  This means that pushing a file is as simple as
+
+<code>scp pom.xml myjar-1.0.jar clojars@clojars.org:</code>
+
+**Note:** You shouldn't change the username to your own username, just leave it as __clojars__. Clojars will expect the jar file to be called <code>artifactId-version.jar</code> or <code>artifactId.jar</code>.
+
+h2. Could it be even simpler?
+
+If you use "Leiningen":http://github.com/technomancy/leiningen as your build tool you can add the "lein-clojars":http://github.com/ato/lein-clojars plugin to your project's __dev-dependencies__:
+
+<pre>(defproject myproject "1.0"
+  :dev-dependencies [[lein-clojars "0.5.0-SNAPSHOT"]])</pre>
+
+Then you can simply deploy by typing:
+
+<code>lein push</code>
