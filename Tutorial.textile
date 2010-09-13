@@ -49,8 +49,7 @@ Now try pushing again:
 
 bc. lein push
 
-If you're having trouble with the lein-clojars plugin you can also
-push manually just with scp:
+Note that if you're having trouble with the lein-clojars plugin you can also push manually just with scp:
 
 bc. lein pom
 scp pom.xml too-hot.jar clojars@clojars.org:
