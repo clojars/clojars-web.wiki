@@ -24,8 +24,7 @@ or as the groupId in your Maven pom.xml:
     <groupId>mygroup</groupId>
     <artifactId>myproject</artifactId>
     <version>1.0</version>
-</project> 
-.
+</project >
 </code></pre>
 
 You can't create a group with the same name as an existing group or user.
