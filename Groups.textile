@@ -1,5 +1,7 @@
 Every jar uploaded to Clojars.org belongs to a _group_, which corresponds to the Maven groupId. Groups act as a namespacing mechanism so that multiple users can upload different forks of a project. They are also used as a simple access-control mechanism: only users that are members of the group can push jars to it.
 
+By convention the Maven community uses a reversed domain name (like __org.apache.maven__) as the group name for a project.
+
 h2. Canonical group
 
 A canonical group is for the main, official version of a project.  The group name is simply the same as the project or jar name.  In Leingingen you can simply specify the project name <code>foobar</code> as a shorthand for canonical version of a project <code>foobar/foobar</code>.
