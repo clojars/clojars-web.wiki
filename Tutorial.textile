@@ -8,11 +8,11 @@ Now lets create a new directory for our library.  The library is going to be cal
 
 bc. mkdir -p too-hot/src
 
-Next create a file called <code>too-hot/project.clj</code> using your text editor and paste in:
+Next create a Leiningen project file called <code>too-hot/project.clj</code> using your text editor.  This is where we specify the name and version of our project and list its dependencies.
 
 <script src="http://gist.github.com/238648.js?file=project.clj"></script>
 
-This says that we want to use the latest version of Clojure and the lein-clojars Leiningen plugin.  Now ask Leiningen to fetch the dependencies for you, and put them in the project's lib directory:
+This says that we want to use the latest version of Clojure and the lein-clojars plugin.  Now ask Leiningen to fetch the dependencies for you, and put them in the project's lib directory:
 
 bc.  lein deps
 
