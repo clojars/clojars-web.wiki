@@ -5,7 +5,7 @@ wget http://github.com/technomancy/leiningen/raw/master/bin/lein
 chmod +x lein
 ./lein self-install
 
-Now lets create a new directory for our library.  The library is going to be called <code>too-hot</code> so lets create a directory for it.
+Our example library is going to be called <code>too-hot</code> so lets create a directory for it.
 
 bc. mkdir -p too-hot/src
 
