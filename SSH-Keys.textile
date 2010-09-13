@@ -1,0 +1,25 @@
+Clojars uses "SSH":http://en.wikipedia.org/wiki/Secure_Shell for authenticating and file transfer when [[pushing]] jars. Before you can upload your jars you'll to need to paste an SSH public key into your profile.
+
+h2. Creating a key
+
+First check whether you already have one, usually it will be located in <code>~/.ssh/</code> and called <code>id_rsa.pub</code>, <code>id_dsa.pub</code> or <code>identity.pub</code>. It's perfectly safe to give the same public key to multiple websites or servers (that's why it's called __public__).
+
+h3. Unix-like systems
+
+On most unix systems, SSH is already installed and you can use the <code>ssh-keygen</code> tool to create one.  Simply type
+
+<code>ssh-keygen -t rsa</code>
+
+You can optionally put a passphrase on the key that must be typed when using it. If you're the only one with access to your computer, for Clojars it's probably reasonable to use a blank passphrase.
+
+h3. Windows
+
+Windows unfortunately doesn't come with SSH, but you can use the excellent "PuTTY":http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html implementation.  You'll need __puttygen.exe__ to generate keys and __pscp.exe__ for pushing jars.
+
+h3. Leiningen
+
+The "lein-clojars":http://github.com/ato/lein-clojars plugin for Leiningen includes a simple key-generator you can use if you don't have <code>ssh-keygen</code> or <code>putygen.exe</code> installed.  Once you've added lein-clojars to your project simply type:
+
+<code>lein keygen</code>
+
+The generated key will be placed in <code>~/.leiningen/id_rsa.pub</code>.
