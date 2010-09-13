@@ -18,7 +18,7 @@ Windows unfortunately doesn't come with SSH, but you can use the excellent "PuTT
 
 h3. Leiningen
 
-The "lein-clojars":http://github.com/ato/lein-clojars plugin for Leiningen includes a simple key-generator you can use if you don't have <code>ssh-keygen</code> or <code>putygen.exe</code> installed.  Once you've added lein-clojars to your project simply type:
+The "lein-clojars":http://github.com/ato/lein-clojars plugin for Leiningen includes a simple key-generator you can use if you don't have __ssh-keygen__ or __putygen.exe__ installed.  Once you've added __lein-clojars__ to your project's dev-dependencies simply type:
 
 <code>lein keygen</code>
 
