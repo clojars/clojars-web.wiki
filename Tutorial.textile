@@ -1,0 +1,56 @@
+Hi!  Today I'll walk you through creating and building a simple library with Leiningen and pushing it to Clojars.org.  First up, install Leiningen using:
+
+bc. wget http://github.com/technomancy/leiningen/raw/master/bin/lein
+chmod +x lein
+./lein self-install
+
+Now lets create a new directory for our library.  The library is going to be called <code>too-hot</code> so lets create a directory for it.
+
+bc. mkdir -p too-hot/src
+
+Next create a file called <code>too-hot/project.clj</code> using your text editor and paste in:
+
+<script src="http://gist.github.com/238648.js?file=project.clj"></script>
+
+This says that we want to use the latest version of Clojure and the lein-clojars Leiningen plugin.  Now ask Leiningen to fetch the dependencies for you, and put them in the project's lib directory:
+
+bc.  lein deps
+
+Now you can fire up your editor of choice and start working on the library.  I use Emacs so hit M-x swank-clojure-project and select the too-hot project directory so that SLIME adds the jars in lib directory to the classpath.
+
+As an Australian if I complain to an American friend about how it's 40 degrees outside and way **too hot** they're often confused.  So our example library is going to be a Celsius to Fahrenheit converter.  Create a file <code>too-hot/src/too_hot.clj</code>:
+
+<script src="http://gist.github.com/238648.js?file=too-hot.clj"></script>
+
+Compile the file with C-c C-k in Emacs and check that it works in the REPL:
+
+bc. user> (fahrenheit 40)
+104
+user> (celsius 104)
+40
+
+Beaut, we're finished.  So lets now push the library to the Clojars repository so that other people can use it.
+
+If you haven't already, create an SSH public key and paste it into your Clojars profile.  You can create a key using <code>ssh-keygen -t rsa</code> (or <code>lein keygen</code> from your project directory).  Now you should be able to push your project:
+
+bc. lein push
+
+Whoops, what happened?
+
+bc. Error: transaction rolled back: You don't have access to the too-hot group.
+
+Here you see Clojars' groups in action.  When you push a jar a group is automatically created with you as it's sole member.  You can add members by goind to the group under "Your groups" on your dashboard and filling in a username to add.
+
+If you want to push your own version of somebody else's jar you'll have to put it under your group, to show it's your version not the official one.  To do this, just qualify the project name by putting <code>org.clojars.username/</code> in front of it in your project.clj.  So for example, if your Clojars username is <code>ato</code> put:
+
+<script src="http://gist.github.com/238648.js?file=fixed-project.clj"></script>
+
+Now try pushing again:
+
+bc. lein push
+
+If you're having trouble with the lein-clojars plugin you can also
+push manually just with scp:
+
+bc. lein pom
+scp pom.xml too-hot.jar clojars@clojars.org:
