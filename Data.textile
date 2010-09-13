@@ -2,7 +2,7 @@ Clojars provides a couple of data feeds which you might find useful.
 
 h2. List of POM files
 
-http://clojars.org/repo/all-poms.txt
+"http://clojars.org/repo/all-poms.txt":http://clojars.org/repo/all-poms.txt
 http://clojars.org/repo/all-poms.txt.gz
 
 It looks like this:
