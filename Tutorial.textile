@@ -1,6 +1,7 @@
-Hi!  Today I'll walk you through creating and building a simple library with Leiningen and pushing it to Clojars.org.  First up, install Leiningen using:
+Hi!  Today I'll walk you through creating and building a simple library with Leiningen and pushing it to Clojars.org.  First up, install Leiningen:
 
-bc. wget http://github.com/technomancy/leiningen/raw/master/bin/lein
+bc. cd ~/bin
+wget http://github.com/technomancy/leiningen/raw/master/bin/lein
 chmod +x lein
 ./lein self-install
 
