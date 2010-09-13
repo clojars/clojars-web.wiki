@@ -13,7 +13,9 @@ Next create a Leiningen project file called <code>too-hot/project.clj</code> usi
 
 <script src="http://gist.github.com/238648.js?file=project.clj"></script>
 
-This says that we want to use the latest version of Clojure and the lein-clojars plugin.  Now ask Leiningen to fetch the dependencies for you, and put them in the project's lib directory:
+This says that we want to use the latest version of Clojure and the lein-clojars plugin.  If you need more dependencies for your project, try searching "Maven central": http://mvnrepository.com/ for Java libs and "Clojars":http://clojars.org/ for Clojure libraries, then just add them to your :dependencies list.  The format is <code>[groupId/artifactId "version"]</code> and the groupId is optional if it's the same as the artifactId.
+
+Now ask Leiningen to fetch the dependencies for you, and put them in the project's lib directory:
 
 bc.  lein deps
 
