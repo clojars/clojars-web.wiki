@@ -1,4 +1,4 @@
-__Pushing__ is the process of uploading a jar to the Clojars repository so that others can use it. Clojars simply uses the scp (secure copy) protocol for authentication and file transfer.  Once you've "setup your SSH key":SSH_Keys, pushing a file is as simple as
+__Pushing__ is the process of uploading a jar to the Clojars repository so that others can use it. Clojars simply uses the scp (secure copy) protocol for authentication and file transfer.  Once you've "setup your SSH key":ssh-keys, pushing a file is as simple as
 
 <code>scp pom.xml myjar-1.0.jar clojars@clojars.org:</code>
 
