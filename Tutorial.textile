@@ -20,7 +20,7 @@ Now you can fire up your editor of choice and start working on the library.  I u
 
 As an Australian if I complain to an American friend about how it's 40 degrees outside and way **too hot** they're often confused.  So our example library is going to be a Celsius to Fahrenheit converter.  Create a file <code>too-hot/src/too_hot.clj</code>:
 
-<script src="http://gist.github.com/238648.js?file=too-hot.clj"></script>
+<script src="http://gist.github.com/238648.js?file=too_hot.clj"></script>
 
 Compile the file with C-c C-k in Emacs and check that it works in the REPL:
 
