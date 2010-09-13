@@ -1,3 +1,3 @@
 Welcome to the "Clojars.org":http://clojars.org wiki. Please browse the topics listed to the right. You might like to start with the [[tutorial]].
 
-If you're still having trouble with something, try asking in #clojure on "irc.freenode.org":http://freenode.net/using_the_network.shtml.
+If you're still having trouble with something, try asking in #leiningen or #clojure on "irc.freenode.org":http://freenode.net/using_the_network.shtml.
