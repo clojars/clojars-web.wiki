@@ -2,7 +2,7 @@
 
 <code>scp pom.xml myjar-1.0.jar clojars@clojars.org:</code>
 
-**Note:** You shouldn't change the username to your own username, just leave it as __clojars__. Clojars will expect the jar file to be called <code>artifactId-version.jar</code> or <code>artifactId.jar</code>.
+**Note:** You shouldn't change the username to your own username, just leave it as __clojars__. Clojars will also expect the jar file to be called <code>artifactId-version.jar</code> or <code>artifactId.jar</code>.
 
 h2. Could it be even simpler?
 
