@@ -10,7 +10,7 @@ Each user automatically gets their own group named <code>org.clojars.username</c
 
 h2. Creating a group
 
-Groups are created automatically when you push a jar to the repository. Simply specify the name you would like in your Leiningen project.clj:
+Groups are created automatically when you "push":pushing a jar to the repository. Simply specify the name you would like in your Leiningen project.clj:
 
 <pre>
 (defproject mygroup/myproject "1.0"
