@@ -20,6 +20,7 @@ Groups are created automatically when you "push":pushing a jar to the repository
 </pre>
 
 or as the groupId in your Maven pom.xml:
+
 bc. <project>
     <groupId>mygroup</groupId>
     <artifactId>myproject</artifactId>
