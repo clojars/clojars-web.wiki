@@ -3,3 +3,62 @@ Clojars needs a minimal "Maven-style":http://maven.apache.org/guides/introductio
 <script src="http://gist.github.com/238648.js?file=pom.xml"></script>
 
 While POMs are the standard way of describing Java libraries, they unfortunately have a very verbose syntax. Check out the [[tutorial]] for an easy way to generate POMs for Clojure libraries using Leiningen.
+
+If you need to add a non-clojure jar you can create a POM file by hand. Something like that:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.clojars.YOUR-CLOJARS-USERNAME-HERE</groupId>
+  <artifactId>JAR-NAME-HERE</artifactId>
+  <version>JAR-VERSION-HERE</version>
+  <name>JAR-NAME-HERE</name>
+  <description>JAR-DESCRIPTION-HERE</description>
+  <repositories>
+    <repository>
+      <id>clojars</id>
+      <url>http://clojars.org/repo/</url>
+    </repository>
+  </repositories>
+</project>
+```
+
+Save as pom.xml and upload that and your jar to Clojars:
+
+```console
+scp pom.xml your-jar.jar clojars@clojars.org:
+```
+
+If your jar have some dependencies you will need to create one POM file to every dependency and push it to Clojars following the same process described above. You will also need to include the dependencies on your first POM. For example, if your jar depends on org.clojars.automata/jl and overtone/jsyntaxpane your POM will be something like that:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.clojars.YOUR-CLOJARS-USERNAME-HERE</groupId>
+  <artifactId>JAR-NAME-HERE</artifactId>
+  <version>JAR-VERSION-HERE</version>
+  <name>JAR-NAME-HERE</name>
+  <description>JAR-DESCRIPTION-HERE</description>
+  <repositories>
+    <repository>
+      <id>clojars</id>
+      <url>http://clojars.org/repo/</url>
+    </repository>
+  </repositories>
+  <dependencies>
+   <dependency>
+    <groupId>org.clojars.automata</groupId>
+    <artifactId>jl</artifactId>
+    <version>1.0.0</version>
+   </dependency>
+   <dependency>
+    <groupId>overtone</groupId>
+    <artifactId>jsyntaxpane</artifactId>
+    <version>0.9.5-b27</version>
+   </dependency>
+ </dependencies>
+</project>
+```
+You can take a look at the Clojars jar page to see what to insert as dependency entry. For example, see the maven section on [[http://clojars.org/overtone/jsyntaxpane]]. It's the same as the dependency entry inserted above.
