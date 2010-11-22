@@ -1,5 +1,11 @@
 Clojars provides a couple of data feeds which you might find useful.
 
+h2. JSON search results
+
+"http://clojars.org/search?q=incanter&format=json":http://clojars.org/search?q=incanter&format=json
+
+Tack &format=json on the end of the normal search URL to get a JSON version of the results.
+
 h2. List of POM files
 
 "http://clojars.org/repo/all-poms.txt":http://clojars.org/repo/all-poms.txt
