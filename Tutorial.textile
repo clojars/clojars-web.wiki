@@ -11,7 +11,9 @@ bc. mkdir -p too-hot/src
 
 Next create a Leiningen project file called <code>too-hot/project.clj</code> using your text editor.  This is where we specify the name and version of our project and list its dependencies.
 
-<script src="http://gist.github.com/238648.js?file=project.clj"></script>
+bc. (defproject too-hot "1.0.0"
+  :description "A very simple Fahrenheit to Celsius converter."
+  :dependencies [[org.clojure/clojure "1.2.0"]])
 
 This says that we want to use the latest version of Clojure and the lein-clojars plugin.  If you need more dependencies for your project, try searching "Maven central": http://mvnrepository.com/ for Java libs and "Clojars":http://clojars.org/ for Clojure libraries, then just add them to your :dependencies list.  The format is:
 
@@ -27,16 +29,28 @@ Now you can fire up your editor of choice and start working on the library.  I u
 
 As an Australian if I complain to an American friend about how it's 40 degrees outside and way they usually just give me a puzzled look.  So our example library is going to be a Celsius to Fahrenheit converter.  Create a file <code>too-hot/src/too_hot.clj</code>:
 
-<script src="http://gist.github.com/238648.js?file=too_hot.clj"></script>
+bc.. (ns too-hot)
+  
+(defn celsius
+  "Converts a temperature in Fahrenheit to Celsius."
+  [f]
+  (* (- f 32) 5/9))
+ 
+(defn fahrenheit
+  "Converts a temperature in Celsius to Fahrenheit."
+  [c]
+  (+ (* c 9/5) 32))
 
-Compile and load the file with <code>C-c C-k</code> in Emacs and check that it works in the REPL:
+p. Compile and load the file with <code>C-c C-k</code> in Emacs and check that it works in the REPL:
 
 bc. user> (fahrenheit 40)
 104
 user> (celsius 104)
 40
 
-Beaut, we're finished.  So lets now push the library to the Clojars repository so that other people can use it.
+Beaut, we're finished.  So lets now push the library to the Clojars repository so that other people can use it.  First install the lein-clojars plugin into Leiningen:
+
+bc. lein plugin install lein-clojars 0.7.0
 
 If you haven't already, create an SSH public key and paste it into your Clojars profile.  You can create a key using <code>ssh-keygen -t rsa</code> (or <code>lein keygen</code> from your project directory).  Now you should be able to push your project:
 
@@ -50,7 +64,9 @@ Here you see Clojars' groups in action.  When you push a jar a group is automati
 
 If you want to push your own version of somebody else's jar you'll have to put it under your group, to show it's your version and not the official one.  To do this, just qualify the project name by putting <code>org.clojars.username/</code> in front of it in your project.clj.  So for example, if your Clojars username is <code>ato</code> change your project.clj to:
 
-<script src="http://gist.github.com/238648.js?file=fixed-project.clj"></script>
+bc. (defproject org.clojars.ato/too-hot "1.0.0"
+  :description "A very simple Fahrenheit to Celsius converter."
+  :dependencies [[org.clojure/clojure "1.2.0"]]) 
 
 Now try pushing again:
 
