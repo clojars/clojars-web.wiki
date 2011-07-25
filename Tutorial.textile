@@ -13,7 +13,7 @@ Next create a Leiningen project file called <code>too-hot/project.clj</code> usi
 
 bc. (defproject too-hot "1.0.0"
   :description "A very simple Fahrenheit to Celsius converter."
-  :dependencies [[org.clojure/clojure "1.2.0"]])
+  :dependencies [ [org.clojure/clojure "1.2.0"] ])
 
 This says that we want to use the latest version of Clojure and the lein-clojars plugin.  If you need more dependencies for your project, try searching "Maven central": http://mvnrepository.com/ for Java libs and "Clojars":http://clojars.org/ for Clojure libraries, then just add them to your :dependencies list.  The format is:
 
@@ -66,7 +66,7 @@ If you want to push your own version of somebody else's jar you'll have to put i
 
 bc. (defproject org.clojars.ato/too-hot "1.0.0"
   :description "A very simple Fahrenheit to Celsius converter."
-  :dependencies [[org.clojure/clojure "1.2.0"]]) 
+  :dependencies [ [org.clojure/clojure "1.2.0"] ]) 
 
 Now try pushing again:
 
