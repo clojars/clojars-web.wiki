@@ -12,7 +12,7 @@ h2. Could it be even simpler?
 If you use "Leiningen":http://github.com/technomancy/leiningen as your build tool you can add the "lein-clojars":http://github.com/ato/lein-clojars plugin to your project's __dev-dependencies__:
 
 <pre>(defproject myproject "1.0"
-  :dev-dependencies [[lein-clojars "0.6.0"]])</pre>
+  :dev-dependencies \[\[lein-clojars "0.6.0"]])</pre>
 
 Then you can simply deploy by typing:
 
