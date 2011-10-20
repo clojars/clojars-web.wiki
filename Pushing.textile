@@ -20,4 +20,4 @@ Then you can simply deploy by typing:
 
 h2. What about cake?
 
-"Cake":http://github.com/flatland/cake has support for releasing to Clojars built in! It's very simple to use. Simply run __cake release__ in your project and follow the prompts!
+"Cake":http://github.com/flatland/cake has support for releasing to Clojars built in! It's very simple to use. Simply run <code>cake release</code> in your project and follow the prompts!
