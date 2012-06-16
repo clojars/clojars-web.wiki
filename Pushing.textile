@@ -21,6 +21,32 @@ bc. lein deploy clojars-https
 
 You might need to "add the StartCom root certifcates":http://www.ailis.de/~k/uploads/scripts/import-startssl.
 
+h2. Maven
+
+Add clojars to the <code>pom.xml</code>:
+
+bc. <distributionManagement>
+    <repository>
+      <id>clojars</id>
+      <name>Clojars repository</name>
+      <url>https://clojars.org/repo</url>
+    </repository>
+  </distributionManagement>
+
+Add authentication info to <code>settings.xml</code>:
+
+bc. <server>
+      <id>clojars</id>
+      <username>username</username>
+      <password>password</password>
+    </server>
+
+Then you can deploy with
+
+bc. mvn deploy
+
+It is possible to have "encrypted credentials":http://maven.apache.org/guides/mini/guide-encryption.html.
+
 h2. SSH
 
 Clojars can use the "scp":http://en.wikipedia.org/wiki/Secure_copy protocol for authentication and file transfer.  First "setup your SSH key":ssh-keys.  Then generate a Maven-compatible [[POM]] file using your favourite build tool or IDE and just scp the POM and your jar to <code>clojars@clojars.org:</code>.
