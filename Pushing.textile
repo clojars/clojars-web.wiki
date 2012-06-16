@@ -1,4 +1,27 @@
-__Pushing__ is the process of uploading a jar to the Clojars repository so that others can use it. Clojars simply uses the "scp":http://en.wikipedia.org/wiki/Secure_copy protocol for authentication and file transfer.  First "setup your SSH key":ssh-keys.  Then generate a Maven-compatible [[POM]] file using your favourite build tool or IDE and just scp the POM and your jar to <code>clojars@clojars.org:</code>.
+__Pushing__ is the process of uploading a jar to the Clojars repository so that others can use it.
+
+h2. leinigen 2.0.0-preview6
+
+bc. lein deploy clojars
+
+This will prompt you for your username and password.  It is also possible to have them read from an "encrypted file":https://github.com/technomancy/leiningen/blob/master/doc/DEPLOY.md#authentication.
+
+h2. leiningen 1.x
+
+Add a deploy-repository for clojars to <code>~/.lein/init.clj</code>:
+
+bc. (def settings
+  {:deploy-repositories {"clojars-https" {:url "https://clojars.org/repo"
+                                          :username "username"
+                                          :password "password"}}})
+
+Then you can deploy with
+
+bc. lein deploy clojars-https
+
+h2. SSH
+
+Clojars can use the "scp":http://en.wikipedia.org/wiki/Secure_copy protocol for authentication and file transfer.  First "setup your SSH key":ssh-keys.  Then generate a Maven-compatible [[POM]] file using your favourite build tool or IDE and just scp the POM and your jar to <code>clojars@clojars.org:</code>.
 
 bc. lein pom
 scp pom.xml myjar-1.0.jar clojars@clojars.org:
@@ -7,7 +30,7 @@ See [[Groups]] for how choose a groupId for your project and allow other project
 
 **Note:** You shouldn't change the username to your own username, just leave it as __clojars__. Clojars will also expect the jar file to be called <code>artifactId-version.jar</code> or <code>artifactId.jar</code>.
 
-h2. Could it be even simpler?
+h3. Could SSH be even simpler?
 
 If you use "Leiningen":http://github.com/technomancy/leiningen as your build tool you can add the "lein-clojars":http://github.com/ato/lein-clojars plugin to your project's __dev-dependencies__:
 
