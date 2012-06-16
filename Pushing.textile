@@ -32,11 +32,6 @@ See [[Groups]] for how choose a groupId for your project and allow other project
 
 h3. Could SSH be even simpler?
 
-If you use "Leiningen":http://github.com/technomancy/leiningen as your build tool you can add the "lein-clojars":http://github.com/ato/lein-clojars plugin to your project's __dev-dependencies__:
-
-<pre>(defproject myproject "1.0"
-  :dev-dependencies \[\[lein-clojars "0.6.0"]])</pre>
-
-Then you can simply deploy by typing:
+If you use "Leiningen":http://github.com/technomancy/leiningen as your build tool you can use the "lein-clojars":http://github.com/ato/lein-clojars plugin.  Then you can simply deploy by typing:
 
 <code>lein push</code>
