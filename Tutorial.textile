@@ -5,16 +5,16 @@ wget http://github.com/technomancy/leiningen/raw/stable/bin/lein
 chmod +x lein
 ./lein self-install
 
-Our example library is going to be called <code>too-hot</code> so lets create a directory for it.
+Our example library is going to be called <code>too-hot</code> so lets create a project skeleton for it.
 
-bc. mkdir -p too-hot/src
+bc. lein new too-hot
 
-Next create a Leiningen project file called <code>too-hot/project.clj</code> using your text editor.  This is where we specify the name and version of our project and list its dependencies.
+Next open the Leiningen project file at <code>too-hot/project.clj</code> using your text editor.  This is where we specify the name and version of our project and list its dependencies.
 
 bc. (defproject too-hot "1.0.0"
   :description "A very simple Fahrenheit to Celsius converter."
   :url "http://github.com/kelvin/too-hot"
-  :dependencies [ [org.clojure/clojure "1.2.0"] ])
+  :dependencies [ [org.clojure/clojure "1.4.0"] ])
 
 This says that we want to use the latest version of Clojure.  If you need more dependencies for your project, try searching "Maven central": http://mvnrepository.com/ for Java libs and "Clojars":http://clojars.org/ for Clojure libraries, then just add them to your :dependencies list.  The format is:
 
@@ -22,15 +22,11 @@ bc. [groupId/artifactId "version"]
 
 Note that the groupId is optional if it's the same as the artifactId.
 
-Now ask Leiningen to fetch the dependencies for you, and put them in the project's lib directory:
+Now you can fire up your editor of choice and start working on the library.  I use Emacs with "swank-clojure":https://github.com/technomancy/swank-clojure installed. Use <code>C-x C-f</code> and open <code>too-hot/src/too_hot/core.clj</code>.  Then use <code>M-x clojure-jack-in</code> to start a slime repl with the correct classpath.
 
-bc.  lein deps
+As an Australian if I complain to an American friend about how it's 40 degrees outside and way they usually just give me a puzzled look.  So our example library is going to be a Celsius to Fahrenheit converter.  Change <code>too-hot/src/too_hot/core.clj</code>:
 
-Now you can fire up your editor of choice and start working on the library.  I use Emacs so hit <code>M-x swank-clojure-project</code> and select the too-hot project directory so that SLIME adds the jars in lib directory to the classpath.
-
-As an Australian if I complain to an American friend about how it's 40 degrees outside and way they usually just give me a puzzled look.  So our example library is going to be a Celsius to Fahrenheit converter.  Create a file <code>too-hot/src/too_hot.clj</code>:
-
-bc.. (ns too-hot)
+bc.. (ns too-hot.core)
   
 (defn celsius
   "Converts a temperature in Fahrenheit to Celsius."
@@ -44,36 +40,41 @@ bc.. (ns too-hot)
 
 p. Compile and load the file with <code>C-c C-k</code> in Emacs and check that it works in the REPL:
 
-bc. user> (fahrenheit 40)
-104
-user> (celsius 104)
-40
+bc. user> (too-hot.core/fahrenheit 40)
+104N
+user> (too-hot.core/celsius 104)
+40N
 
-Beaut, we're finished.  So lets now push the library to the Clojars repository so that other people can use it.  First install the lein-clojars plugin into Leiningen:
+Beaut, we're finished.  So lets now push the library to the Clojars repository so that other people can use it. Open <code>too-hot/project.clj</code>:
 
-bc. lein plugin install lein-clojars 0.7.0
+bc.   (defproject too-hot "1.0.0"
+  :description "A very simple Fahrenheit to Celsius converter."
+  :url "http://github.com/kelvin/too-hot"
+  :dependencies [ [org.clojure/clojure "1.4.0"] ]
+  :deploy-repositories {"clojars-https" {:url "https://clojars.org/repo"
+                                         :username "username"
+                                         :password "password"}})
 
-If you haven't already, create an SSH public key and paste it into your Clojars profile.  You can create a key using <code>ssh-keygen -t rsa</code> (or <code>lein keygen</code> from your project directory).  Now you should be able to push your project:
+Then run
 
-bc. lein push
+bc. lein deploy clojars-https
 
 Whoops, what happened?
 
-bc. Error: transaction rolled back: You don't have access to the too-hot group.
+bc. Error deploying artifact 'too-hot:too-hot:jar': Error deploying artifact: Failed to transfer file: https://clojars.org/repo/too-hot/too-hot/1.0.0/too-hot-1.0.0.jar. Return code is: 401
 
 Here you see Clojars' groups in action.  When you push a jar a group is automatically created with you as its sole member.  You can add members by going to the group under "Your groups" on your dashboard and filling in a username to add. In this case I own the official <code>too-hot</code> group so you are unable to push to it.
 
 If you want to push your own version of somebody else's jar you'll have to put it under your group, to show it's your version and not the official one.  To do this, just qualify the project name by putting <code>org.clojars.username/</code> in front of it in your project.clj.  So for example, if your Clojars username is <code>ato</code> change your project.clj to:
 
-bc. (defproject org.clojars.ato/too-hot "1.0.0"
+bc. (defproject org.clojure.ato/too-hot "1.0.0"
   :description "A very simple Fahrenheit to Celsius converter."
-  :dependencies [ [org.clojure/clojure "1.2.0"] ]) 
+  :url "http://github.com/kelvin/too-hot"
+  :dependencies [ [org.clojure/clojure "1.4.0"] ]
+  :deploy-repositories {"clojars-https" {:url "https://clojars.org/repo"
+                                         :username "ato"
+                                         :password "password"}})
 
 Now try pushing again:
 
-bc. lein push
-
-Note that if you're having trouble with the lein-clojars plugin you can also push manually just with scp:
-
-bc. lein pom
-scp pom.xml too-hot.jar clojars@clojars.org:
+bc. lein deploy clojars-https
