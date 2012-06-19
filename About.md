@@ -1,6 +1,6 @@
 Clojars is a community maintained repository for open source Clojure libraries.
 
-Our goal is to encourage authors to make their projects available in a fashion that [automation tools](http://leiningen.org/) can use by making it convenient enough that it's almost more work not to. :-)
+Our goal is to encourage authors to make their projects available for [automation tools](http://leiningen.org/) to use, by making it convenient enough that it's almost more work not to. :-)
 
 ## FAQ
 ### Who looks after it?
