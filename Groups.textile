@@ -1,6 +1,6 @@
 Every jar uploaded to Clojars.org belongs to a _group_, which corresponds to the Maven groupId. Groups act as a namespacing mechanism so that multiple users can upload different forks of a project. They are also used as a simple access-control mechanism: only users that are members of a group can push jars to it.  A new group is created automatically the first time someone pushes a jar to it.
 
-By convention the Maven community uses a reversed domain name (like __org.apache.maven__) as the group name for a project to ensure uniqueness.  For Clojars we think this just causes more problems and confusion than it solves.
+By convention the Maven community uses a reversed domain name (like __org.apache.maven__) as the group name for a project to ensure uniqueness.  For Clojars we think this just causes more problems and confusion than it solves.  Instead we encourage you to pick unique, creative names for you projects.  Note that you *can* follow the Maven convention if you really want to or need to for interoperability, we wont stop you.
 
 h2. Canonical group
 
@@ -8,7 +8,7 @@ A canonical group is for the main, official version of a project.  The group nam
 
 h2. Personal groups
 
-Each user automatically gets their own group named <code>org.clojars.username</code>. Personal groups are designed to hold things like throwaway alpha versions and forks of other projects.
+Each user automatically gets their own group named <code>org.clojars.username</code>. Personal groups are designed to hold things like throwaway alpha versions and forks of other projects.  They're long and ugly on purpose to encourage official releases to use canonical groups.
 
 h2. Creating a group
 
