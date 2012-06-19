@@ -23,7 +23,7 @@ Not at all.  Clojars can be used with any tools that support the de facto standa
 
 Leiningen can be used with any Maven 2 style repository including Central and private repositories.  See the [Leiningen deploy guide](https://github.com/technomancy/leiningen/blob/preview/doc/DEPLOY.md).
 
-There is a strong collaboration between [Leiningen](http://leiningen.org/) and Clojars projects and they were born at the same time but they're intentionally complementary not coupled.
+There is a strong collaboration between the [Leiningen](http://leiningen.org/) and Clojars projects and they were born at the same time but they're intentionally complementary not coupled.
 
 ### How does Clojars compare to [Central](http://www.sonatype.org/central)?
 
@@ -37,7 +37,7 @@ If you find the process of releasing to Central confusing and onerous, Clojars m
 
 Policy differences from Central's:
 
-* We disagree with [Central's naming recommendations](https://docs.sonatype.org/display/Repository/Choosing+your+Coordinates).  See [[Groups]] for the ours.
+* We disagree with [Central's naming recommendations](https://docs.sonatype.org/display/Repository/Choosing+your+Coordinates).  See [[Groups]] for ours.
 * We don't currently [enforce jar signing or metadata requirements](https://docs.sonatype.org/display/Repository/Central+Sync+Requirements), but a future separate Clojars "releases" repository [might](https://groups.google.com/group/clojars-maintainers/browse_thread/thread/77c1cd77e478bb0f) to some extent.
 * We don't perform manual policing or curation of the repository as we don't want to take on the role of a central authority.  We believe it's your responsibility to decide which projects you trust.  We would like to see a future with tools that make decentralized trust models more workable and convenient.
 
