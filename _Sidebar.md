@@ -1,5 +1,6 @@
 ## Clojars help topics
-* [[Data]] (API)
+* [[About]] (and FAQ)
+* [[Data]] (and API)
 * [[Groups]]
 * [[POM]]
 * [[Pushing]]
