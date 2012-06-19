@@ -17,6 +17,14 @@ The caretakers of the clojars.org server are currently:
 
 Certainly! [Some people do](http://conjars.org/).  If it's publicly accessible please be sure to change the about text, logo, site name and contact link though to prevent confusion.  You might also like to look at [Nexus](http://www.sonatype.org/nexus) or [Archiva](https://archiva.apache.org/).
 
+### Do I have to use Leiningen with Clojars and Clojars with Leiningen?
+
+Not at all.  Clojars can be used with any tools that support the de facto standard [Maven 2 repository layout](http://docs.codehaus.org/display/MAVEN/Repository+Layout+-+Final).
+
+Leiningen can be used with any Maven 2 style repository including Central and private repositories.  See the [Leiningen deploy guide](https://github.com/technomancy/leiningen/blob/preview/doc/DEPLOY.md).
+
+There is a strong collaboration between [Leiningen](http://leiningen.org/) and Clojars projects and they were born at the same time but they're intentionally complementary not coupled.
+
 ### How does Clojars compare to [Central](http://www.sonatype.org/central)?
 
 Central targets the broader JVM ecosystem and is stewarded by [Sonatype](http://sonatype.com/). It aggregates the repositories of large projects like Apache and Codehaus and Sonatype's OSSRH for smaller projects.  Central has [stricter quality standards](https://docs.sonatype.org/display/Repository/Central+Sync+Requirements) and a manual approval process. Central has a lot more infrastructure and resources.
@@ -27,8 +35,14 @@ Clojars is not designed to replace or compete with Central.  I'd encourage compa
 
 If you find the process of releasing to Central confusing and onerous, Clojars may be more to your taste.
 
+Policy differences from Central's:
+
+* We disagree with [Central's naming recommendations](https://docs.sonatype.org/display/Repository/Choosing+your+Coordinates).  See [[Groups]] for the ours.
+* We don't currently [enforce jar signing or metadata requirements](https://docs.sonatype.org/display/Repository/Central+Sync+Requirements), but a future separate Clojars "releases" repository [might](https://groups.google.com/group/clojars-maintainers/browse_thread/thread/77c1cd77e478bb0f).
+* We don't perform any manual vetting or curation of the repository.  It's your responsibility to decide which projects you trust.  Although we'd like to help you do that.
+
 ### Can I mirror the Clojars repository?
 
 For organisations that want an offline copy of artifacts try using a caching repository proxy like [Nexus](http://www.sonatype.org/nexus) or [Archiva](https://archiva.apache.org/).
 
-If you'd like to contribute a public mirror for low-latency and durability reasons [send me an email](https://github.com/ato).  See also: [[Data]]
+If you'd like to contribute a public mirror for low-latency and durability reasons post to the [clojars-maintainers list](https://groups.google.com/group/clojars-maintainers).  See also: [[Data]]
