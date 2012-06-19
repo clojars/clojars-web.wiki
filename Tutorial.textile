@@ -1,3 +1,5 @@
+bq. **See also:** Leiningen's "tutorial":https://github.com/technomancy/leiningen/blob/master and "deploy guide.":https://github.com/technomancy/leiningen/blob/preview/doc/DEPLOY.md
+
 Hi!  Today I'll walk you through creating and building a simple library with Leiningen and pushing it to Clojars.org.  First up, install Leiningen:
 
 bc. cd ~/bin
