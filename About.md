@@ -38,8 +38,8 @@ If you find the process of releasing to Central confusing and onerous, Clojars m
 Policy differences from Central's:
 
 * We disagree with [Central's naming recommendations](https://docs.sonatype.org/display/Repository/Choosing+your+Coordinates).  See [[Groups]] for the ours.
-* We don't currently [enforce jar signing or metadata requirements](https://docs.sonatype.org/display/Repository/Central+Sync+Requirements), but a future separate Clojars "releases" repository [might](https://groups.google.com/group/clojars-maintainers/browse_thread/thread/77c1cd77e478bb0f).
-* We don't perform any manual vetting or curation of the repository.  It's your responsibility to decide which projects you trust.  Although we'd like to build tools that help you do that.
+* We don't currently [enforce jar signing or metadata requirements](https://docs.sonatype.org/display/Repository/Central+Sync+Requirements), but a future separate Clojars "releases" repository [might](https://groups.google.com/group/clojars-maintainers/browse_thread/thread/77c1cd77e478bb0f) to some extent.
+* We don't perform manual vetting or curation of the repository.  We don't want to take on the role of a central authority and we believe it's your responsibility to decide which projects you trust.  We'd like see a future with tools that make decentralized trust models workable and convenient.
 
 ### Can I mirror the Clojars repository?
 
