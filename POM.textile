@@ -15,6 +15,13 @@ If you need to add a non-clojure jar you can create a POM file by hand. Somethin
   <version>JAR-VERSION-HERE</version>
   <name>JAR-NAME-HERE</name>
   <description>JAR-DESCRIPTION-HERE</description>
+  <licenses>
+    <license>
+      <name>Eclipse Public License 1.0</name>
+      <url>http://opensource.org/licenses/eclipse-1.0.php</url>
+      <distribution>repo</distribution>
+    </license>
+  </licenses>
   <repositories>
     <repository>
       <id>clojars</id>
@@ -41,6 +48,13 @@ If your jar have some dependencies you will need to create one POM file to every
   <version>JAR-VERSION-HERE</version>
   <name>JAR-NAME-HERE</name>
   <description>JAR-DESCRIPTION-HERE</description>
+  <licenses>
+    <license>
+      <name>Eclipse Public License 1.0</name>
+      <url>http://opensource.org/licenses/eclipse-1.0.php</url>
+      <distribution>repo</distribution>
+    </license>
+  </licenses>
   <repositories>
     <repository>
       <id>clojars</id>
