@@ -9,7 +9,7 @@ Clojars is voluntarily maintained by individual community members.  We're not ba
 
 The caretakers of the clojars.org server are currently:
 
-* [Alex Osborne](https://github.com/ato/) aka **ato** (creator)
+* [Alex Osborne](https://github.com/ato/) aka **ato** (owner)
 * [Phil Hagelberg](https://github.com/technomancy) aka **technomancy**
 * [Nelson Morris](https://github.com/xeqi) aka **xeqi**
 
