@@ -1,6 +1,6 @@
 Clojars is a community maintained repository for open source Clojure libraries.
 
-## How does Clojars compare to [Central](http://www.sonatype.org/central)?
+Our goal is to encourage authors to make their projects available in a fashion that [automation tools](http://leiningen.org/) can use by making it convenient enough that it's almost more work not to. :-)
 
 ## Who looks after it?
 
@@ -15,3 +15,19 @@ The caretakers of the clojars.org server are currently:
 ## Can I run my own repository using clojars-web?
 
 Certainly! [Some people do](http://conjars.org/).  If it's publicly accessible please be sure to change the about text, logo, site name and contact link though to prevent confusion.  You might also like to look at [Nexus](http://www.sonatype.org/nexus) or [Archiva](https://archiva.apache.org/).
+
+## How does Clojars compare to [Central](http://www.sonatype.org/central)?
+
+Central targets the broader JVM ecosystem and is stewarded by [Sonatype](http://sonatype.com/). It aggregates the repositories of large projects like Apache and Codehaus and Sonatype's OSSRH for smaller projects.  Central has [stricter quality standards](https://docs.sonatype.org/display/Repository/Central+Sync+Requirements) and a manual approval process. Central has a lot more infrastructure and resources.
+
+Clojars is focused specifically on the Clojure community and is designed to have a low barrier to entry and lightweight, automated procedures.  It is voluntarily supported by individuals.
+
+Clojars is not designed to replace or compete with Central.  I'd encourage companies, larger projects and anyone who wants to target the wider JVM ecosystem to upload to Central not Clojars.  The easiest way to do that is via [Sonatype's OSSRH](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide).
+
+If you find the process of releasing to Central confusing and onerous, please give Clojars a try.
+
+## Can I mirror the Clojars repository?
+
+For organisations that want an offline copy of artifacts try using a caching repository proxy like [Nexus](http://www.sonatype.org/nexus) or [Archiva](https://archiva.apache.org/).
+
+If you'd like to contribute a public mirror for low-latency and durability reasons [send me an email](https://github.com/ato).  See also: [[Data]]
