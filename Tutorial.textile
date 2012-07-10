@@ -3,9 +3,8 @@ bq. **See also:** Leiningen's own "tutorial":https://github.com/technomancy/lein
 Hi!  Today I'll walk you through creating and building a simple library with Leiningen and pushing it to Clojars.org.  First up, install Leiningen:
 
 bc. cd ~/bin
-wget http://github.com/technomancy/leiningen/raw/stable/bin/lein
+wget http://github.com/technomancy/leiningen/raw/preview/bin/lein
 chmod +x lein
-./lein self-install
 
 Our example library is going to be called <code>too-hot</code> so lets create a project skeleton for it.
 
@@ -18,13 +17,13 @@ bc. (defproject too-hot "1.0.0"
   :url "http://github.com/kelvin/too-hot"
   :dependencies [ [org.clojure/clojure "1.4.0"] ])
 
-This says that we want to use the latest version of Clojure.  If you need more dependencies for your project, try searching "Maven central": http://mvnrepository.com/ for Java libs and "Clojars":http://clojars.org/ for Clojure libraries, then just add them to your :dependencies list.  The format is:
+This says that we want to use the latest version of Clojure.  If you need more dependencies for your project, try searching "Maven central":http://search.maven.org/ for Java libs and "Clojars":http://clojars.org/ for Clojure libraries, then just add them to your :dependencies list.  The format is:
 
 bc. [groupId/artifactId "version"]
 
 Note that the groupId is optional if it's the same as the artifactId.
 
-Now you can fire up your editor of choice and start working on the library.  I use Emacs with "swank-clojure":https://github.com/technomancy/swank-clojure installed. Use <code>C-x C-f</code> and open <code>too-hot/src/too_hot/core.clj</code>.  Then use <code>M-x clojure-jack-in</code> to start a slime repl with the correct classpath.
+Now you can fire up your REPL of choice and start working on the library. Unless you have your editor already set up, it's simplest to just start with <kbd>lein repl</kbd>.
 
 As an Australian if I complain to an American friend about how it's 40 degrees outside and way they usually just give me a puzzled look.  So our example library is going to be a Celsius to Fahrenheit converter.  Change <code>too-hot/src/too_hot/core.clj</code>:
 
@@ -40,26 +39,16 @@ bc.. (ns too-hot.core)
   [c]
   (+ (* c 9/5) 32))
 
-p. Compile and load the file with <code>C-c C-k</code> in Emacs and check that it works in the REPL:
+p. Load the file with <kbd>(require 'too-hot.core)</kbd> in the REPL and check that it works:
 
 bc. user> (too-hot.core/fahrenheit 40)
 104N
 user> (too-hot.core/celsius 104)
 40N
 
-Beaut, we're finished.  So lets now push the library to the Clojars repository so that other people can use it. Open <code>too-hot/project.clj</code>:
+Beaut, we're finished.  So lets now push the library to the Clojars repository so that other people can use it. Run
 
-bc.   (defproject too-hot "1.0.0"
-  :description "A very simple Fahrenheit to Celsius converter."
-  :url "http://github.com/kelvin/too-hot"
-  :dependencies [ [org.clojure/clojure "1.4.0"] ]
-  :deploy-repositories {"clojars-https" {:url "https://clojars.org/repo"
-                                         :username "username"
-                                         :password "password"}})
-
-Then run
-
-bc. lein deploy clojars-https
+bc. lein deploy clojars
 
 Whoops, what happened?
 
@@ -72,11 +61,10 @@ If you want to push your own version of somebody else's jar you'll have to put i
 bc. (defproject org.clojure.ato/too-hot "1.0.0"
   :description "A very simple Fahrenheit to Celsius converter."
   :url "http://github.com/kelvin/too-hot"
-  :dependencies [ [org.clojure/clojure "1.4.0"] ]
-  :deploy-repositories {"clojars-https" {:url "https://clojars.org/repo"
-                                         :username "ato"
-                                         :password "password"}})
+  :dependencies [ [org.clojure/clojure "1.4.0"] ])
 
 Now try pushing again:
 
-bc. lein deploy clojars-https
+bc. lein deploy clojars
+
+Older versions of Leiningen (1.x) don't use https for Clojars and won't be able to push directly; see [[pushing]] for instructions on how to force https.
