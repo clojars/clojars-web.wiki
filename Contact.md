@@ -4,7 +4,7 @@ If you'd like to get involved please join the [clojars-maintainers mailing list]
 
 ### Bugs and deletion requests
 
-Please report bugs and jar/group deletion requests using the [issue tracker](https://github.com/ato/clojars-web/issues). If you'd like to a contribute a code change please open a GitHub pull request.
+Please report bugs and jar/group deletion requests (see [FAQ](About)) using the [issue tracker](https://github.com/ato/clojars-web/issues). If you'd like to a contribute a code change please open a GitHub pull request.
 
 ### Server caretakers
 
