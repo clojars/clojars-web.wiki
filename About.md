@@ -7,11 +7,7 @@ Our goal is to encourage authors to make their projects available for [automatio
 
 Clojars is voluntarily maintained by individual community members.  We're not backed by a company and nobody works on it full time.  If you'd like to get involved please join the [clojars-maintainers mailing list](https://groups.google.com/group/clojars-maintainers).  Discussions among maintainers also happen in the #leiningen channel on irc.freenode.org.
 
-The caretakers of the clojars.org server are currently:
-
-* [Alex Osborne](https://github.com/ato/) aka **ato** (owner)
-* [Phil Hagelberg](https://github.com/technomancy) aka **technomancy**
-* [Nelson Morris](https://github.com/xeqi) aka **xeqi**
+See also: [[Contact]]
 
 ### Can I run my own repository using clojars-web?
 
