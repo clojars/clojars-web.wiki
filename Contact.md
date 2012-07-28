@@ -1,17 +1,17 @@
-Clojars is voluntarily maintained by individual community members.
+Clojars is voluntarily maintained by individual community members. We're not backed by a company and nobody works on it full time.
+
+If you'd like to get involved please join the [clojars-maintainers mailing list](https://groups.google.com/group/clojars-maintainers).  Discussions among maintainers also happens in the #leiningen channel on irc.freenode.org.
 
 ### Bugs and deletion requests
 
-Please report bugs and jar/group deletion requests using the [issue tracker](https://github.com/ato/clojars-web/issues). If you'd like to a contribute a code change open a GitHub pull request against this project.
+Please report bugs and jar/group deletion requests using the [issue tracker](https://github.com/ato/clojars-web/issues). If you'd like to a contribute a code change please open a GitHub pull request.
 
-### clojars-maintainers mailing list
+### Server caretakers
 
-For general discussion about the project and its future please join the [clojars-maintainers list](https://groups.google.com/group/clojars-maintainers).
+The caretakers of the clojars.org server are currently:
 
-### IRC
+* [Alex Osborne](https://github.com/ato/) aka **ato** (owner)
+* [Phil Hagelberg](https://github.com/technomancy) aka **technomancy**
+* [Nelson Morris](https://github.com/xeqi) aka **xeqi**
 
-Discussion about Clojars and related tools occurs on the #leiningen channel on irc.freenode.org.
-
-### Private contact
-
-If you need to report something privately you can contact the caretakers of the clojars.org server by emailing contact@clojars.org.
+If you need to contact the caretakers privately you can email contact@clojars.org.
