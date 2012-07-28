@@ -7,7 +7,7 @@ Our goal is to encourage authors to make their projects available for [automatio
 
 Clojars is voluntarily maintained by individual community members.  We're not backed by a company and nobody works on it full time.  If you'd like to get involved please join the [clojars-maintainers mailing list](https://groups.google.com/group/clojars-maintainers).  Discussions among maintainers also happen in the #leiningen channel on irc.freenode.org.
 
-See also: [[Contact]]
+See [[Contact]] for the current caretakers of the clojars.org server.
 
 ### How do I delete a jar?
 
