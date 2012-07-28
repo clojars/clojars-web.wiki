@@ -9,6 +9,14 @@ Clojars is voluntarily maintained by individual community members.  We're not ba
 
 See also: [[Contact]]
 
+### How do I delete a jar?
+
+Deletion of jars is discouraged as you may break other's builds. If you're sure nobody is using your jar or absolutely must remove it [open an issue](https://github.com/ato/clojars-web/issues) against the Clojars GitHub project. If you need it done privately [contact the server caretakers](Contact).
+
+If you just want to mark your project deprecated push a new version with the prefix "DEPRECATED: " in the description in your project.clj or POM.
+
+If you'd like to discuss the policy or implement an alternative mechanism see [issue #9](https://github.com/ato/clojars-web/issues/9).
+
 ### Can I run my own repository using clojars-web?
 
 Certainly! [Some people do](http://conjars.org/).  If it's publicly accessible please be sure to change the about text, logo, site name and contact link though to prevent confusion.  You might also like to look at [Nexus](http://www.sonatype.org/nexus) or [Archiva](https://archiva.apache.org/).
