@@ -14,7 +14,9 @@ You can optionally put a passphrase on the key that must be typed when using it.
 
 h3. Windows
 
-Windows unfortunately doesn't come with SSH, but you can use the excellent "PuTTY":http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html implementation.  You'll need __puttygen.exe__ to generate keys and __pscp.exe__ for pushing jars.
+Windows unfortunately doesn't come with SSH, but you can use the excellent "PuTTY":http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html implementation.  You'll need __puttygen.exe__ to generate keys and __pscp.exe__ for pushing jars. Note that Clojars expects the public key to be "exported":http://the.earth.li/%7Esgtatham/putty/0.58/htmldoc/Chapter8.html#puttygen-conversions in OpenSSH format.
+
+You may find "lein-clojars":http://github.com/ato/lein-clojars or "HTTPS pushing":https://github.com/ato/clojars-web/wiki/Pushing more convenient options on Windows.
 
 h3. Leiningen
 
