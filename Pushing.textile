@@ -19,8 +19,6 @@ Then you can deploy with
 
 bc. lein deploy clojars-https
 
-You might need to "add the StartCom root certifcates":http://www.ailis.de/~k/uploads/scripts/import-startssl.
-
 h2. Maven
 
 Add clojars to the <code>pom.xml</code>:
