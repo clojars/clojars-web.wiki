@@ -10,9 +10,9 @@ If you know what you're looking for, Clojars provides a basic search box.  [Offl
 
 If you don't know what you're looking for we recommend these resources:
 
-* [Clojure Toolbox](http://www.clojure-toolbox.com/) &mdash; A categorised directory of libraries and tools
-* [Clojure Dining Car](http://www.unexpected-vortices.com/clojure/dining-car.html) &mdash; An annotated directory of libraries
-* [ClojureSphere](http://clojuresphere.herokuapp.com/) &mdash; Browse the open-source Clojure ecosystem
+* [Clojure Toolbox](http://www.clojure-toolbox.com/) &mdash; A categorised directory of libraries and tools (manually curated)
+* [Clojure Dining Car](http://www.unexpected-vortices.com/clojure/dining-car.html) &mdash; A categorised and annotated directory of libraries (manually curated)
+* [ClojureSphere](http://clojuresphere.herokuapp.com/) &mdash; Browse the open-source Clojure ecosystem (auto-generated)
 
 ### Who looks after Clojars?
 
