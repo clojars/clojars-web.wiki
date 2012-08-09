@@ -8,11 +8,11 @@ Our goal is to encourage authors to make their projects available for [automatio
 
 If you know what you're looking for, Clojars provides a basic search box.  [Offline search indexes](https://clojars.org/repo/.index/) are also available for searching from tools like Leiningen and Eclipse.
 
-If you don't know what you're looking for we recommend these directories:
+If you don't know what you're looking for we recommend these resources:
 
-* [Clojure Toolbox](http://www.clojure-toolbox.com/)
-* [Clojure Dining Car](http://www.unexpected-vortices.com/clojure/dining-car.html)
-* [ClojureSphere](http://clojuresphere.herokuapp.com/)
+* [Clojure Toolbox](http://www.clojure-toolbox.com/) &mdash; A categorised directory of libraries and tools
+* [Clojure Dining Car](http://www.unexpected-vortices.com/clojure/dining-car.html) &mdash; An annotated directory of libraries
+* [ClojureSphere](http://clojuresphere.herokuapp.com/) &mdash; Browse the open-source Clojure ecosystem
 
 ### Who looks after Clojars?
 
