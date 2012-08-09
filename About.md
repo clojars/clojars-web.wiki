@@ -3,7 +3,18 @@ Clojars is a community maintained repository for open source Clojure libraries.
 Our goal is to encourage authors to make their projects available for [automation tools](http://leiningen.org/) to use, by making it convenient enough that it's almost more work not to. :-)
 
 ## FAQ
-### Who looks after it?
+
+### How do I find libraries?
+
+If you know what you're looking for, Clojars provides a basic search box.  [Offline search indexes](https://clojars.org/repo/.index/) are also available for searching from tools like Leiningen and Eclipse.
+
+If you don't know what you're looking for we recommend these directories:
+
+* [Clojure Toolbox](http://www.clojure-toolbox.com/)
+* [Clojure Dining Car](http://www.unexpected-vortices.com/clojure/dining-car.html)
+* [ClojureSphere](http://clojuresphere.herokuapp.com/)
+
+### Who looks after Clojars?
 
 Clojars is voluntarily maintained by individual community members.  We're not backed by a company and nobody works on it full time.  If you'd like to get involved please join the [clojars-maintainers mailing list](https://groups.google.com/group/clojars-maintainers).  Discussions among maintainers also happen in the #leiningen channel on irc.freenode.org.
 
