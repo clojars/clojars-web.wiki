@@ -6,7 +6,7 @@ Our goal is to encourage authors to make their projects available for [automatio
 
 ### How do I find libraries?
 
-If you know what you're looking for, Clojars provides a basic search box.  [Offline search indexes](https://clojars.org/repo/.index/) are also available for searching from tools like Leiningen and Eclipse.
+If you know the name of the project you're looking for, Clojars provides a basic search box.  [Offline search indexes](https://clojars.org/repo/.index/) are also available for searching from tools like Leiningen and Eclipse.
 
 If you don't know what you're looking for we recommend these resources:
 
