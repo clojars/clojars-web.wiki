@@ -1,3 +1,5 @@
+TODO: create targets for links, finish definitions
+
 <dl>
 <dt><dfn>project (dependency resolution)</dfn>
 <dd class="definition">Identified by a groupId and artifactId pair. Usually one to one with a <tt>project.clj</tt> and a POM file. Not necessarily one to one with a <a href="#repository-(dependency-resolution)">GitHub project</a>.
