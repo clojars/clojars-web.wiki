@@ -17,7 +17,7 @@
 <dd class="synonyms">Synonyms: module (maven)</i>
 
 <dt><dfn>artifact</dfn>
-<dd class="definition">A <a href="#release">release</a> or point in time <a href="#snapshot">snapshot</a> of a <a href="#project">project</a>. Not to be confused with "build artifact".
+<dd class="definition">A <a href="#release">release</a> or point in time <a href="#snapshot">snapshot</a> of a <a href="#project">project</a>. Not to be confused with <a href="#build-artifact">build artifact</a>.
 <dd class="examples">Examples: [ring "1.1.2"], [ring/ring-core "1.1.2"], [com.cemerick/friend "0.0.1"]
 <dd class="vernacular">Vernacular: a push, an upload, a version
 
