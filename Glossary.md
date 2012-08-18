@@ -1,18 +1,19 @@
 <dl>
 <dt><dfn>project</dfn>
-<dd>Identified by a groupId and artifactId pair. Not be confused with "GitHub project".
+<dd>Identified by a groupId and artifactId pair. Usually one to one with <tt>project.clj</tt> or <tt>pom files</tt>. Not necessarily one to one with a "GitHub project".
 <dd><i>Examples: <a href="https://clojars.org/ring">ring</a>, <a href="https://cloajrs.org/ring/ring-core">ring/ring-core</a>, <a href="https://clojars.org/com.cemerick/friend">com.cemerick/friend</a></i>
 <dd><i>Vernacular: jar (imprecise), library</i>
 
 <dt><dfn>metaproject</dfn>
 <dd>A project than depends on tightly related <a href="#subproject">subprojects</a>.  Sometimes has an empty <a href="#jar-file">jar file</a> or no jar file at all, just a <a href="#pom-file">pom file</a>.
-<dd>Examples: <a href="https://clojars.org/ring">ring</a>
-<dd>Synonyms: virtual project
-<dd>Vernacular: metajar
+<dd><i>Examples: <a href="https://clojars.org/ring">ring</a></i>
+<dd><i>Synonyms: virtual project</i>
+<dd><i>Vernacular: metajar</i>
 
 <dt><dfn>subproject</dfn>
 <dd>A type of project that belongs to a larger <a href="#metaproject">metaproject</a>.
-<dd>Examples: `ring/ring-core`, `ring/ring-jetty-adapter`
+<dd><i>Examples: <a href="https://clojars.org/ring-ring-core">ring/ring-core</a>, 
+<a href="https://clojars.org/ring/ring-jetty-adapter">ring/ring-jetty-adapter</a></i>
 
 <dt><dfn>artifact</dfn>
 <dd>A <a href="#release">release</a> or point in time <a href="#snapshot">snapshot</a> of a <a href="#project">project</a>. Not to be confused with "build artifact".
