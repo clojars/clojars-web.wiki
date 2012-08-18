@@ -22,7 +22,7 @@
 <dd>Vernacular: a push, an upload, a version
 
 <dt><dfn>artifact id</dfn>
-<dd>Not to be confused with <a href="#artifact">artifact</a>. A bare project name without a <a href="#group-id">group id</a>.
+<dd>A bare project name without a <a href="#group-id">group id</a>. Not to be confused with <a href="#artifact">artifact</a> or <a href="#build-artifact">build artifact</a>.
 <dd>Examples: <tt>ring-core</tt>, <tt>ring-jetty-adapter</tt>, <tt>friend</tt>
 <dd>Vernacular: jar name
 
@@ -33,6 +33,8 @@
 <dt><dfn>repository (version control)</dfn>
 <dd>TODO
 <dt><dfn>coordinates (dependency resolution)</dfn>
+<dd>TODO
+<dt><dfn>build artifact</dfn>
 <dd>TODO
 </dl>
 
