@@ -31,6 +31,7 @@
 <dd>TODO
 <dt><dfn>repository (version control)</dfn>
 <dd>TODO
-
+<dt><dfn>coordinates (dependency resolution)</dfn>
+<dd>TODO
 </dl>
 
