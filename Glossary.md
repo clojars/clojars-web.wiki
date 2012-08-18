@@ -6,7 +6,7 @@
 <dd class="related">See also: <a href="#metaproject">metaproject</a>, <a href="#subproject">subproject</a></i>
 
 <dt><dfn>metaproject</dfn>
-<dd class="definition">A project that depends on tightly related <a href="#subproject">subprojects</a>.  Sometimes has an empty <a href="#jar-file">jar file</a> or no jar file at all, just a <a href="#pom-file">pom file</a>.
+<dd class="definition">A project that depends on tightly related <a href="#subproject">subprojects</a>.  Sometimes has an empty <a href="#jar-file">jar file</a> or no jar file at all, just a <a href="#pom-file">pom file</a> as a convenient way to pull in multiple dependencies in one go.
 <dd class="examples">Examples: <a href="https://clojars.org/ring">ring</a></i>
 <dd class="synonyms">Synonyms: virtual project, multi-module project (maven), parent project</i>
 <dd class="vernacular">Vernacular: metajar, naked pom</i>
