@@ -2,7 +2,9 @@ TODO: create targets for links, finish definitions
 
 <dl>
 <dt><dfn>project (dependency management)</dfn>
-<dd class="definition">An collection of <a href="http://clojure.org/namespaces">namespaces</a> which together as a whole provide some useful functionality. <a href="https://en.wikipedia.org/wiki/Library_%28computing%29">Libraries</a> and <a href="https://en.wikipedia.org/wiki/Program_%28computing%29">programs</a> are examples of projects. For dependency resolution projects can be identified using a <a href="#group-id">group id</a> and <a href="#artifact-id">artifact id</a> pair of <a href="#coordinates">coordinates</a>. Usually each project has one and only one <tt>project.clj</tt> and/or <tt>pom.xml</tt> file. There is often but not necessarily a one to one relationship between Clojars projects and <a href="#repository-(dependency-resolution)">GitHub project</a>.
+<dd class="definition">An collection of <a href="http://clojure.org/namespaces">namespaces</a> which together as a whole provide some useful functionality. <a href="https://en.wikipedia.org/wiki/Library_%28computing%29">Libraries</a> and <a href="https://en.wikipedia.org/wiki/Program_%28computing%29">programs</a> are examples of projects.
+
+<p>For the purposes of dependency resolution, projects can be identified using a <a href="#group-id">group id</a> and <a href="#artifact-id">artifact id</a> pair. Usually each project has one and only one <tt>project.clj</tt> and <tt>pom.xml</tt> file. There is often but not always a one to one relationship between Clojars projects and <a href="#repository-(version-control)">GitHub project</a>.
 <dd class="examples">Examples: <a href="https://clojars.org/ring">ring</a>, <a href="https://cloajrs.org/ring/ring-core">ring/ring-core</a>, <a href="https://clojars.org/com.cemerick/friend">com.cemerick/friend</a></i>
 <dd class="vernacular">Vernacular: jar (imprecise), library, package</i>
 <dd class="related">See also: <a href="#metaproject">metaproject</a>, <a href="#subproject">subproject</a></i>
