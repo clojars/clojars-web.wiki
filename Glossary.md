@@ -1,8 +1,8 @@
 <dl>
 <dt><dfn>project</dfn>
 <dd>Identified by a groupId and artifactId pair.
-<dd>Examples: `ring`, `ring/ring-core`, `com.cemerick/friend`
-<dd>Vernacular: jar (imprecise), library
+<dd><i>Examples: <a href="https://clojars.org/ring">ring</a>, <a href="https://cloajrs.org/ring/ring-core">ring/ring-core</a>, <a href="https://clojars.org/com.cemerick/friend">com.cemerick/friend</a></i>
+<dd><i>Vernacular: jar (imprecise), library</i>
 
 <dt><dfn>subproject</dfn>
 <dd>A type of project that belongs to a larger metaproject.
