@@ -1,6 +1,6 @@
 <dl>
 <dt><dfn>project</dfn>
-<dd>Identified by a groupId and artifactId pair. Usually one to one with <tt>project.clj</tt> or <tt>pom files</tt>. Not necessarily one to one with a "GitHub project".
+<dd>Identified by a groupId and artifactId pair. Usually one to one with a <tt>project.clj</tt> file. Not necessarily one to one with a "GitHub project".
 <dd><i>Examples: <a href="https://clojars.org/ring">ring</a>, <a href="https://cloajrs.org/ring/ring-core">ring/ring-core</a>, <a href="https://clojars.org/com.cemerick/friend">com.cemerick/friend</a></i>
 <dd><i>Vernacular: jar (imprecise), library</i>
 
