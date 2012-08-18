@@ -29,7 +29,7 @@
 <dd class="vernacular">See also: <a href="#coordinates">coordinates</a>
 
 <dt><dfn>group</dfn>
-<dd>A namespace for <a href="#project">projects</a> for access control or name collision prevention. Identified by a <a href="#group-id">group id</a>.
+<dd>A namespace for <a href="#project">projects</a> for access control or name collision prevention. Identified by a <a href="#group-id">group id</a>. [[Groups|read more]]
 <dd>Examples: <a href="https://clojars.org/groups/ring">ring</a>, <a href="https://clojars.org/groups/com.cemerick">com.cemerick</a>
 <dd>See also: <a href="#canonical-group">canonical group</a>
 
