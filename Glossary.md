@@ -4,6 +4,10 @@
 <dd><i>Examples: <a href="https://clojars.org/ring">ring</a>, <a href="https://cloajrs.org/ring/ring-core">ring/ring-core</a>, <a href="https://clojars.org/com.cemerick/friend">com.cemerick/friend</a></i>
 <dd><i>Vernacular: jar (imprecise), library</i>
 
+<dt><dfn>metaproject</dfn>
+<dd>A larger than includes or depends on <a href="#subproject">subprojects</a>.  Sometimes has an empty <a href="#jar-file">jar file</a> or no jar file at all and just a pom.
+<dd>Examples: <a href="https://clojars.org/ring">ring</a>
+
 <dt><dfn>subproject</dfn>
 <dd>A type of project that belongs to a larger metaproject.
 <dd>Examples: `ring/ring-core`, `ring/ring-jetty-adapter`
