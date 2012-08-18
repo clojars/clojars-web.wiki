@@ -7,6 +7,7 @@
 <dt><dfn>metaproject</dfn>
 <dd>A project than includes or depends on tightly related <a href="#subproject">subprojects</a>.  Sometimes has an empty <a href="#jar-file">jar file</a> or no jar file at all, just a <a href="#pom-file">pom file</a>.
 <dd>Examples: <a href="https://clojars.org/ring">ring</a>
+<dd>Vernacular: virtual artifact, metajar
 
 <dt><dfn>subproject</dfn>
 <dd>A type of project that belongs to a larger <a href="#metaproject">metaproject</a>.
