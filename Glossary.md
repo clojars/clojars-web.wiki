@@ -7,13 +7,14 @@
 <dt><dfn>metaproject</dfn>
 <dd>A project that depends on tightly related <a href="#subproject">subprojects</a>.  Sometimes has an empty <a href="#jar-file">jar file</a> or no jar file at all, just a <a href="#pom-file">pom file</a>.
 <dd><i>Examples: <a href="https://clojars.org/ring">ring</a></i>
-<dd><i>Synonyms: virtual project</i>
+<dd><i>Synonyms: virtual project, multi-module project (maven)</i>
 <dd><i>Vernacular: metajar</i>
 
 <dt><dfn>subproject</dfn>
 <dd>A type of project that belongs to a larger <a href="#metaproject">metaproject</a>.
 <dd><i>Examples: <a href="https://clojars.org/ring-ring-core">ring/ring-core</a>, 
 <a href="https://clojars.org/ring/ring-jetty-adapter">ring/ring-jetty-adapter</a></i>
+<dd><i>Synonyms: module (maven)</i>
 
 <dt><dfn>artifact</dfn>
 <dd>A <a href="#release">release</a> or point in time <a href="#snapshot">snapshot</a> of a <a href="#project">project</a>. Not to be confused with "build artifact".
