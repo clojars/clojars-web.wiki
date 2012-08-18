@@ -30,11 +30,12 @@
 
 <dt><dfn>group</dfn>
 <dd>A namespace for <a href="#project">projects</a> for access control or name collision prevention. Identified by a <a href="#group-id">group id</a>.
-<dd>Examples: <tt>ring</tt>, <tt>com.cemerick</tt>
+<dd>Examples: <a href="https://clojars.org/groups/ring">ring</a>, <a href="https://clojars.org/groups/com.cemerick">com.cemerick</a>
 <dd>See also: <a href="#canonical-group">canonical group</a>
 
 <dt><dfn>group id</dfn>
 <dd>The name of a <a href="group">group</a>. Group ids must be lowercase. Some repositories require group ids to be a reversed domain name, Clojars does not.
+<dd>Examples: <tt>ring</tt>, <tt>com.cemerick</tt>
 <dd>See also: <a href="#artifact id">artifact id</a>, <a href="#canonical-group">canonical group</a>
 
 <dt><dfn>canonical group</dfn>
