@@ -5,16 +5,16 @@
 <dd><i>Vernacular: jar (imprecise), library</i>
 
 <dt><dfn>metaproject</dfn>
-<dd>A larger than includes or depends on <a href="#subproject">subprojects</a>.  Sometimes has an empty <a href="#jar-file">jar file</a> or no jar file at all and just a pom.
+<dd>A project than includes or depends on tightly related <a href="#subproject">subprojects</a>.  Sometimes has an empty <a href="#jar-file">jar file</a> or no jar file at all, just a <a href="#pom-file">pom file</a>.
 <dd>Examples: <a href="https://clojars.org/ring">ring</a>
 
 <dt><dfn>subproject</dfn>
-<dd>A type of project that belongs to a larger metaproject.
+<dd>A type of project that belongs to a larger <a href="#metaproject">metaproject</a>.
 <dd>Examples: `ring/ring-core`, `ring/ring-jetty-adapter`
 
 <dt><dfn>artifact</dfn>
-<dd>A release of a project. Not to be confused with "build artifact".
+<dd>A <a href="#release">release</a> or point in time <a href="#snapshot">snapshot</a> of a <a href="#project">project</a>. Not to be confused with "build artifact".
 <dd>Examples: `org.clojure/clojure`, `ring`, `ring/ring-core`, `com.cemerick/friend`
-<dd>Vernacular: jar (imprecise), library
+<dd>Vernacular: a push, an upload, a version
 
 </dl>
