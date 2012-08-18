@@ -5,7 +5,7 @@
 <dd><i>Vernacular: jar (imprecise), library</i>
 
 <dt><dfn>metaproject</dfn>
-<dd>A project than depends on tightly related <a href="#subproject">subprojects</a>.  Sometimes has an empty <a href="#jar-file">jar file</a> or no jar file at all, just a <a href="#pom-file">pom file</a>.
+<dd>A project that depends on tightly related <a href="#subproject">subprojects</a>.  Sometimes has an empty <a href="#jar-file">jar file</a> or no jar file at all, just a <a href="#pom-file">pom file</a>.
 <dd><i>Examples: <a href="https://clojars.org/ring">ring</a></i>
 <dd><i>Synonyms: virtual project</i>
 <dd><i>Vernacular: metajar</i>
@@ -24,4 +24,13 @@
 <dd>Not to be confused with <a href="#artifact">artifact</a>. A bare project name without a <a href="#group-id">group id</a>.
 <dd>Examples: <tt>ring-core</tt>, <tt>ring-jetty-adapter</tt>, <tt>friend</tt>
 <dd>Vernacular: jar name
+
+<dt><dfn>repository (dependency resolution)</dfn>
+<dd>TODO
+<dt><dfn>local repository (~/.m2)</dfn>
+<dd>TODO
+<dt><dfn>repository (version control)</dfn>
+<dd>TODO
+
 </dl>
+
