@@ -8,7 +8,7 @@
 <dd>A project that depends on tightly related <a href="#subproject">subprojects</a>.  Sometimes has an empty <a href="#jar-file">jar file</a> or no jar file at all, just a <a href="#pom-file">pom file</a>.
 <dd><i>Examples: <a href="https://clojars.org/ring">ring</a></i>
 <dd><i>Synonyms: virtual project, multi-module project (maven)</i>
-<dd><i>Vernacular: metajar</i>
+<dd><i>Vernacular: metajar, naked pom</i>
 
 <dt><dfn>subproject</dfn>
 <dd>A type of project that belongs to a larger <a href="#metaproject">metaproject</a>.
@@ -22,9 +22,21 @@
 <dd>Vernacular: a push, an upload, a version
 
 <dt><dfn>artifact id</dfn>
-<dd>A bare project name without a <a href="#group-id">group id</a>. Not to be confused with <a href="#artifact">artifact</a> or <a href="#build-artifact">build artifact</a>.
+<dd>A bare project name without the <a href="#group-id">group id</a>. Not to be confused with <a href="#artifact">artifact</a> or <a href="#build-artifact">build artifact</a>. An artifact id must be lowercase.
 <dd>Examples: <tt>ring-core</tt>, <tt>ring-jetty-adapter</tt>, <tt>friend</tt>
 <dd>Vernacular: jar name
+
+<dt><dfn>group</dfn>
+<dd>A namespace for <a href="#project">projects</a> for access control or name collision prevention. Identified by a <a href="#group-id">group id</a>.
+<dd>Examples: <tt>ring</tt>, <tt>com.cemerick</tt>
+<dd>See also: <a href="#canonical-group">canonical group</a>
+
+<dt><dfn>group id</dfn>
+<dd>The name of a <a href="group">group</a>. Group ids must be lowercase. Some repositories require group ids to be a reversed domain name, Clojars does not.
+<dd>See also: <a href="#artifact id">artifact id</a>, <a href="#canonical-group">canonical group</a>
+
+<dt><dfn>canonical group</dfn>
+<dd>TODO
 
 <dt><dfn>repository (dependency resolution)</dfn>
 <dd>TODO
