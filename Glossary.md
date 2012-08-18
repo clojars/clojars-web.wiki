@@ -1,6 +1,6 @@
 <dl>
 <dt><dfn>project (dependency resolution)</dfn>
-<dd class="definition">Identified by a groupId and artifactId pair. Usually one to one with a <tt>project.clj</tt> file. Not necessarily one to one with a <a href="#repository-(dependency-resolution)">GitHub project</a>.
+<dd class="definition">Identified by a groupId and artifactId pair. Usually one to one with a <tt>project.clj</tt> and a POM file. Not necessarily one to one with a <a href="#repository-(dependency-resolution)">GitHub project</a>.
 <dd class="examples">Examples: <a href="https://clojars.org/ring">ring</a>, <a href="https://cloajrs.org/ring/ring-core">ring/ring-core</a>, <a href="https://clojars.org/com.cemerick/friend">com.cemerick/friend</a></i>
 <dd class="vernacular">Vernacular: jar (imprecise), library</i>
 <dd class="related">See also: <a href="#metaproject">metaproject</a>, <a href="#subproject">subproject</a></i>
