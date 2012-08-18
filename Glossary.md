@@ -2,7 +2,7 @@ TODO: create targets for links, finish definitions
 
 <dl>
 <dt><dfn>project (dependency management)</dfn>
-<dd class="definition">An collection of <a href="http://clojure.org/namespaces">namespaces</a> which together as a whole provide some useful functionality. <a href="https://en.wikipedia.org/wiki/Library_%28computing%29">Libraries</a> and <a href="https://en.wikipedia.org/wiki/Program_%28computing%29">programs</a> are examples of projects.
+<dd class="definition">An collection of <a href="http://clojure.org/namespaces">namespaces</a> which together as a whole provide some useful functionality. <a href="https://en.wikipedia.org/wiki/Library_%28computing%29">Libraries</a> and <a href="https://en.wikipedia.org/wiki/Program_%28computing%29">programs</a> are examples of projects. Most projects on Clojars are libraries.
 
 <p>For the purposes of dependency resolution, projects can be identified using a <a href="#group-id">group id</a> and <a href="#artifact-id">artifact id</a> pair. Usually each project has one and only one <tt>project.clj</tt> and <tt>pom.xml</tt> file. There is often but not always a one to one relationship between Clojars projects and <a href="#repository-(version-control)">GitHub projects</a>.
 
