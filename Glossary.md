@@ -7,7 +7,7 @@ TODO: create targets for links, finish definitions
 <p>For the purposes of dependency resolution, projects can be identified using a <a href="#group-id">group id</a> and <a href="#artifact-id">artifact id</a> pair. Usually each project has one and only one <tt>project.clj</tt> and <tt>pom.xml</tt> file. There is often but not always a one to one relationship between Clojars projects and <a href="#repository-(version-control)">GitHub projects</a>.
 
 <dd class="examples">Examples: <a href="https://clojars.org/ring">ring</a>, <a href="https://cloajrs.org/ring/ring-core">ring/ring-core</a>, <a href="https://clojars.org/com.cemerick/friend">com.cemerick/friend</a></i>
-<dd class="vernacular">Vernacular: jar (imprecise), library, package</i>
+<dd class="vernacular">Vernacular: jar (imprecise), library, package, program, module</i>
 <dd class="related">See also: <a href="#metaproject">metaproject</a>, <a href="#subproject">subproject</a></i>
 
 <dt><dfn>metaproject</dfn>
