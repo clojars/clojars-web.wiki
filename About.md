@@ -30,6 +30,8 @@ If there is no clear evidence of ownership or if it is contradictory we will lea
 
 We recommend you choose unique, creative names for your projects and release them to a public repository early and often.
 
+If you would like a name reserved because you own the project but never want it released on Clojars then [open a ticket](https://github.com/ato/clojars-web/issues/new). You could actually even send us a pull request updating [clojars.db/reserved-names](https://github.com/ato/clojars-web/blob/master/src/clojars/db.clj#L17) if you like.
+
 ### Who looks after Clojars?
 
 Clojars is voluntarily maintained by individual community members.  We're not backed by a company and nobody works on it full time.  If you'd like to get involved please join the [clojars-maintainers mailing list](https://groups.google.com/group/clojars-maintainers).  Discussions among maintainers also happen in the #leiningen channel on irc.freenode.org.
