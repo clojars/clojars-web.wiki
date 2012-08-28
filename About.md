@@ -16,7 +16,7 @@ If you don't know what you're looking for we recommend these resources:
 
 ### What do I do if someone's taken my group name?
 
-Firstly, try to contact them.  A lot of the time it's someone trying to be helpful by packaging your project.  We encourage people to do third-party packaging under a org.clojars.username group name precisely to avoid this situation but it's not possible for us to enforce that.  If you're unable to find any contact details [[contact|Contact]] the caretakers and we'll forward your message to address the user registered with.
+Firstly, try to contact them.  Most of the time it's someone honestly trying to be helpful by releasing your project when you haven't.  We encourage people to perform third-party packaging under a org.clojars.username group name precisely to avoid this situation but it's not possible for us to enforce that.  If you're unable to find any contact details [[contact|Contact]] the caretakers and we'll forward your message to the email address the user registered with.
 
 If you don't get a response or if there is a dispute please [[open a ticket|Contact]].  If there is clear evidence that you are the owner of the canonical fork of your project then we will transfer ownership to you.
 
@@ -27,6 +27,8 @@ What counts as evidence is at the discretion of the caretakers on a case by case
 * copyright notices or documentation embedded in previous releases of a project with your name and email address
 
 If there is no clear evidence of ownership or if it is contradictory we will leave the group unchanged.  If there are two well known and long standing projects with the same name in dispute then we will leave the group unchanged.
+
+We recommend you choose unique, creative names for your projects and release them to Clojars early and often.
 
 ### Who looks after Clojars?
 
