@@ -18,7 +18,7 @@ If you don't know what you're looking for we recommend these resources:
 
 Firstly, try to contact them.  Most of the time it's someone honestly trying to be helpful by deploying a project to a repository when there has been no official effort to do so.  We encourage people to perform third-party packaging under a org.clojars.username group name precisely to avoid this situation but it's not possible for us to enforce it.  If you're unable to find any contact details [[contact|Contact]] the caretakers and we'll forward your message to the email address the user registered with.
 
-If you don't get a response or if there is a dispute please [[open a ticket|Contact]].  If there is clear evidence that you are the owner of the canonical fork of your project then we will transfer ownership to you.
+If you don't get a response or if there is a dispute please [open a ticket](https://github.com/ato/clojars-web/issues/new).  If there is clear evidence that you are the owner of the canonical fork of your project then we will transfer ownership to you.
 
 What counts as evidence is at the discretion of the caretakers on a case by case basis but we will typically look for factors such as:
 
