@@ -28,7 +28,7 @@ What counts as evidence is at the discretion of the caretakers on a case by case
 
 If there is no clear evidence of ownership or if it is contradictory we will leave the group unchanged.  If there are two well known and long standing projects with the same name in dispute then we will leave the group unchanged.
 
-We recommend you choose unique, creative names for your projects and release them to Clojars early and often.
+We recommend you choose unique, creative names for your projects and release them to a public repository early and often.
 
 ### Who looks after Clojars?
 
