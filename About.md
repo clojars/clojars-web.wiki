@@ -14,6 +14,20 @@ If you don't know what you're looking for we recommend these resources:
 * [Clojure Dining Car](http://www.unexpected-vortices.com/clojure/dining-car.html) &mdash; A categorised and annotated directory of libraries (manually curated)
 * [ClojureSphere](http://clojuresphere.herokuapp.com/) &mdash; Browse the open-source Clojure ecosystem (auto-generated)
 
+### What do I do if someone's taken my group name?
+
+Firstly, try to contact them.  A lot of the time it's someone trying to be helpful by packaging your project.  We encourage people to do third-party packaging under a org.clojars.username group name precisely to avoid this situation but it's not possible for us to enforce that.  If you're unable to find any contact details [[contact|Contact]] the caretakers and we'll forward your message to address the user registered with.
+
+If you don't get a response or if there is a dispute please [[open a ticket|Contact]].  If there is clear evidence that you are the owner of the canonical fork of your project then we will transfer ownership to you.
+
+What counts as evidence is at the discretion of the caretakers on a case by case basis but we will typically look for factors such as:
+
+* if the group id is based on a domain name and you demonstrate you are the owner of that domain
+* if the project's canonical source repository (eg github) is under an account you can demonstrate you control
+* copyright notices or documentation embedded in previous releases of a project with your name and email address
+
+If there is no clear evidence of ownership or if it is contradictory we will leave the group unchanged.  If there are two well known and long standing projects with the same name in dispute then we will leave the group unchanged.
+
 ### Who looks after Clojars?
 
 Clojars is voluntarily maintained by individual community members.  We're not backed by a company and nobody works on it full time.  If you'd like to get involved please join the [clojars-maintainers mailing list](https://groups.google.com/group/clojars-maintainers).  Discussions among maintainers also happen in the #leiningen channel on irc.freenode.org.
