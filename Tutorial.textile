@@ -58,7 +58,7 @@ Here you see Clojars' groups in action.  When you push a jar a group is automati
 
 If you want to push your own version of somebody else's jar you'll have to put it under your group, to show it's your version and not the official one.  To do this, just qualify the project name by putting <code>org.clojars.username/</code> in front of it in your project.clj.  So for example, if your Clojars username is <code>ato</code> change your project.clj to:
 
-bc. (defproject org.clojure.ato/too-hot "1.0.0"
+bc. (defproject org.clojars.ato/too-hot "1.0.0"
   :description "A very simple Fahrenheit to Celsius converter."
   :url "http://github.com/kelvin/too-hot"
   :dependencies [ [org.clojure/clojure "1.4.0"] ])
