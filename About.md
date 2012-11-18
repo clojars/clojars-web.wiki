@@ -11,7 +11,7 @@ If you know the name of the project you're looking for, Clojars provides a basic
 If you don't know what you're looking for we recommend these resources:
 
 * [Clojure Toolbox](http://www.clojure-toolbox.com/) &mdash; A categorised directory of libraries and tools (manually curated)
-* [Clojure Dining Car](http://www.unexpected-vortices.com/clojure/dining-car.html) &mdash; A categorised and annotated directory of libraries (manually curated)
+* [Library Directory at CDS](http://clojure-doc.org/articles/ecosystem/libraries_directory.html) &mdash; A categorised and annotated directory of libraries (manually curated)
 * [ClojureSphere](http://clojuresphere.herokuapp.com/) &mdash; Browse the open-source Clojure ecosystem (auto-generated)
 
 ### What do I do if someone's taken my group name?
