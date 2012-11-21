@@ -1,6 +1,6 @@
 __Pushing__ is the process of uploading a jar to the Clojars repository so that others can use it.
 
-h2. leinigen 2.0.0-preview6
+h2. leinigen 2.0.0-previewX
 
 bc. lein deploy clojars
 
