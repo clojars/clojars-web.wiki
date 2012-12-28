@@ -1,13 +1,10 @@
-Clojars offers two repositories, Classic and Releases. Inclusion in
-the Classic repository has practically no restrictions--anyone may
-sign up for an account and publish their project's artifacts to it on
-a first-come-first-serve basis. Releases is intended to be a middle
+Clojars offers two repositories, Classic (`http://clojars.org/repo/`)
+and Releases (`http://releases.clojars.org/repo/`). Inclusion in the
+Classic repository has practically no restrictions—anyone may sign up
+for an account and publish their project's artifacts to it on a
+first-come-first-serve basis. Releases is intended to be a middle
 ground in between the anything-goes nature of the Classic repository
 and the bureaucracy of the Maven Central repository.
-
-The URL for Classic is `http://clojars.org/repo/` while Releases is
-found at `http://releases.clojars.org/repo/` and hosted on Amazon S3
-for improved reliability.
 
 Releases enforces a few restrictions:
 
@@ -15,9 +12,10 @@ Releases enforces a few restrictions:
   snapshots can have adverse affects upon dependency resolution time
   and can introduce unexpected results in the context of version
   ranges. If you need snapshots, you can add the Classic repository
-  explicitly, but it should not be available by default.
+  explicitly, but it should not be included by default.
 
-* Projects must declare a description, license, and URL.
+* Projects must declare a description, license, and URL in their
+  `pom.xml` or `project.clj` file.
 
 * All files must be signed by a PGP key listed as being owned by
   someone who has access to the project's [group](Groups).
@@ -30,10 +28,10 @@ will also attempt to sign files as they are being deployed.
 ## Promotion
 
 There is no way to deploy directly to the releases repository;
-artifacts are promoted from the classic repository. Once you've
+artifacts are promoted from the Classic repository. Once you've
 deployed to Classic using `lein deploy clojars` or another method, you
-can visit the project's page in the web UI; for example the project is
-at https://clojars.org/slamhound.
+can visit the project's page in a browser; for example the Slamhound
+project is at https://clojars.org/slamhound.
 
 If you are logged in, you should see a "promotion" section. If the
 project is qualified for promotion, a `Promote` button will be
@@ -51,7 +49,7 @@ on Mac OS X you can use the installer from
 [gpgtools.org](https://www.gpgtools.org/). Eventually you may want to
 configure `gpg-agent` to
 [cache your passphrase](http://www.debian-administration.org/article/Using_gnupg-agent_to_securely_retain_keys)
-if your OS doesn't set it up for you, but it's optional.
+if your OS doesn't set it up for you, but it's optional. <!-- TODO: windows? -->
 
 Once it's installed generate a key pair with `gpg --gen-key`. The
 default settings are pretty good, though it's recommended to make it
@@ -66,6 +64,6 @@ line beginning with "pub":
     uid                  Phil Hagelberg <technoma...@gmail.com>
     sub   2048R/39EFEE7D 2011-07-17
 
-Then you can show it with `gpg --export -a $KEY_ID`. Grab that
+Then you can show it with `gpg --export -a $KEY_ID`. Copy that
 (including the `-----BEGIN PGP PUBLIC KEY BLOCK-----` parts) and paste
 it into your Clojars profile.
