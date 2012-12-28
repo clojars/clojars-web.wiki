@@ -1,4 +1,4 @@
-Clojars uses "SSH":http://en.wikipedia.org/wiki/Secure_Shell for authenticating and file transfer when [[pushing]] jars. Before you can upload your jars you'll to need to paste an SSH public key into your profile.
+Clojars uses "SSH":http://en.wikipedia.org/wiki/Secure_Shell as one way of [[pushing]] jars. Before you can upload your jars you'll to need to paste an SSH public key into your profile.
 
 h2. Creating a key
 
