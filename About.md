@@ -34,7 +34,9 @@ If you would like a name reserved because you own the project but never want it 
 
 ### Who looks after Clojars?
 
-Clojars is voluntarily maintained by individual community members.  We're not backed by a company and nobody works on it full time.  If you'd like to get involved please join the [clojars-maintainers mailing list](https://groups.google.com/group/clojars-maintainers).  Discussions among maintainers also happen in the #leiningen channel on irc.freenode.org.
+Clojars is voluntarily maintained by individual community members and nobody works on it full time.  If you'd like to get involved please join the [clojars-maintainers mailing list](https://groups.google.com/group/clojars-maintainers).  Discussions among maintainers also happen in the #leiningen channel on irc.freenode.org.
+
+Hosting of the releases.clojars.org repository on S3 is sponsored by [Heroku](http://www.heroku.com/).
 
 See [[Contact]] for the current caretakers of the clojars.org server.
 
