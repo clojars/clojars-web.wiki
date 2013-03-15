@@ -6,5 +6,6 @@
 * [[Glossary]]
 * [[POM]]
 * [[Pushing]]
+* [[Releases]]
 * [[SSH Keys]]
 * [[Tutorial]]
