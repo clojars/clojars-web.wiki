@@ -43,27 +43,9 @@ If you have a PGP key pair already, visit the
 [profile page](https://clojars.org/profile) and include it in your
 profile so that the files you sign can be checked against it.
 
-If you don't have a key yet, you may need to install
-[GPG](http://gnupg.org) first. Use your package manager, or if you are
-on Mac OS X you can use the installer from
-[gpgtools.org](https://www.gpgtools.org/). Eventually you may want to
-configure `gpg-agent` to
-[cache your passphrase](http://www.debian-administration.org/article/Using_gnupg-agent_to_securely_retain_keys)
-if your OS doesn't set it up for you, but it's optional. <!-- TODO: windows? -->
+For details on setting up GPG and generating keys, see the 
+[Leinigen GPG documentation](https://github.com/technomancy/leiningen/blob/master/doc/GPG.md) 
+or invoke `lein help gpg` using lein 2.1.0 or newer.
 
-Once it's installed generate a key pair with `gpg --gen-key`. The
-default settings are pretty good, though it's recommended to make it
-expire in a year or two. Be sure to pick a strong passphrase. Next
-find your key ID. It's the 8-character part after the slash on the
-line beginning with "pub":
-
-    $ gpg --list-keys
-
-                ↓↓↓↓↓↓↓↓
-    pub   2048R/77E77DDC 2011-07-17 [expires: 2014-07-16]
-    uid                  Phil Hagelberg <technoma...@gmail.com>
-    sub   2048R/39EFEE7D 2011-07-17
-
-Then you can show it with `gpg --export -a $KEY_ID`. Copy that
-(including the `-----BEGIN PGP PUBLIC KEY BLOCK-----` parts) and paste
+Once you have a key, you can show it with `gpg --export -a $KEY_ID`. Replace `$KEY_ID` with your actual key id, copy the output of that command (including the `-----BEGIN PGP PUBLIC KEY BLOCK-----` parts), and paste
 it into your Clojars profile.
