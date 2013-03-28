@@ -50,4 +50,4 @@ If you want an offline copy of the entire repository, you can grab it, or update
 
 <code>rsync -av clojars.org::clojars my-wonderful-copy-of-clojars</code>
 
-Note that the Classic repository should be a superset of the [Releases](Releases) repository.
+Note that the Classic repository should be a superset of the [[Releases]] repository.
