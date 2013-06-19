@@ -42,7 +42,7 @@ See [[Contact]] for the current caretakers of the clojars.org server.
 
 ### How do I delete a jar?
 
-Deletion of jars is discouraged as you may break other's builds. If you're sure nobody is using your jar or absolutely must remove it [open an issue](https://github.com/ato/clojars-web/issues) against the Clojars GitHub project. If you need it done privately [contact the server caretakers](Contact).
+Deletion of jars is discouraged as you may break other's builds. If you're sure nobody is using your jar or absolutely must remove it [open an issue](https://github.com/ato/clojars-web/issues) against the Clojars GitHub project. If you need it done privately [contact the server caretakers](Contact). Before doing so, push a new revision with "Delete me" in the description in order to prove you're the owner of the project.
 
 If you just want to mark your project deprecated push a new version with the prefix "DEPRECATED: " in the description in your project.clj or POM.
 
