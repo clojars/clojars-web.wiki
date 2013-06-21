@@ -57,9 +57,3 @@ scp pom.xml myjar-1.0.jar clojars@clojars.org:
 See [[Groups]] for how choose a groupId for your project and allow other project members to push jars for your project.
 
 **Note:** You shouldn't change the username to your own username, just leave it as __clojars__. Clojars will also expect the jar file to be called <code>artifactId-version.jar</code> or <code>artifactId.jar</code>.
-
-h3. Could SSH be even simpler?
-
-If you use "Leiningen":http://github.com/technomancy/leiningen as your build tool you can use the "lein-clojars":http://github.com/ato/lein-clojars plugin.  Then you can simply deploy by typing:
-
-<code>lein push</code>
