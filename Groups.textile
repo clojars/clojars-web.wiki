@@ -4,7 +4,7 @@ By convention the Maven community uses a reversed domain name (like __org.apache
 
 h2. Canonical group
 
-A canonical group is for the main, official version of a project.  The group name is simply the same as the project or jar name.  In Leingingen you can simply specify the project name <code>foobar</code> as a shorthand for canonical version of a project <code>foobar/foobar</code>.
+A canonical group is for the main, official version of a project.  Often, the group name is simply the same as the project or jar name.  In Leingingen you can simply specify the project name <code>foobar</code> as a shorthand for canonical version of a project <code>foobar/foobar</code>.
 
 h2. Personal groups
 
