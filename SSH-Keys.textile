@@ -1,4 +1,4 @@
-Clojars uses "SSH":http://en.wikipedia.org/wiki/Secure_Shell as one way of [[pushing]] jars. Before you can upload your jars over `scp` you'll to need to paste an SSH public key into your profile. You can also "push over HTTP":https://github.com/ato/clojars-web/wiki/Pushing
+Clojars uses "SSH":http://en.wikipedia.org/wiki/Secure_Shell as one way of [[pushing]] jars. Before you can upload your jars over `scp` you'll need to paste an SSH public key into your profile. You can also "push over HTTP":https://github.com/ato/clojars-web/wiki/Pushing
 
 h2. Creating a key
 
