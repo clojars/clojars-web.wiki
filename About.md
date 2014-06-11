@@ -14,6 +14,15 @@ If you don't know what you're looking for we recommend these resources:
 * [Library Directory at clojure-doc.org](http://clojure-doc.org/articles/ecosystem/libraries_directory.html) &mdash; A categorised and annotated directory of libraries (manually curated)
 * [ClojureSphere](http://clojuresphere.herokuapp.com/) &mdash; Browse the open-source Clojure ecosystem (auto-generated)
 
+### How can I show the latest version in my project page or README?
+Add `/latest-version.svg` to the end of the project page URL and embed it as an image.
+
+For example in a Markdown README.md use this:
+
+    ![](https://clojars.org/compojure/latest-version.svg)
+
+![](https://clojars.org/compojure/latest-version.svg)
+
 ### What do I do if someone's taken my group name?
 
 Firstly, try to contact them.  Most of the time it's someone honestly trying to be helpful by deploying a project to a repository when there has been no official effort to do so.  We encourage people to perform third-party packaging under a org.clojars.username group name precisely to avoid this situation but it's not possible for us to enforce it.  If you're unable to find any contact details [[contact|Contact]] the caretakers and we'll forward your message to the email address the user registered with.
