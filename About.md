@@ -14,7 +14,7 @@ If you don't know what you're looking for we recommend these resources:
 * [Library Directory at clojure-doc.org](http://clojure-doc.org/articles/ecosystem/libraries_directory.html) &mdash; A categorised and annotated directory of libraries (manually curated)
 * [ClojureSphere](http://clojuresphere.herokuapp.com/) &mdash; Browse the open-source Clojure ecosystem (auto-generated)
 
-### How can I show the latest version in my project page or README?
+### Can I show the latest version on my project page?
 Add `/latest-version.svg` to the end of the project page URL and embed it as an image.
 
 For example in a Markdown README.md use this:
