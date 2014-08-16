@@ -44,7 +44,7 @@ If you have a PGP key pair already, visit the
 profile so that the files you sign can be checked against it.
 
 For details on setting up GPG and generating keys, see the 
-[Leinigen GPG documentation](https://github.com/technomancy/leiningen/blob/master/doc/GPG.md) 
+[Leiningen GPG documentation](https://github.com/technomancy/leiningen/blob/master/doc/GPG.md) 
 or invoke `lein help gpg` using lein 2.1.0 or newer.
 
 Once you have a key, you can show it with `gpg --export -a $KEY_ID`. Replace `$KEY_ID` with your actual key id, copy the output of that command (including the `-----BEGIN PGP PUBLIC KEY BLOCK-----` parts), and paste
