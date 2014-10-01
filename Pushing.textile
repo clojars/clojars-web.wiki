@@ -46,14 +46,3 @@ Then you can deploy with
 bc. mvn deploy
 
 It is possible to have "encrypted credentials":http://maven.apache.org/guides/mini/guide-encryption.html.
-
-h2. SSH
-
-Clojars can use the "scp":http://en.wikipedia.org/wiki/Secure_copy protocol for authentication and file transfer.  First "setup your SSH key":ssh-keys.  Then generate a Maven-compatible [[POM]] file using your favourite build tool or IDE and just scp the POM and your jar to <code>clojars@clojars.org:</code>.
-
-bc. lein pom
-scp pom.xml myjar-1.0.jar clojars@clojars.org:
-
-See [[Groups]] for how choose a groupId for your project and allow other project members to push jars for your project.
-
-**Note:** You shouldn't change the username to your own username, just leave it as __clojars__. Clojars will also expect the jar file to be called <code>artifactId-version.jar</code> or <code>artifactId.jar</code>.
