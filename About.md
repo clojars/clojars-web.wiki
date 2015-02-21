@@ -75,7 +75,7 @@ Central targets the broader JVM ecosystem and is stewarded by [Sonatype](http://
 
 Clojars is focused specifically on the Clojure community and is designed to have a low barrier to entry and lightweight, automated procedures.  It is voluntarily supported by individuals.
 
-Clojars is not designed to replace or compete with Central.  I'd encourage companies, larger projects and anyone who wants to target the wider JVM ecosystem to upload to Central not Clojars.  The easiest way to do that is via [Sonatype's OSSRH](https://docs.sonatype.org/display/Repository/Sonatype+OSS+Maven+Repository+Usage+Guide).
+Clojars is not designed to replace or compete with Central.  I'd encourage companies, larger projects and anyone who wants to target the wider JVM ecosystem to upload to Central not Clojars.  The easiest way to do that is via [Sonatype's OSSRH](http://central.sonatype.org/pages/ossrh-guide.html).
 
 If you find the process of releasing to Central confusing and onerous, Clojars may be more to your taste.
 
