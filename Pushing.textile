@@ -49,9 +49,9 @@ It is possible to have "encrypted credentials":http://maven.apache.org/guides/mi
 
 h2. Boot 2.x
 
-[Boot](http://boot-clj.com) has tasks defined in [Bootlaces](https://github.com/adzerk/bootlaces) for this purpose.
+"Boot":http://boot-clj.com has tasks defined in "bootlaces":https://github.com/adzerk/bootlaces for this purpose.
 
 bc. boot build-jar push-snapshot
-    boot build-jar push-release
+boot build-jar push-release
 
 This will prompt you for your username and password, but you can specify it as environment variables too.
