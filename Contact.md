@@ -12,5 +12,6 @@ The caretakers of the clojars.org server are currently:
 
 * [Alex Osborne](https://github.com/ato/) aka **ato** (owner)
 * [Phil Hagelberg](https://github.com/technomancy) aka **technomancy**
+* [Toby Crawley](https://github.com/tobias) aka **tcrawley**
 
 If you need to contact the caretakers privately you can email contact@clojars.org.
