@@ -1,6 +1,7 @@
 Clojars provides a couple of data feeds which you might find useful.
 
 h2. API
+
 Data on a given artifact can be retrieved via: **/api/groups/:atifact-id** providing an appropriate header format: **JSON**, **EDN** or **YAML**.
 
 e.g.
