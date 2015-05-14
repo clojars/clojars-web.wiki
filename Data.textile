@@ -1,5 +1,14 @@
 Clojars provides a couple of data feeds which you might find useful.
 
+h2. API
+Data on a given artifact can be retrieved via: **/api/groups/:atifact-id** providing an appropriate header format: **JSON**, **EDN** or **YAML**.
+
+e.g.
+
+```sh
+curl -H "Accept: application/json" https://clojars.org/api/groups/pdfboxing
+```
+
 h2. JSON search results
 
 "http://clojars.org/search?q=incanter&format=json":http://clojars.org/search?q=incanter&format=json
