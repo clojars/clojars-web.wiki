@@ -7,10 +7,10 @@ Restful API provides few endpoints which can be used to retrieve data for users,
 h3. Formats
 
 |_. Format |_. Content-type |
-| JSON | <pre>application/json</pre> |
-| EDN  | <pre>application/edn</pre>  |
-| YAML | <pre>application/x-yaml</pre> |
-| Transit | <pre>application/transit+json</pre> |
+| JSON | <code>application/json</code> |
+| EDN  | <code>application/edn</code>  |
+| YAML | <code>application/x-yaml</code> |
+| Transit | <code>application/transit+json</code> |
 
 h3. Endpoints
 
