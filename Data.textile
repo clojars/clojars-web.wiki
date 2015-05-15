@@ -6,24 +6,20 @@ Data on a given artifact can be retrieved via: **/api/groups/:artifact-id** prov
 
 h3. Endpoints
 
-h4. Users
-
-https://clojars.org/api/users/{{user}}
+h4. Users: https://clojars.org/api/users/{{user}}
 
 "https://clojars.org/api/users/deraen":https://clojars.org/api/users/deraen
 
-h4. Groups
-
-https://clojars.org/api/groups/{{group_name}}
+h4. Groups: https://clojars.org/api/groups/{{group_name}}
 
 "https://clojars.org/api/groups/cljsjs":https://clojars.org/api/groups/cljsjs
 
-h4. Artifacts
-
-https://clojars.org/api/groups/{{artifact_name}}
-https://clojars.org/api/groups/{{group_name}}/{{artifact_name}}
+h4. Artifacts: https://clojars.org/api/groups/{{artifact_name}}
 
 "https://clojars.org/api/artifacts/leiningen":https://clojars.org/api/artifacts/leiningen
+
+h4. Artifacts: https://clojars.org/api/groups/{{group_name}}/{{artifact_name}}
+
 "https://clojars.org/api/artifacts/cljsjs/react":https://clojars.org/api/artifacts/cljsjs/react
 
 ```sh
