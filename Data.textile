@@ -4,13 +4,22 @@ h2. API
 
 Data on a given artifact can be retrieved via: **/api/groups/:artifact-id** providing an appropriate header format: **JSON**, **EDN** or **YAML**.
 
-|^.
-|_. Resource |_. URL |_. Example |
-|_.
-| Users      | https://clojars.org/api/users/{{user}} | 
-| Groups     | https://clojars.org/api/groups/{{group_name}} | https://clojars.org/api/groups/cljsjs |
-| Artifacts  | https://clojars.org/api/groups/{{artifact_name}} | https://clojars.org/api/artifacts/leiningen |
-| Artifacts  | https://clojars.org/api/groups/{{group_name}}/{{artifact_name}} | https://clojars.org/api/artifacts/cljsjs/react |
+h3. Endpoints
+
+h4. Users
+https://clojars.org/api/users/{{user}}
+
+h4. Groups
+https://clojars.org/api/groups/{{group_name}}
+
+https://clojars.org/api/groups/cljsjs 
+
+h4. Artifacts
+https://clojars.org/api/groups/{{artifact_name}}
+https://clojars.org/api/groups/{{group_name}}/{{artifact_name}}
+
+https://clojars.org/api/artifacts/leiningen
+https://clojars.org/api/artifacts/cljsjs/react
 
 ```sh
 curl -H "Accept: application/json" https://clojars.org/api/groups/pdfboxing
