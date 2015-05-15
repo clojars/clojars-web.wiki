@@ -7,14 +7,17 @@ Data on a given artifact can be retrieved via: **/api/groups/:artifact-id** prov
 h3. Endpoints
 
 h4. Users
+
 https://clojars.org/api/users/{{user}}
 
 h4. Groups
+
 https://clojars.org/api/groups/{{group_name}}
 
 https://clojars.org/api/groups/cljsjs 
 
 h4. Artifacts
+
 https://clojars.org/api/groups/{{artifact_name}}
 https://clojars.org/api/groups/{{group_name}}/{{artifact_name}}
 
