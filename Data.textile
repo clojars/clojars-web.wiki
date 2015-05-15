@@ -4,6 +4,9 @@ h2. API
 
 Restful API provides few endpoints which can be used to retrieve data for users, groups and artifacts. The API supports multiple output formats, which can be selected using request's Accept-header.
 
+Example:
+<code>curl -H "Accept: application/edn" https://clojars.org/api/groups/cljsjs</code>
+
 h3. Formats
 
 |_. Format |_. Content-type |
