@@ -7,7 +7,7 @@ Restful API provides few endpoints which can be used to retrieve data for users,
 h3. Formats
 
 |_. Format |_. Content-type |
-| JSON | <code>application/json</code> |
+| JSON (default) | <code>application/json</code> |
 | EDN  | <code>application/edn</code>  |
 | YAML | <code>application/x-yaml</code> |
 | Transit | <code>application/transit+json</code> |
@@ -29,10 +29,6 @@ h4. Artifact: https://clojars.org/api/artifacts/{{artifact_name}}
 h4. Artifact: https://clojars.org/api/artifacts/{{group_name}}/{{artifact_name}}
 
 "https://clojars.org/api/artifacts/cljsjs/react":https://clojars.org/api/artifacts/cljsjs/react
-
-```sh
-curl -H "Accept: application/json" https://clojars.org/api/groups/pdfboxing
-```
 
 h2. JSON search results
 
