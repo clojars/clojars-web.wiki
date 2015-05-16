@@ -33,6 +33,8 @@ h4. Artifact: https://clojars.org/api/artifacts/{{group_name}}/{{artifact_name}}
 
 "https://clojars.org/api/artifacts/cljsjs/react":https://clojars.org/api/artifacts/cljsjs/react
 
+Note that the download counts provided by the API are calculated once daily, at 07:00 UTC.
+
 h2. JSON search results
 
 "http://clojars.org/search?q=incanter&format=json":http://clojars.org/search?q=incanter&format=json
