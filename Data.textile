@@ -2,7 +2,7 @@ Clojars provides a couple of data feeds which you might find useful.
 
 h2. API
 
-Restful API provides few endpoints which can be used to retrieve data for users, groups and artifacts. The API supports multiple output formats, which can be selected using request's Accept-header.
+Restful API provides few endpoints which can be used to retrieve data for users, groups and artifacts. The API supports multiple output formats which can be selected using request's "Accept-header":http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html#sec14.1.
 
 Example:
 <code>curl -H "Accept: application/edn" https://clojars.org/api/groups/cljsjs</code>
