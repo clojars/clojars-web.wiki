@@ -44,6 +44,7 @@ bc. <settings>
       </server>
      </servers>
     </settings>
+
 Then you can deploy with
 
 bc. mvn deploy
