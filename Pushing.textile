@@ -36,14 +36,14 @@ bc. <distributionManagement>
 Add authentication info to <code>settings.xml</code>:
 
 bc. <settings>
-     <servers>
-      <server>
-       <id>clojars</id>
-       <username>username</username>
-       <password>password</password>
-      </server>
-     </servers>
-    </settings>
+   <servers>
+    <server>
+     <id>clojars</id>
+     <username>username</username>
+     <password>password</password>
+    </server>
+   </servers>
+  </settings>
 
 Then you can deploy with
 
