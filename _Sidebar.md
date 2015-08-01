@@ -4,7 +4,6 @@
 * [[Data]] (and API)
 * [[Groups]]
 * [[Glossary]]
-* [[POM]]
 * [[Pushing]]
 * [[Releases]]
 * [[SSH Keys]]
