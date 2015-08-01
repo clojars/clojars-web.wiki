@@ -1,3 +1,5 @@
+# N.B. This page is out of date and not recommended anymore. You should probably use Maven/Leiningen/Boot to build a POM instead of hand rolling your own.
+
 Clojars needs a minimal "Maven-style":http://maven.apache.org/guides/introduction/introduction-to-the-pom.html pom.xml file to describe any jar you upload.  At the bare minimum you will at least need to specify an artifactId, groupId, version and dependencies.  It's also preferred to fill in some of the metadata fields such as description, url and license so that the Clojars site will be able to index and search on them. Here's an example:
 
 <script src="http://gist.github.com/238648.js?file=pom.xml"></script>
