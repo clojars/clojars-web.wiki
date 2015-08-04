@@ -23,15 +23,15 @@ For example in a Markdown README.md use this:
 
 ![](https://clojars.org/compojure/latest-version.svg)
 
-<h3><a class="target" href="#valid-name"></a>What is the legal format for a group or project name?</h3>
+### What is the legal format for a group or project name?
 
 Project and group names must consist solely of ASCII lowercase letters, numbers, hyphens, and underscores, and are checked against `#"^[a-z0-9_.-]+$"`. This is at least as restrictive the standard [Maven naming conventions](https://maven.apache.org/guides/mini/guide-naming-conventions.html), but is tighter to support a wide range of tooling and to support non-Unicode systems.
 
-<h3><a class="target" href="#valid-version"></a>What is the legal format for a version?</h3>
+### What is the legal format for a version?
 
 Version strings must consist solely of ASCII letters, numbers, dots, pluses, hyphens, and underscores, and are checked against `#"^[a-zA-Z0-9_.+-]+$"`. The reasons for these restrictions are the same as our [group/artifact restrictions](#valid-name).
 
-<h3><a class="target" href="#redeploys"></a>Why can't I redeploy a non-SNAPSHOT version?</h3>
+### Why can't I redeploy a non-SNAPSHOT version?
 
 Once a non-SNAPSHOT version has been deployed, it is immutable (barring a valid [deletion request](#how-do-i-delete-a-jar)). This allows repeatability, since it's safe to assume that every locally-cached copy of the version is identical.
 
