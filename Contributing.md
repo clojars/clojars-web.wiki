@@ -19,7 +19,7 @@ If you want to get involved in the maintenance/development of Clojars, you can:
   
 ## Donate Money
 
-We're using [Bountysource (salt)](https://salt.bountysource.com/) to
+We're using [Bountysource (salt)](https://salt.bountysource.com/teams/clojars) to
 raise funds to support Clojars. The funds will be used for (in
 priority order):
 
