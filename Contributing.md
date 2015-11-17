@@ -32,7 +32,9 @@ priority order):
 
 If you are interested in donating, visit our
 [team page](https://salt.bountysource.com/teams/clojars) on
-Bountysource (salt).
+Bountysource (salt). This is mainly designed for individual
+contributors currently - if you are a company wanting to 
+provide sponsorship, [get in touch](mailto:contact@clojars.org).
 
 You can see the list of other supporters on our
 [backers](https://www.bountysource.com/teams/clojars/backers/) page.
