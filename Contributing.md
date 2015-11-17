@@ -27,7 +27,8 @@ priority order):
 2. building an emergency fund, in case the volunteer maintainers need
    to work long hours to deal with a breach or failure, or we need to
    hire outside expertise
-3. compensating the volunteer maintainers for their efforts
+3. contract out large enhancements/improvements
+4. compensating the volunteer maintainers for their efforts
 
 If you are interested in donating, visit our
 [team page](https://salt.bountysource.com/teams/clojars) on
