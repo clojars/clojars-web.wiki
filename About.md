@@ -83,7 +83,7 @@ Leiningen can be used with any Maven 2 style repository including Central and pr
 
 There is a strong collaboration between the [Leiningen](http://leiningen.org/) and Clojars projects and they were born at the same time but they're intentionally complementary not coupled.
 
-### How does Clojars compare to [Central](http://www.sonatype.org/central)?
+### How does Clojars compare to [Central](http://central.sonatype.org/)?
 
 Central targets the broader JVM ecosystem and is stewarded by [Sonatype](http://sonatype.com/). It aggregates the repositories of large projects like Apache and Codehaus and Sonatype's OSSRH for smaller projects.  Central has [stricter quality standards](https://docs.sonatype.org/display/Repository/Central+Sync+Requirements) and a manual approval process. Central has a lot more infrastructure and resources.
 
