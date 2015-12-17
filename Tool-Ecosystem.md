@@ -1,4 +1,4 @@
-This is an (incomplete) list of tools that interact with either through the deploy, search, stats, or data APIs.
+This is an (incomplete) list of tools that interact with either through the deploy, search, stats, or data APIs. If you know of something that is missing, feel free to add it.
 
 ## Deploy Tools
 
