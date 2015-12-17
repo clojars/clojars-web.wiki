@@ -9,6 +9,7 @@ This is an (incomplete) list of tools that interact with either through the depl
 ## Search Tools
 
 * [clojars.el](https://github.com/joshuamiller/clojars.el)
+* [Instant Clojure Answers on DuckDuckGo: Searches for Packages on Clojars](https://duckduckgo.com/?q=clojure+milestones&ia=software)
 
 ## Stats Tools
 
