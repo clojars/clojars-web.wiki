@@ -37,9 +37,12 @@ Note that the download counts provided by the API are calculated once daily, at 
 
 h2. JSON search results
 
+Add @&format=json@ to the end of the normal search URL to get a JSON version of the results (click to see the format):
+
 "http://clojars.org/search?q=incanter&format=json":http://clojars.org/search?q=incanter&format=json
 
-Tack &format=json on the end of the normal search URL to get a JSON version of the results.
+If the search query is invalid, the response will have a status of 400, and have only an @error@ key ("example":http://clojars.org/search?q=incanter+AND&format=json).
+
 
 h2. List of POM files
 
