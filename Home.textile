@@ -2,4 +2,6 @@ Welcome to the "Clojars.org":http://clojars.org wiki. Please browse the topics l
 
 If you're still having trouble with something, try asking in #clojars or #leiningen on "irc.freenode.org":http://freenode.net/using_the_network.shtml, or #clojars on the "Clojurians Slack":https://clojurians.slack.com/messages/clojars/.
 
-All content in this wiki is licensed !https://licensebuttons.net/l/by-sa/3.0/88x31.png!:https://creativecommons.org/licenses/by-sa/4.0/.
+All content in this wiki is licensed "CC-BY-SA 4.0":https://creativecommons.org/licenses/by-sa/4.0/. 
+
+!https://licensebuttons.net/l/by-sa/3.0/88x31.png!:https://creativecommons.org/licenses/by-sa/4.0/
