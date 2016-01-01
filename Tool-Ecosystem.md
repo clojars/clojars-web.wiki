@@ -1,5 +1,5 @@
 This is an (incomplete) list of tools that interact with either
-through the deploy, search, stats, or data APIs, or download and use
+through the deploy, data, stats, or search APIs, or download and use
 the search index locally. If you know of something that is missing,
 feel free to add it.
 
@@ -9,6 +9,16 @@ feel free to add it.
 * [Boot](http://boot-clj.com)
 * [Maven](https://maven.apache.org/)
 
+## Data API Consumers
+ 
+* [cljsjs](https://github.com/cljsjs/cljsjs.github.io)
+
+## Stats API Consumers
+
+* [cloxp](https://cloxp.github.io/)
+* [clojars-stats-plotting](https://github.com/immoh/clojars-stats-plotting)
+* [libraries.io](https://libraries.io/clojars)
+
 ## Search API Consumers
 
 * [clojars.el](https://github.com/joshuamiller/clojars.el)
@@ -17,12 +27,3 @@ feel free to add it.
 ## Search Index Consumers
 
 * [Leiningen](http://leiningen.org) (via `lein search`)
-
-## Stats API Consumers
-
-* [cloxp](https://cloxp.github.io/)
-* [clojars-stats-plotting](https://github.com/immoh/clojars-stats-plotting)
-
-## Data API Consumers
- 
-* [cljsjs](https://github.com/cljsjs/cljsjs.github.io)
