@@ -13,6 +13,8 @@ This is an (incomplete) list of tools that interact with either through the depl
 
 ## Stats Tools
 
+* [cloxp](https://cloxp.github.io/)
+
 ## Data Tools
- * [cloxp](https://cloxp.github.io/)
+ 
  
