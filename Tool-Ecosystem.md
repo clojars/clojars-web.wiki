@@ -21,6 +21,7 @@ feel free to add it.
 ## Stats API Consumers
 
 * [cloxp](https://cloxp.github.io/)
+* [clojars-stats-plotting](https://github.com/immoh/clojars-stats-plotting)
 
 ## Data API Consumers
  
