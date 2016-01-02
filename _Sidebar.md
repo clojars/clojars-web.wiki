@@ -1,5 +1,6 @@
 ## Clojars help topics
 * [[About]] (and FAQ)
+* [[Mirrors]]
 * [[Contact]]
 * [[Contributing]]
 * [[Data]] (and API)
