@@ -13,4 +13,8 @@ to your `:user` profile in `~/.lein/profiles.clj`.
 
 ## Boot
 
+Coming soon.
+
 ## Maven
+
+See https://maven.apache.org/guides/mini/guide-mirror-settings.html - just be sure to set the `<mirrorOf>` to the same id you are using for Clojars.
