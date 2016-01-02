@@ -13,11 +13,15 @@ to your `:user` profile in `~/.lein/profiles.clj`.
 
 ## Boot
 
+add:
+
 ```clojure
-(set-env!
+(merge-env!
   :mirrors {#"clojars" {:name "clojars mirror"
                         :url "<mirror-url>"}})
 ```
+
+to your `~/.boot/profile.boot` script.
 
 > **Note:** Boot does not currently support using mirrors for the initial downloading of its own
 > dependencies (eg., the first time a new version of Boot is run).
