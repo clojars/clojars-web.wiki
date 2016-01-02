@@ -15,6 +15,15 @@ to your `:user` profile in `~/.lein/profiles.clj`.
 
 Coming soon.
 
+```clojure
+(set-env!
+  :mirrors {#"clojars" {:name "clojars mirror"
+                        :url "<mirror-url>"}})
+```
+
+> **Note:** Boot does not currently support using mirrors for the initial downloading of its own
+> dependencies (eg., the first time a new version of Boot is run).
+
 ## Maven
 
 See https://maven.apache.org/guides/mini/guide-mirror-settings.html - just be sure to set the `<mirrorOf>` to the same id you are using for Clojars.
