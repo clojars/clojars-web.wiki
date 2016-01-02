@@ -13,8 +13,6 @@ to your `:user` profile in `~/.lein/profiles.clj`.
 
 ## Boot
 
-Coming soon.
-
 ```clojure
 (set-env!
   :mirrors {#"clojars" {:name "clojars mirror"
