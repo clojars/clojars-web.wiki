@@ -11,7 +11,6 @@ Please report bugs and jar/group deletion requests (see [FAQ](About)) using the 
 The caretakers of the clojars.org server are currently:
 
 * [Toby Crawley](https://github.com/tobias) aka **tcrawley** (owner)
-* [Phil Hagelberg](https://github.com/technomancy) aka **technomancy**
-* [Alex Osborne](https://github.com/ato/) aka **ato**
+* [Daniel Compton](https://github.com/danielcompton) aka **danielcompton**
 
 If you need to contact the caretakers privately you can email contact@clojars.org.
