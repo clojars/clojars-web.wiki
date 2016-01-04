@@ -27,3 +27,4 @@ feel free to add it.
 ## Search Index Consumers
 
 * [Leiningen](http://leiningen.org) (via `lein search`)
+* [VersionEye](https://www.versioneye.com/Clojure)
