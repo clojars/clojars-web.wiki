@@ -6,53 +6,78 @@ below for your particular build tool.
 
 ## Leiningen
 
-add:
+{{TODO: add info about offline mode}}
+
+There are two types of repositories in Leiningen:
+
+* `:repositories` - used for project dependencies
+* `:plugin-repositories` - used for plugins and their dependencies
+
+For lein to work properly when clojars is down, you may need to set
+both of these, possibly in different places.
+
+You can replace the clojars repo system-wide by adding the following
+to your `~/.lein/profiles.clj`:
 
 ```clojure
-:mirrors {#"clojars" {:name "clojars mirror"
-                      :url "<mirror-url>"}}
+:user {:repositories ^:replace
+         [["central" {:url "http://repo1.maven.org/maven2" :snapshots false}]
+          ["clojars" {:url "<mirror-url>"}]]
+       ;; other :user profile settings...
+       }
 ```
 
-to your `:user` profile in `~/.lein/profiles.clj`.
+You need the `^:replace` metadata is required to force lein to replace
+the existing repo list, and since you are replacing the list, you have
+to include all the other default repo as well. If you have projects
+that have custom repos added in `project.clj`, you will need to add
+them to the above list (or merge the full list in to the
+`:repositories` in your `project.clj`, and include the `^:replace`
+metadata). Lein will complain about `:repositories` being in the
+`:user` profile, but will still work.
 
-> **Note:** If that doesn't work (you still get errors about lein
-> attempting to connect to clojars.org), it may be caused by an issue
-> with your plugins or lein itself when trying to resolve plugins -
-> we're trying to figure out the root cause now. Please file an
-> [issue](https://github.com/clojars/clojars-web/issues) with the contents of your `~/.lein/profile.clj` and your
-> `project.clj`, and try the following to see if they help:
+If you need to use plugins outside of a project (this includes
+templates to the `new` task), you'll need to put the following in
+`~/.lein/profiles.clj`:
 
-> 1. Add the mirror specification directly to your `project.clj` instead
->    of to `~/.lein/profiles.clj`. The two should be equivalent, but
->    some users have reported that this helped.
-> 2. Fully replace the `:repositories` for your project, setting the
->    clojars repo to the mirror:
->
->    ```clojure
->     :repositories ^:replace
->       [["central" {:url "http://repo1.maven.org/maven2" :snapshots false}]
->        ["clojars" {:url "<mirror-url>"}]]
->    ```
->
-> If one of these does indeed work for you, please still file an issue so
-> we can track down the root cause.
-   
+```clojure
+:user {:plugin-repositories ^:replace
+         [["central" {:url "http://repo1.maven.org/maven2" :snapshots false}]
+          ["clojars" {:url "<mirror-url>"}]]
+     ;; other :user profile settings...
+     }
+```
+
+Due to [an issue with
+Leiningen](https://github.com/technomancy/leiningen/issues/2059),
+you'll also need to set the `:plugin-repositories` in your
+`project.clj` if you have any project-level plugins.
+
+If these steps don't work for you, Please file an
+[issue](https://github.com/clojars/clojars-web/issues) with the
+contents of your `~/.lein/profile.clj` and your `project.clj`, along
+with the output of `lein version`.
+
 
 ## Boot
 
-add:
+add the following to your `build.boot`:
 
 ```clojure
-(merge-env!
-  :mirrors {#"clojars" {:name "clojars mirror"
-                        :url "<mirror-url>"}})
+(set-env!
+  :repositories  
+         [["central" {:url "http://repo1.maven.org/maven2" :snapshots false}]
+          ["clojars" {:url "<mirror-url>"}]])
 ```
 
-to your `~/.boot/profile.boot` script.
+> **Note:** Boot does not currently support overriding repos for the
+> initial downloading of its own dependencies (eg., the first time a
+> new version of Boot is run).
 
-> **Note:** Boot does not currently support using mirrors for the initial downloading of its own
-> dependencies (eg., the first time a new version of Boot is run).
+If these steps don't work for you, Please file an
+[issue](https://github.com/clojars/clojars-web/issues).
 
 ## Maven
 
-See https://maven.apache.org/guides/mini/guide-mirror-settings.html - just be sure to set the `<mirrorOf>` to the same id you are using for Clojars.
+Simply override the url for the clojars repository, either in your
+`~/.m2/settings.xml` or the `pom.xml` of the project.
