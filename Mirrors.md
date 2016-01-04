@@ -29,7 +29,7 @@ to your `~/.lein/profiles.clj`:
 
 You need the `^:replace` metadata is required to force lein to replace
 the existing repo list, and since you are replacing the list, you have
-to include all the other default repo as well. If you have projects
+to include the other default repo as well. If you have projects
 that have custom repos added in `project.clj`, you will need to add
 them to the above list (or merge the full list in to the
 `:repositories` in your `project.clj`, and include the `^:replace`
@@ -61,7 +61,7 @@ with the output of `lein version`.
 
 ## Boot
 
-add the following to your `build.boot`:
+add the following to your `~/.boot/profile.boot`:
 
 ```clojure
 (set-env!
@@ -70,8 +70,14 @@ add the following to your `build.boot`:
           ["clojars" {:url "<mirror-url>"}]])
 ```
 
-> **Note:** Boot does not currently support overriding repos for the
-> initial downloading of its own dependencies (eg., the first time a
+This will override the existing repo list, and since you are replacing
+the list, you have to include the other default repo as well. If
+you have projects that have custom repos added in `build.boot`, you
+will need to add them to the above list (or set the full list in 
+in your `build.boot`.
+
+> **Note:** Boot does not currently support overriding repos for the 
+> initial downloading of its own dependencies (eg., the first time a 
 > new version of Boot is run).
 
 If these steps don't work for you, Please file an
