@@ -1,6 +1,6 @@
 Clojars is a community maintained repository for open source Clojure libraries.
 
-Our goal is to encourage authors to make their projects available for [automation tools](http://leiningen.org/) to use, by making it convenient enough that it's almost more work not to. :-)
+Our goal is to encourage authors to make their projects available for automation tools like [Leiningen](http://leiningen.org/) or [Boot](http://boot-clj.com/) to use, by making it convenient enough that it's almost more work not to. :-)
 
 ## FAQ
 
@@ -15,6 +15,7 @@ If you don't know what you're looking for we recommend these resources:
 * [ClojureSphere](http://www.clojuresphere.com/) &mdash; Browse the open-source Clojure ecosystem (auto-generated)
 
 ### Can I show the latest version on my project page?
+
 Add `/latest-version.svg` to the end of the project page URL and embed it as an image.
 
 For example in a Markdown README.md use this:
@@ -57,9 +58,7 @@ If you would like a name reserved because you own the project but never want it 
 
 ### Who looks after Clojars?
 
-Clojars is voluntarily maintained by individual community members and nobody works on it full time.  If you'd like to get involved please join the [clojars-maintainers mailing list](https://groups.google.com/group/clojars-maintainers).  Discussions among maintainers also happen in the #leiningen channel on irc.freenode.org.
-
-Hosting of the releases.clojars.org repository on S3 is sponsored by [Heroku](http://www.heroku.com/).
+Clojars is voluntarily maintained by individual community members and nobody works on it full time.  If you'd like to get involved please join the [clojars-maintainers mailing list](https://groups.google.com/group/clojars-maintainers).  Discussions among maintainers also happen in #clojars on the [Clojurians Slack](https://clojurians.slack.com/messages/clojars/).
 
 See [[Contact]] for the current caretakers of the clojars.org server.
 
