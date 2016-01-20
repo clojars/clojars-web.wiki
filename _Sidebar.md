@@ -7,7 +7,6 @@
 * [[Groups]]
 * [[Glossary]]
 * [[Pushing]]
-* [[Releases]]
 * [[SSH Keys]]
 * [[Tutorial]]
 * [[Tool Ecosystem]]
