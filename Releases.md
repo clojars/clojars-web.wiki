@@ -1,0 +1,1 @@
+The releases repo has been removed, see [#415](https://github.com/clojars/clojars-web/issues/415) for details.
