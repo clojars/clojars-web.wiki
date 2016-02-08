@@ -20,7 +20,6 @@ If you don't know what you're looking for we recommend these resources:
 
 * [Clojure Toolbox](http://www.clojure-toolbox.com/) &mdash; A categorised directory of libraries and tools (manually curated)
 * [Library Directory at clojure-doc.org](http://clojure-doc.org/articles/ecosystem/libraries_directory.html) &mdash; A categorised and annotated directory of libraries (manually curated)
-* [ClojureSphere](http://www.clojuresphere.com/) &mdash; Browse the open-source Clojure ecosystem (auto-generated)
 
 ### Can I show the latest version on my project page?
 
