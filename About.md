@@ -4,6 +4,14 @@ Our goal is to encourage authors to make their projects available for automation
 
 ## FAQ
 
+### How do I delete a jar?
+
+Deletion of entire projects or particular versions is discouraged as you will break anyone's build that depends on the project or version. There is also a cost associated with deletion, as it requires an admin's time. If you're sure nobody is using your jar or absolutely must remove it [open an issue](https://github.com/ato/clojars-web/issues) against the Clojars GitHub project. If you need it done privately [contact the server caretakers](Contact). Before doing so, push a new revision with "Delete me" in the description in order to prove you're the owner of the project.
+
+If you just want to mark your project deprecated push a new version with the prefix "DEPRECATED: " in the description in your project.clj or POM.
+
+If you'd like to discuss the policy or implement an alternative mechanism see [issue #9](https://github.com/ato/clojars-web/issues/9).
+
 ### How do I find libraries?
 
 If you know the name of the project you're looking for, Clojars provides a basic search box.  [Offline search indexes](https://clojars.org/repo/.index/) are also available for searching from tools like Leiningen and Eclipse.
@@ -61,14 +69,6 @@ If you would like a name reserved because you own the project but never want it 
 Clojars is voluntarily maintained by individual community members and nobody works on it full time.  If you'd like to get involved please join the [clojars-maintainers mailing list](https://groups.google.com/group/clojars-maintainers).  Discussions among maintainers also happen in #clojars on the [Clojurians Slack](https://clojurians.slack.com/messages/clojars/).
 
 See [[Contact]] for the current caretakers of the clojars.org server.
-
-### How do I delete a jar?
-
-Deletion of entire projects or particular versions is discouraged as you will break anyone's build that depends on the project or version. There is also a cost associated with deletion, as it requires an admin's time. If you're sure nobody is using your jar or absolutely must remove it [open an issue](https://github.com/ato/clojars-web/issues) against the Clojars GitHub project. If you need it done privately [contact the server caretakers](Contact). Before doing so, push a new revision with "Delete me" in the description in order to prove you're the owner of the project.
-
-If you just want to mark your project deprecated push a new version with the prefix "DEPRECATED: " in the description in your project.clj or POM.
-
-If you'd like to discuss the policy or implement an alternative mechanism see [issue #9](https://github.com/ato/clojars-web/issues/9).
 
 ### Can I run my own repository using clojars-web?
 
