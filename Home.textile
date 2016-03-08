@@ -1,4 +1,4 @@
 Welcome to the "Clojars.org":http://clojars.org wiki. Please browse the topics listed to the right. You might like to start with the [[tutorial]].
 
-If you're still having trouble with something, try asking in #clojars on "irc.freenode.org":http://freenode.net/using_the_network.shtml or #clojars on the "Clojurians Slack":https://clojurians.slack.com/messages/clojars/.
+If you're still having trouble with something, try asking in #clojars on "irc.freenode.net":http://freenode.net/using_the_network.shtml or #clojars on the "Clojurians Slack":https://clojurians.slack.com/messages/clojars/.
 
