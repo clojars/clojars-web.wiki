@@ -57,3 +57,16 @@ It is possible to have [encrypted credentials](http://maven.apache.org/guides/mi
     boot build-jar push-release
 
 This will prompt you for your username and password, but you can specify it as environment variables too.
+
+## Validations
+
+When you deploy to clojars, the deployment must pass a set of validations before being finalized to the repository. If any validations fail, the deployment will be rejected with an appropriate error message and nothing will be written to the repository. The following things are validated:
+
+* a pom file was uploaded
+* the pom parses successfully (is readable)
+* the group, name, and version are of a valid format
+* the group, name, and version  values in the pom match those in the url
+* this isn't a redeploy of a non-SNAPSHOT version 
+* a jar was uploaded if the pom packaging is jar 
+* the provided checksums match the artifacts
+* if any signature is uploaded, then every artifact has a signature
