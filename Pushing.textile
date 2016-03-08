@@ -1,7 +1,5 @@
 __Pushing__ is the process of uploading a jar to the Clojars repository so that others can use it.
 
-Note that you can only push to the Classic repository; files can be promoted to the [[Releases]] repository only from the Classic repository.
-
 h2. leiningen 2.0.0
 
 bc. lein deploy clojars
