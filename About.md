@@ -41,7 +41,7 @@ Version strings must consist solely of ASCII letters, numbers, dots, pluses, hyp
 
 ### Why can't I redeploy a non-SNAPSHOT version?
 
-Once a non-SNAPSHOT version has been deployed, it is immutable (barring a valid [deletion request](#how-do-i-delete-a-jar)). This allows repeatability, since it's safe to assume that every locally-cached copy of the version is identical.
+Once a non-SNAPSHOT version has been deployed, it is immutable (barring a valid [deletion request](#how-do-i-delete-a-jar)). This allows repeatability, since it's safe to assume that every locally-cached copy of the version is identical. Note that we strive to make deployments atomic, so in the case of a timeout or network error during deployment, you should be able to redeploy, since the previous deployment shouldn't have been copied to the actual repo. 
 
 See the [mailing list discussion](https://groups.google.com/d/msg/clojars-maintainers/y5z8mjZkcNc/E8_GFFCMCGkJ) for more details.
 
