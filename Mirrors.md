@@ -21,9 +21,9 @@ You can replace the clojars repo system-wide by adding the following
 to your `~/.lein/profiles.clj`:
 
 ```clojure
-:user {:repositories [["clojars" {:url "\<mirror-url>"}]]
+:user {:repositories [["clojars" {:url "{{mirror-url}}"}]]
        ;; deploy-repositories is optional
-       :deploy-repositories [["clojars" {:url "\<mirror-url>" :username :gpg :password :gpg}]]
+       :deploy-repositories [["clojars" {:url "{{mirror-url}}" :username :gpg :password :gpg}]]
        ;; other :user profile settings...
        }
 ```
