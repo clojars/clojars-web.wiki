@@ -8,33 +8,27 @@ below for your particular build tool.
 
 {{TODO: add info about offline mode}}
 
-There are two types of repositories in Leiningen:
+There are three types of repositories in Leiningen:
 
 * `:repositories` - used for project dependencies
 * `:plugin-repositories` - used for plugins and their dependencies
+* `:deploy-repositories` - used for deploying (overrides `:repositories` with the same name)
 
 For lein to work properly when clojars is down, you may need to set
-both of these, possibly in different places.
+the first two, possibly in different places. To deploy to a mirror or beta Clojars server, you will need to set the third one in your `~/.lein/profiles.clj`.
 
 You can replace the clojars repo system-wide by adding the following
 to your `~/.lein/profiles.clj`:
 
 ```clojure
-:user {:repositories ^:replace
-         [["central" {:url "http://repo1.maven.org/maven2" :snapshots false}]
-          ["clojars" {:url "<mirror-url>"}]]
+:user {:repositories [["clojars" {:url "<mirror-url>"}]]
+       ;; deploy-repositories is optional
+       :deploy-repositories [["clojars" {:url "<mirror-url>" :username :gpg :password :gpg}]]
        ;; other :user profile settings...
        }
 ```
 
-You need the `^:replace` metadata is required to force lein to replace
-the existing repo list, and since you are replacing the list, you have
-to include the other default repo as well. If you have projects
-that have custom repos added in `project.clj`, you will need to add
-them to the above list (or merge the full list in to the
-`:repositories` in your `project.clj`, and include the `^:replace`
-metadata). Lein will complain about `:repositories` being in the
-`:user` profile, but will still work.
+Lein will complain about `:repositories` being in the `:user` profile, but will still work.
 
 If you need to use plugins outside of a project (this includes
 templates to the `new` task), you'll need to put the following in
