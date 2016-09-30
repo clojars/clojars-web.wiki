@@ -68,5 +68,3 @@ Now try pushing again:
 bc. lein deploy clojars
 
 Older versions of Leiningen (1.x) don't use https for Clojars and won't be able to push directly; see [[pushing]] for instructions on how to force https.
-
-Once your library is deployed, you can promote it to the [[Releases]] repository too.
