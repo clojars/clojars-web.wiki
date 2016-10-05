@@ -8,22 +8,19 @@ below for your particular build tool.
 
 {{TODO: add info about offline mode}}
 
-There are three types of repositories in Leiningen:
+There are two types of repositories read by Leiningen:
 
 * `:repositories` - used for project dependencies
 * `:plugin-repositories` - used for plugins and their dependencies
-* `:deploy-repositories` - used for deploying (overrides `:repositories` with the same name)
 
 For lein to work properly when clojars is down, you may need to set
-the first two, possibly in different places. To deploy to a mirror or beta Clojars server, you will need to set the third one in your `~/.lein/profiles.clj`.
+them, possibly in different places.
 
 You can replace the clojars repo system-wide by adding the following
 to your `~/.lein/profiles.clj`:
 
 ```clojure
 :user {:repositories [["clojars" {:url "{{mirror-url}}"}]]
-       ;; deploy-repositories is optional
-       :deploy-repositories [["clojars" {:url "{{mirror-url}}" :username :gpg :password :gpg}]]
        ;; other :user profile settings...
        }
 ```
@@ -35,9 +32,7 @@ templates to the `new` task), you'll need to put the following in
 `~/.lein/profiles.clj`:
 
 ```clojure
-:user {:plugin-repositories ^:replace
-         [["central" {:url "http://repo1.maven.org/maven2" :snapshots false}]
-          ["clojars" {:url "<mirror-url>"}]]
+:user {:plugin-repositories [["clojars" {:url "<mirror-url>"}]]
      ;; other :user profile settings...
      }
 ```
@@ -68,7 +63,7 @@ This will override the existing repo list, and since you are replacing
 the list, you have to include the other default repo as well. If
 you have projects that have custom repos added in `build.boot`, you
 will need to add them to the above list (or set the full list in 
-in your `build.boot`.
+in your `build.boot`).
 
 > **Note:** Boot does not currently support overriding repos for the 
 > initial downloading of its own dependencies (eg., the first time a 
