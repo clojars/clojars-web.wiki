@@ -8,7 +8,7 @@ There are 2 types of terms:
 - A `phrase` is just a bunch of words grouped by quotes, like `"sql builder"`
 
 ### Boolean operators
-Terms can be combined with operators in order to build less simple queries:
+Terms can be combined with operators in order to build more complex queries:
 - `AND` matches both terms, i.e. `google AND oauth`
 - `NOT` excludes the term after NOT, i.e. `auth NOT SNAPSHOT`
 - `OR` matches if either of the terms is present, i.e. `ldap OR saml`
