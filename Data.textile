@@ -101,7 +101,7 @@ There is a combined file of downloads for all time at
 
 New stat files and the combined all.edn file are generated daily. Older stat files are immutable and can be cached indefinitely. *N.B.* There are some gaps in the date range. You can see a list of all stat files at 
 
-"https://clojars.org/stats/":https://clojars.org/stats/all.edn. 
+"https://clojars.org/stats/":https://clojars.org/stats/. 
 
 h2. Rsync the whole repository
 
