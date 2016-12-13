@@ -1,10 +1,18 @@
+## Running an internal proxy or mirror of Clojars
+
+If you or your company is mirroring or proxying Clojars, it is recommended you subscribe to the very low traffic [Clojars Mirrors](https://groups.google.com/forum/#!members/clojars-mirrors) mailing list. This will be used to send updates when there are changes that may affect you. 
+
+Membership to this mailing list is hidden, so you can subscribe to it without revealing you or your companies use of Clojars.
+
+## Using an official mirror
+
 If [Clojars](http://clojars.org) goes down, you can still read from
 the repo (but not deploy new artifacts) by using a mirror. See
 [MIRRORS](https://github.com/clojars/clojars-web/blob/master/MIRRORS)
 for a list of official public mirrors, then follow the directions
 below for your particular build tool.
 
-## Leiningen
+### Leiningen
 
 {{TODO: add info about offline mode}}
 
@@ -48,7 +56,7 @@ contents of your `~/.lein/profile.clj` and your `project.clj`, along
 with the output of `lein version`.
 
 
-## Boot
+### Boot
 
 add the following to your `~/.boot/profile.boot`:
 
@@ -72,7 +80,7 @@ in your `build.boot`).
 If these steps don't work for you, Please file an
 [issue](https://github.com/clojars/clojars-web/issues).
 
-## Maven
+### Maven
 
 Simply override the url for the clojars repository, either in your
 `~/.m2/settings.xml` or the `pom.xml` of the project.
