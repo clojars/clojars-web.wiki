@@ -39,6 +39,10 @@ Project and group names must consist solely of ASCII lowercase letters, numbers,
 
 Version strings must consist solely of ASCII letters, numbers, dots, pluses, hyphens, and underscores, and are checked against `#"^[a-zA-Z0-9_.+-]+$"`. The reasons for these restrictions are the same as our [group/artifact restrictions](#valid-name).
 
+### Why can't I deploy something that uses a group & artifact name that exists on Maven Central?
+
+Clojars no longer allows deployments that shadow artifacts in [Maven Central](http://search.maven.org). Allowing them is a security hole - depending on the order of the repositories a user is using, it may be possible that the version from Clojars is downloaded instead of the one from Maven Central. And since Clojars doesn't verify that accounts actually own the domain for the group they are deploying, it would be possible for someone to use Clojars as a vector for delivering a compromised artifact in place of one provided by Maven Central. Since you can't build Clojure projects without Maven Central (or a mirror of it) in your repositories (primarily because Clojure itself is distributed via Maven Central), there's no need to deploy artifacts to both repositories. 
+
 ### Why can't I redeploy a non-SNAPSHOT version?
 
 Once a non-SNAPSHOT version has been deployed, it is immutable (barring a valid [deletion request](#how-do-i-delete-a-jar)). This allows repeatability, since it's safe to assume that every locally-cached copy of the version is identical. Note that we strive to make deployments atomic, so in the case of a timeout or network error during deployment, you should be able to redeploy, since the previous deployment shouldn't have been copied to the actual repo. 
