@@ -9,7 +9,7 @@ Our goal is to encourage authors to make their projects available for automation
 We will delete JARs for two reasons:
 
 * There is a security vulnerability in a published JAR, i.e. malicious code
-* Private credentials have been included in the JAR. 
+* Private credentials or code have been included in the JAR. 
 
 Deletion of entire projects or particular versions is discouraged as you will break anyone's build that depends on the project or version. There is also a cost associated with deletion, as it requires an admin's time. If you absolutely must remove it [open an issue](https://github.com/ato/clojars-web/issues) against the Clojars GitHub project. If you need it done privately [contact the server caretakers](Contact). Before doing so, push a new revision with "Delete me" in the description in order to prove you're the owner of the project.
 
