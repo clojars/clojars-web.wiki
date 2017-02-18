@@ -66,6 +66,7 @@ When you deploy to clojars, the deployment must pass a set of validations before
 * the pom parses successfully (is readable)
 * the group, name, and version are of a valid format
 * the group, name, and version  values in the pom match those in the url
+* the group and name don't already exist on [Maven Central](https://search.maven.org/)
 * this isn't a redeploy of a non-SNAPSHOT version 
 * a jar was uploaded if the pom packaging is jar 
 * the provided checksums match the artifacts
