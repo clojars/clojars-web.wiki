@@ -43,6 +43,13 @@ Add @&format=json@ to the end of the normal search URL to get a JSON version of 
 
 If the search query is invalid, the response will have a status of 400, and have only an @error@ key ("example":https://clojars.org/search?q=incanter+AND&format=json).
 
+h2. XML search results
+
+Add @&format=xml@ to the end of the normal search URL to get a XML version of the results (click to see the format):
+
+"https://clojars.org/search?q=incanter&format=xml":https://clojars.org/search?q=incanter&format=xml
+
+If the search query is invalid, the response will have a status of 400, and have only an @error@ element ("example":https://clojars.org/search?q=incanter+AND&format=xml).
 
 h2. List of POM files
 
