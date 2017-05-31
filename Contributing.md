@@ -39,6 +39,16 @@ provide sponsorship, [get in touch](mailto:contact@clojars.org).
 You can see the list of other supporters on our
 [backers](https://www.bountysource.com/teams/clojars/backers/) page.
 
+You can also donate to the Software Freedom Conservancy which sponsors Clojars and provides us with legal, accounting, e.t.c.
+
+<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+<input type="hidden" name="cmd" value="_s-xclick">
+<input type="hidden" name="hosted_button_id" value="CXEQ6V4DH9NNW">
+<input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif" border="0" name="submit" alt="PayPal - The safer, easier way to pay online!">
+<img alt="" border="0" src="https://www.paypalobjects.com/en_US/i/scr/pixel.gif" width="1" height="1">
+</form>
+
+
 ## Donate ???
 
 If you have another idea of a way you can help with Clojars,
