@@ -10,5 +10,6 @@
 * [[Pushing]] 
 * [[Search Query Syntax]]
 * [[SSH Keys]]
+* [[Stable SNAPSHOT Identifiers]]
 * [[Tool Ecosystem]]
 * [[Tutorial]]
