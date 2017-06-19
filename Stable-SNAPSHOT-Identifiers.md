@@ -11,14 +11,14 @@ Let's assume we have a project `clojars/test` and deploy a snapshot `0.1.0-SNAPS
 Now a day later we discover a bug in our SNAPSHOT and subsequently release another one:
 ```
 0.1.0-20170205.160151-1
-0.1.0-20170206.170424-1
-0.1.0-SNAPSHOT (points to 0.1.0-20170206.170424-1)
+0.1.0-20170206.170424-2
+0.1.0-SNAPSHOT (points to 0.1.0-20170206.170424-2)
 ```
 
 In your `project.clj` or `build.boot` you can now use any of the below:
 ```
 [clojars/test "0.1.0-20170205.160151-1"]
-[clojars/test "0.1.0-20170206.170424-1"]
+[clojars/test "0.1.0-20170206.170424-2"]
 [clojars/test "0.1.0-SNAPSHOT"]
 ```
 
