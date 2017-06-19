@@ -22,3 +22,5 @@ In your `project.clj` or `build.boot` you can now use any of the below:
 ```
 
 If you use `0.1.0-SNAPSHOT` your Maven client will check for a new SNAPSHOT release once a day, potentially changing the code of a dependency you are using without you noticing. If you use one of the time-based identifiers there is no automatic updating to watch out for. This of course also means that you need to check for new versions manually.
+
+> Note: Clojars maintains the full history of SNAPSHOT releases but not all Maven repositories do. So before using this technique with other Maven repositories, do check if they keep all SNAPSHOT versions.
