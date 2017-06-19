@@ -2,7 +2,7 @@ When a SNAPSHOT version is deployed to Clojars (or any other Maven repository) i
 
 ### An Example
 
-Let's assume we have a project `clojars/test` and deploy a snapshot `0.1.0-SNAPSHOT`. Once the deploy is complete the (flat list of) versions inside the Maven repository will roughly look like this:
+Let's assume we have a project `clojars/test` and deploy a snapshot `0.1.0-SNAPSHOT`. Once the deploy is complete the list of versions inside the Maven repository will roughly look like this:
 ```
 0.1.0-20170205.160151-1
 0.1.0-SNAPSHOT (points to the above)
