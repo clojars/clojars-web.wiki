@@ -1,14 +1,14 @@
 ## Clojars help topics
 * [[About]] (and FAQ)
-* [Deleting a JAR](https://github.com/clojars/clojars-web/wiki/About#how-do-i-delete-a-jar)
-* [[Search Query Syntax]]
-* [[Mirrors]]
 * [[Contact]]
 * [[Contributing]]
 * [[Data]] (and API)
-* [[Groups]]
+* [Deleting a JAR](https://github.com/clojars/clojars-web/wiki/About#how-do-i-delete-a-jar)
 * [[Glossary]]
-* [[Pushing]]
+* [[Groups]]
+* [[Mirrors]]
+* [[Pushing]] 
+* [[Search Query Syntax]]
 * [[SSH Keys]]
-* [[Tutorial]]
 * [[Tool Ecosystem]]
+* [[Tutorial]]
