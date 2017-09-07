@@ -88,7 +88,7 @@ Certainly! [Some people do](http://conjars.org/).  If it's publicly accessible p
 
 Not at all.  Clojars can be used with any tools that support the de facto standard [Maven 2 repository layout](http://docs.codehaus.org/display/MAVEN/Repository+Layout+-+Final).
 
-Leiningen can be used with any Maven 2 style repository including Central and private repositories.  See the [Leiningen deploy guide](https://github.com/technomancy/leiningen/blob/preview/doc/DEPLOY.md).
+Leiningen can be used with any Maven 2 style repository including Central and private repositories.  See the [Leiningen deploy guide](https://github.com/technomancy/leiningen/blob/master/doc/DEPLOY.md).
 
 There is a strong collaboration between the [Leiningen](http://leiningen.org/) and Clojars projects and they were born at the same time but they're intentionally complementary not coupled.
 
