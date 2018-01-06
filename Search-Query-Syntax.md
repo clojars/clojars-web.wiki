@@ -26,12 +26,13 @@ Do not use ? or * as the first character of a search
 
 The following fields are searchable using the `field-name:search-term` syntax (without the field prefix, all fields are searched):
 
-* `group-id` - `[group-id:com.cemerick](https://clojars.org/search?q=group-id%3Acom.cemerick)`
+* `group-id` - [`group-id:com.cemerick`](https://clojars.org/search?q=group-id%3Acom.cemerick)
 * `artifact-id` - `[artifact-id:clj*](https://clojars.org/search?q=artifact-id%3Aclj*)`
 * `version` - `[version:0.*](https://clojars.org/search?q=version%3A0.*)`
 * `description` - the description pulled from the pom: `[description:useful](https://clojars.org/search?q=description%3Auseful)`
 * `licenses` - a concatenation of any licenses listed in the pom: `[licenses:mit](https://clojars.org/search?q=licenses%3Amit)`
 * `url` - the homepage listed in the pom: `[url:gitlab.com](https://clojars.org/search?q=url%3Agitlab.com)`
 * `at` - the time the release was created. Times are best queried as ranges, either using the default Lucene syntax of specifying epoch times: `[at:[1515200516 TO 1515274516]](https://clojars.org/search?q=at%3A%5B1515200516+TO+1515274516%5D)` or as ISO-8601 datetime strings (a Clojars extension to Lucene's search syntax): `[at:[2017-12-24T00:00:00Z TO 2018-01-01T00:00:00Z]](https://clojars.org/search?q=at%3A%5B2017-12-24T00%3A00%3A00Z+TO+2018-01-01T00%3A00%3A00Z%5D)`
+
 
 > **See also:** Lucene's own [Query Syntax Tutorial](http://www.lucenetutorial.com/lucene-query-syntax.html).
