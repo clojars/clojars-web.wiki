@@ -17,7 +17,7 @@ If you just want to mark your project deprecated push a new version with the pre
 
 If you'd like to discuss the policy or implement an alternative mechanism see [issue #616](https://github.com/clojars/clojars-web/issues/616).
 
-*N.B.* If you have published private credentials, you should consider them to be compromised immediately and rotate them, the Clojars download stats do not include mirrors or rsync's, so a 0 download count does not indicate no-one has downloaded it.
+*N.B.* If you have published private credentials, you should consider them to be compromised immediately and rotate them. The Clojars download stats are not calculated in real-time, and do not include mirrors or rsync's, so a 0 download count does not indicate no-one has downloaded it.
 
 ### How do I find libraries?
 
