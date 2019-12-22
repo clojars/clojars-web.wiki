@@ -2,7 +2,7 @@
 
 If you or your company is mirroring or proxying Clojars, it is recommended you subscribe to the very low traffic [Clojars Mirrors](https://groups.google.com/forum/#!forum/clojars-mirrors) mailing list. This will be used to send updates when there are changes that may affect you. 
 
-Membership to this mailing list is hidden, so you can subscribe to it without revealing you or your companies use of Clojars.
+Membership to this mailing list is hidden, so you can subscribe to it without revealing you or your company's use of Clojars.
 
 ## Using an official mirror
 
