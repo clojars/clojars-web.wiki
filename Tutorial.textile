@@ -25,7 +25,7 @@ Note that the groupId is optional if it's the same as the artifactId.
 
 Now you can fire up your REPL of choice and start working on the library. Unless you have your editor already set up, it's simplest to just start with <kbd>lein repl</kbd>.
 
-As an Australian if I complain to an American friend about how it's 40 degrees outside and way they usually just give me a puzzled look.  So our example library is going to be a Celsius to Fahrenheit converter.  Change <code>too-hot/src/too_hot/core.clj</code>:
+As an Australian, if I complain to an American friend about how it's 40 degrees outside, they usually just give me a puzzled look.  So our example library is going to be a Celsius to Fahrenheit converter.  Change <code>too-hot/src/too_hot/core.clj</code>:
 
 bc.. (ns too-hot.core)
   
