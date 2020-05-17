@@ -4,7 +4,7 @@
 
     lein deploy clojars
 
-This will prompt you for your username and password. For your password, you will need to create a [[Deploy Token]]. It is also possible to have them read from an [encrypted file](https://github.com/technomancy/leiningen/blob/master/doc/DEPLOY.md#authentication).
+This will prompt you for your username and password. For your password, you will need to create one or more [[Deploy Tokens]]. It is also possible to have them read from an [encrypted file](https://github.com/technomancy/leiningen/blob/master/doc/DEPLOY.md#authentication).
 
 ## leiningen 1.x
 
