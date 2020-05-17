@@ -7,7 +7,7 @@
 * [[Glossary]]
 * [[Groups]]
 * [[Mirrors]]
-* [[Pushing]] 
+* [Deploying](https://github.com/clojars/clojars-web/wiki/Pushing)
 * [[Search Query Syntax]]
 * [[SSH Keys]]
 * [[Stable SNAPSHOT Identifiers]]
