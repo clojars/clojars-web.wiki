@@ -4,7 +4,7 @@
 
     lein deploy clojars
 
-This will prompt you for your username and password.  It is also possible to have them read from an [encrypted file](https://github.com/technomancy/leiningen/blob/master/doc/DEPLOY.md#authentication).
+This will prompt you for your username and password. For your password, you will need to create a [[Deploy Token]]. It is also possible to have them read from an [encrypted file](https://github.com/technomancy/leiningen/blob/master/doc/DEPLOY.md#authentication).
 
 ## leiningen 1.x
 
@@ -13,7 +13,7 @@ Add a deploy-repository for clojars to `~/.lein/init.clj`:
     (def settings
       {:deploy-repositories {"clojars-https" {:url "https://clojars.org/repo"
                                               :username "username"
-                                              :password "password"}}})
+                                              :password "deploy-token"}}})
 
 Then you can deploy with
 
@@ -38,7 +38,7 @@ Add authentication info to `settings.xml`:
         <server>
           <id>clojars</id>
           <username>username</username>
-          <password>password</password>
+          <password>deploy-token</password>
         </server>
       </servers>
     </settings>
@@ -57,6 +57,10 @@ It is possible to have [encrypted credentials](http://maven.apache.org/guides/mi
     boot build-jar push-release
 
 This will prompt you for your username and password, but you can specify it as environment variables too.
+
+## Deploy Tokens
+
+See [[Deploy Tokens]].
 
 ## Validations
 
