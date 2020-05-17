@@ -2,7 +2,7 @@
 
 To [deploy](https://github.com/clojars/clojars-web/wiki/Pushing) to Clojars, you will need to authenticate yourself. Deployment authentication is done via a **deploy token**. 
 
-**Note**: you can currently use your password to deploy instead of a deploy token, but that feature is deprecated, and will be removed on or around **2020-06-27**.
+**Note: you can currently use your password to deploy instead of a deploy token, but that feature is deprecated, and will be removed on or after 2020-06-27**.
 
 ## Creation
 
