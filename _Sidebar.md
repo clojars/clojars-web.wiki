@@ -4,10 +4,11 @@
 * [[Contributing]]
 * [[Data]] (and API)
 * [Deleting a JAR](https://github.com/clojars/clojars-web/wiki/About#how-do-i-delete-a-jar)
+* [Deploying](https://github.com/clojars/clojars-web/wiki/Pushing)
+* [[Deploy Tokens]]
 * [[Glossary]]
 * [[Groups]]
 * [[Mirrors]]
-* [Deploying](https://github.com/clojars/clojars-web/wiki/Pushing)
 * [[Search Query Syntax]]
 * [[SSH Keys]]
 * [[Stable SNAPSHOT Identifiers]]
