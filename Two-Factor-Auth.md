@@ -1,3 +1,5 @@
+**This describes a feature that is not yet released - see https://github.com/clojars/clojars-web/pull/758**
+
 Clojars supports requiring [two-factor authentication](https://en.wikipedia.org/wiki/Multi-factor_authentication) to log in that is configured on a per-account basis. 
 
 ## Enabling it
