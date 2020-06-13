@@ -70,6 +70,8 @@ What counts as evidence is at the discretion of the caretakers on a case by case
 
 If there is no clear evidence of ownership or if it is contradictory we will leave the group unchanged.  If there are two well known and long standing projects with the same name in dispute then we will leave the group unchanged.
 
+If the issue is a trademark dispute, we will attempt to resolve it by discussion among all of the involved parties. If that fails, we will follow the advice of our legal counsel.
+
 We recommend you choose unique, creative names for your projects and release them to a public repository early and often.
 
 If you would like a name reserved because you own the project but never want it released on Clojars then [open a ticket](https://github.com/ato/clojars-web/issues/new). You could even send us a pull request updating [clojars.db/reserved-names](https://github.com/ato/clojars-web/blob/master/src/clojars/db.clj#L17).
