@@ -18,7 +18,7 @@ To log in, you will need to provide your password and a TOTP code on the login p
 
 ## Recovery
 
-As noted above, you will receive a recovery code when you set up your two-factor authentication. If you lose access to your two-factor device, you can use this code to log in. Doing so will automatically disable your two-factor auth on your account. 
+As noted above, you will receive a recovery code when you set up your two-factor authentication. If you lose access to your two-factor device, you can use this code to log in. Doing so will automatically disable your two-factor auth on your account. **It is important that you keep this code, as it may be difficult for the Clojars admins to verify your identity to disable two-factor auth on your behalf**.
 
 ## Deploying after enabling two-factor auth
 
