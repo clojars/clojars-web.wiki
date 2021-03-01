@@ -14,4 +14,5 @@
 * [[Stable SNAPSHOT Identifiers]]
 * [[Tool Ecosystem]]
 * [[Tutorial]]
-* [[Two Factor Auth]]
+* [[Two Factor Auth]] 
+* [[Verified Group Names]]
