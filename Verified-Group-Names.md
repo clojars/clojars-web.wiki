@@ -14,7 +14,7 @@ The schedule for releasing this change should allow enough time for us to get th
   - `com.github.<github-username>` and `io.github.<github-username>` groups will be verified automatically when when you log in via GitHub
 - **2021-03-21**: 
   - login via GitLab will be released
-  - `com.gitlab.<gitlab-username>` groups verified automatically when you login via GitLab
+  - `com.gitlab.<gitlab-username>` and `io.gitlab.<gitlab-username>` groups verified automatically when you login via GitLab
 - **2021-04-18**: 
   - **creating new non-verified groups and creating new libraries in non-verified groups will be disabled**
 
@@ -35,13 +35,13 @@ No, you have quite a few automatically verified options if you don't have a doma
 - `org.clojars.<clojars-username>`: this group exists for each Clojars user, and is automatically verified. These groups have existed since the early days of Clojars, and have typically been used as sandboxes/for non-canonical forks. We recommend using net.clojars.<clojars-username> for "official" releases instead.
 - `net.clojars.<clojars-username>`: this group exists for each Clojars user, and is automatically verified
 - `com.github.<github-username>` / `io.github.<github-username>`: both of these groups will be verified automatically when you login via GitHub after 2021-03-07. See below if you want to verify `(com|io).github.<github-organization-name>`.
-- `com.gitlab.<gitlab-username>`: this group will be verified automatically when you login via GitLab after 2021-03-21. See below if you want to verify `com.gitlab.<gitlab-organization-name>`.
+- `com.gitlab.<gitlab-username>` / `io.gitlab.<gitlab-username>`: both of these groups will be verified automatically when you login via GitLab after 2021-03-21. See below if you want to verify `(com|io).gitlab.<gitlab-organization-name>`.
 
 ### How do I verify a group name?
 
 If you aren't using one of the auto-verified group names above, you will need to [open a verification request][4] with the Clojars staff. 
 
-If the group name matches a GitHub/GitLab organization name (`com.github.<org>`/`com.gitlab.<org>`/`io.github.<org>`), then we'll ask you to create a public repository with a specific name under that organization to prove ownership.
+If the group name matches a GitHub/GitLab organization name (`com.github.<org>`/`com.gitlab.<org>`/`io.github.<org>`/`io.gitlab.<org>`), then we'll ask you to create a public repository with a specific name under that organization to prove ownership.
 
 If the group name is some other reverse-domain-based name, we'll ask you to create a TXT DNS record under that domain (or some alternate method) to prove ownership.
 
