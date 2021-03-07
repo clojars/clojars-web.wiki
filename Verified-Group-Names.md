@@ -10,7 +10,7 @@ The schedule for releasing this change should allow enough time for us to get th
   - `net.clojars.<clojars-username>`/`org.clojars.<clojars-username>` groups are already verified for all existing and future users (see below for details)
   - the Clojars admins can start processing any manual verification requests (see below for details)
   - **creating new non-verified groups and creating new libraries in non-verified groups is still allowed**
-- **2021-03-07**:
+- **2021-03-07**: (_DONE_)
   - `com.github.<github-username>` and `io.github.<github-username>` groups will be verified automatically when when you log in via GitHub
 - **2021-03-21**: 
   - login via GitLab will be released
