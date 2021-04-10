@@ -19,25 +19,7 @@ If you want to get involved in the maintenance/development of Clojars, you can:
   
 ## Donate Money
 
-We're using [Bountysource (salt)](https://salt.bountysource.com/teams/clojars) to
-raise funds to support Clojars. The funds will be used for (in
-priority order):
-
-1. paying hosting costs
-2. building an emergency fund, in case the volunteer maintainers need
-   to work long hours to deal with a breach or failure, or we need to
-   hire outside expertise
-3. contract out large enhancements/improvements
-4. compensating the volunteer maintainers for their efforts
-
-If you are interested in donating, visit our
-[team page](https://salt.bountysource.com/teams/clojars) on
-Bountysource (salt). This is mainly designed for individual
-contributors currently - if you are a company wanting to 
-provide sponsorship, [get in touch](mailto:contact@clojars.org).
-
-You can see the list of other supporters on our
-[backers](https://www.bountysource.com/teams/clojars/backers/) page.
+Clojars development and maintenance (along with other community development) is sponsored by [Clojurists Together](https://www.clojuriststogether.org/). If you would like to support Clojars financially, consider donating to them.  
 
 
 ## Donate ???
