@@ -1,23 +1,9 @@
 *Pushing* is the process of uploading a jar to the Clojars repository so that others can use it.
 
-## leiningen 2.0.0
-
+## leiningen
     lein deploy clojars
 
 This will prompt you for your username and password. For your password, you will need to create one or more [[Deploy Tokens]]. It is also possible to have them read from an [encrypted file](https://github.com/technomancy/leiningen/blob/master/doc/DEPLOY.md#authentication).
-
-## leiningen 1.x
-
-Add a deploy-repository for clojars to `~/.lein/init.clj`:
-
-    (def settings
-      {:deploy-repositories {"clojars-https" {:url "https://clojars.org/repo"
-                                              :username "username"
-                                              :password "deploy-token"}}})
-
-Then you can deploy with
-
-    lein deploy clojars-https
 
 ## Maven
 
