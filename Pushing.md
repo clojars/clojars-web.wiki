@@ -1,9 +1,14 @@
 *Pushing* is the process of uploading a jar to the Clojars repository so that others can use it.
 
 ## leiningen
+
     lein deploy clojars
 
-This will prompt you for your username and password. For your password, you will need to create one or more [[Deploy Tokens]]. It is also possible to have them read from an [encrypted file](https://github.com/technomancy/leiningen/blob/master/doc/DEPLOY.md#authentication).
+This will prompt you for your username and password. For your password, you will to use a [[Deploy Token|Deploy Tokens]]. It is also possible to have them read from an [encrypted file](https://github.com/technomancy/leiningen/blob/master/doc/DEPLOY.md#authentication).
+
+## Clojure CLI
+
+The Clojure CLI/tools.deps.alpha doesn't have a built-in deployment mechanism, but there some community projects that implement it. [deps-deploy](https://github.com/slipset/deps-deploy) is the most commonly used one - see it's README for deploy instructions. 
 
 ## Maven
 
