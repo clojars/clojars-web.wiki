@@ -74,7 +74,7 @@ If the issue is a trademark dispute, we will attempt to resolve it by discussion
 
 We recommend you choose unique, creative names for your projects and release them to a public repository early and often.
 
-If you would like a name reserved because you own the project but never want it released on Clojars then [open a ticket](https://github.com/ato/clojars-web/issues/new). You could even send us a pull request updating [clojars.db/reserved-names](https://github.com/ato/clojars-web/blob/master/src/clojars/db.clj#L17).
+If you would like a name reserved because you own the project but never want it released on Clojars then [open an issue](https://github.com/clojars/administration/issues/new/choose) to claim the group name.
 
 ### Who looks after Clojars?
 
@@ -98,7 +98,7 @@ There is a strong collaboration between the [Leiningen](http://leiningen.org/) a
 
 Central targets the broader JVM ecosystem and is stewarded by [Sonatype](http://sonatype.com/). It aggregates the repositories of large projects like Apache and Codehaus and Sonatype's OSSRH for smaller projects.  Central has [stricter quality standards](https://docs.sonatype.org/display/Repository/Central+Sync+Requirements) and a manual approval process. Central has a lot more infrastructure and resources.
 
-Clojars is focused specifically on the Clojure community and is designed to have a low barrier to entry and lightweight, automated procedures.  It is voluntarily supported by individuals.
+Clojars is focused specifically on the Clojure community and is designed to have a low barrier to entry, but does have a [[manual group verification process|https://github.com/clojars/clojars-web/wiki/Groups#creating-a-group]].  It is voluntarily supported by individuals.
 
 Clojars is not designed to replace or compete with Central.  I'd encourage companies, larger projects and anyone who wants to target the wider JVM ecosystem to upload to Central not Clojars.  The easiest way to do that is via [Sonatype's OSSRH](http://central.sonatype.org/pages/ossrh-guide.html).
 
@@ -106,7 +106,6 @@ If you find the process of releasing to Central confusing and onerous, Clojars m
 
 Policy differences from Central's:
 
-* We disagree with [Central's naming recommendations](https://web.archive.org/web/20131227065250/https://docs.sonatype.org/display/Repository/Choosing+your+Coordinates) ([new version](http://central.sonatype.org/pages/requirements.html#correct-coordinates)).  See [[Groups]] for ours.
 * We don't currently [enforce jar signing or metadata requirements](https://docs.sonatype.org/display/Repository/Central+Sync+Requirements), but may in the future.
 * We don't perform manual policing or curation of the repository as we don't want to take on the role of a central authority.  We believe it's your responsibility to decide which projects you trust.  We would like to see a future with tools that make decentralized trust models more workable and convenient.
 
