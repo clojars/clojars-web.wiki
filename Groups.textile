@@ -1,35 +1,42 @@
-Every jar uploaded to Clojars.org belongs to a _group_, which corresponds to the Maven groupId. Groups act as a namespacing mechanism so that multiple users can upload different forks of a project. They are also used as a simple access-control mechanism: only users that are members of a group can push jars to it.  A new group is created automatically the first time someone pushes a jar to it.
+Every jar uploaded to Clojars.org belongs to a _group_, which corresponds to the Maven groupId. Groups act as a namespacing mechanism so that multiple users can upload different forks of a project. They are also used as a simple access-control mechanism: only users that are members of a group can push jars to it.
 
-By convention the Maven community uses a reversed domain name (like __org.apache.maven__) as the group name for a project to ensure uniqueness. Maven Central enforces this as a requirement for publishing there; Clojars does not. If you have a domain name that you control, you can use that as the group ID. Alternatively you can pick a unique, creative name for your project, e.g. <code>korma</code>, <code>ring</code>, <code>buddy</code>. *Update 2021*: Clojars will soon require that all new libraries have a verified group name, and that group name needs to be reverse-domain-based. See "Verified-Group-Names":Verified-Group-Names.
-
-If you don't specify a group in your <code>project.clj</code>, Leiningen will use the name of the artifact as the group.
+By convention the Maven community uses a reversed domain name (like __org.apache.maven__) as the group name for a project to ensure uniqueness. Maven Central enforces this as a requirement for publishing there; Clojars historically did not, but does require a verified reversed domain name group for any new projects created after *2021-04-18*. If you have a domain name that you control, you can use that as the group ID. Alternatively Clojars provides two default group names that are automatically verified for your account, and you can gain additional verified group names if you log in to Clojars via your GitHub or GitLab.com account. See below for more details.
 
 h2. Canonical group
 
-A canonical group is for the main, official version of a project.  Often, the group name is simply the same as the project or jar name.  In Leingingen you can simply specify the project name <code>foobar</code> as a shorthand for canonical version of a project <code>foobar/foobar</code>.
+A canonical group is for the main, official version of a project.  
 
 h2. Personal groups
 
-Each user automatically gets their own group named <code>org.clojars.username</code>. Personal groups are designed to hold things like throwaway alpha versions and forks of other projects.  They're long and ugly on purpose to encourage official releases to use canonical groups.
+Each user automatically gets their own verified groups named <code>org.clojars.username</code> and <code>net.clojars.username</code>. The <code>org</code> groups have historically been used to hold things like throwaway alpha versions and forks of other projects, but the <code>net</code> groups don't have that history. You are free to use either group as you like.
+
+If you have a GitHub or GitLab.com account, you can "log in via GitHub or GitLab.com":https://clojars.org/login. Doing so will create additional verified groups for you to use for your projects (<code>com.github.clojars-username</code> & <code>io.github.clojars-username</code> or <code>com.gitlab.clojars-username</code> & <code>io.gitlab.clojars-username</code>, respectively). 
 
 h2. Creating a group
 
-Groups are created automatically when you "push":pushing a jar to the repository. Simply specify the name you would like in your Leiningen project.clj:
+In order to use a new group, you have to verify it first, and it has to be a reverse domain name. You do so by "filing a support request with the Clojars administrators":https://github.com/clojars/administration/issues/new/choose and using a DNS <code>TXT</code> record to verify you have rights to use the domain as a group. See "Verified-Group-Names":Verified-Group-Names for the rationale behind this requirement. If you don't have a domain name you can use for a group, feel free to use one of the auto-created groups outlined above.
+
+Once the administration request is completed by an admin, the group will exist and you can push new projects to it.
+
+Once you have a group to use, simply specify it in your deploy tool configuration:
+
+Leiningen project.clj:
 
 <pre>
-(defproject mygroup/myproject "1.0"
+(defproject com.example/myproject "1.0"
   ...)
 </pre>
 
-or as the groupId in your Maven pom.xml:
+
+
+Maven pom.xml (for maven or "deps-deploy":https://github.com/slipset/deps-deploy :
 
 bc. <project>
-    <groupId>mygroup</groupId>
+    <groupId>com.example</groupId>
     <artifactId>myproject</artifactId>
     <version>1.0</version>
 </project>
 
-You can't create a group with the same name as an existing group or user.
 
 h2. Adding members to a group
 
