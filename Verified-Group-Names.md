@@ -6,7 +6,7 @@ In light of the [recent announcement][2] of a method to inject libraries into in
 
 The schedule for releasing this change should allow enough time for us to get the Clojars changes in place and to communicate the changes throughout the community:
 
-- **Today**: 
+- **2021-02-28**: 
   - `net.clojars.<clojars-username>`/`org.clojars.<clojars-username>` groups are already verified for all existing and future users (see below for details)
   - the Clojars admins can start processing any manual verification requests (see below for details)
   - **creating new non-verified groups and creating new libraries in non-verified groups is still allowed**
