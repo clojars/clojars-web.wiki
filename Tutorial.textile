@@ -1,9 +1,9 @@
 bq. **See also:** Leiningen's own "tutorial":https://github.com/technomancy/leiningen/blob/master/doc/TUTORIAL.md and "deploy guide.":https://github.com/technomancy/leiningen/blob/stable/doc/DEPLOY.md
 
-Hi!  Today I'll walk you through creating and building a simple library with Leiningen and pushing it to Clojars.org.  First up, install Leiningen:
+Hi!  Today I'll walk you through creating and building a simple library with Leiningen and pushing it to Clojars.org.  First up, install Leiningen (this assumes you are on Linux or MacOS - see "leiningen.org":https://leiningen.org for installing on other platforms):
 
 bc. cd ~/bin
-wget http://github.com/technomancy/leiningen/raw/preview/bin/lein
+wget https://raw.githubusercontent.com/technomancy/leiningen/stable/bin/lein
 chmod +x lein
 
 Our example library is going to be called <code>too-hot</code> so lets create a project skeleton for it.
@@ -15,7 +15,7 @@ Next open the Leiningen project file at <code>too-hot/project.clj</code> using y
 bc. (defproject too-hot "1.0.0"
   :description "A very simple Fahrenheit to Celsius converter."
   :url "http://github.com/kelvin/too-hot"
-  :dependencies [ [org.clojure/clojure "1.10.0"] ])
+  :dependencies [ [org.clojure/clojure "1.10.3"] ])
 
 This says that we want to use the latest version of Clojure.  If you need more dependencies for your project, try searching "Maven central":http://search.maven.org/ for Java libs and "Clojars":http://clojars.org/ for Clojure libraries, then just add them to your :dependencies list.  The format is:
 
@@ -46,25 +46,27 @@ bc. user> (too-hot.core/fahrenheit 40)
 user> (too-hot.core/celsius 104)
 40N
 
-Beaut, we're finished.  So lets now push the library to the Clojars repository so that other people can use it. Run
+Beaut, we're finished.  So lets now push the library to the Clojars repository so that other people can use it. First, we'll need to create a "deploy token":https://github.com/clojars/clojars-web/wiki/Deploy-Tokens to use in place in of our password. Then run
 
 bc. lein deploy clojars
+
+You'll be prompted for your username and password - enter your Clojars username and deploy token, respectively.
 
 Whoops, what happened?
 
 bc. Error deploying artifact 'too-hot:too-hot:jar': Error deploying artifact: Failed to transfer file: https://clojars.org/repo/too-hot/too-hot/1.0.0/too-hot-1.0.0.jar. Return code is: 401
 
-Here you see Clojars' groups in action.  When you push a jar a group is automatically created with you as its sole member.  You can add members by going to the group under "Your groups" on your dashboard and filling in a username to add. In this case I own the official <code>too-hot</code> group so you are unable to push to it.
+Here you see Clojars' groups in action. In order to deploy a project, you have to own the group it is in.  In this case I own the official <code>too-hot</code> group so you are unable to push to it.
 
-If you want to push your own version of somebody else's jar you'll have to put it under your group, to show it's your version and not the official one.  To do this, just qualify the project name by putting <code>org.clojars.username/</code> in front of it in your project.clj.  So for example, if your Clojars username is <code>username</code> change your project.clj to:
+If you want to push your own version of somebody else's jar you'll have to put it under your group, to show it's your version and not the official one.  To do this, just qualify the project name by putting <code>org.clojars.username/</code> in front of it in your project.clj.  So for example, if your Clojars username is <code>rokatanski</code> change your project.clj to:
 
-bc. (defproject org.clojars.username/too-hot "1.0.0"
+bc. (defproject org.clojars.rokatanski/too-hot "1.0.0"
   :description "A very simple Fahrenheit to Celsius converter."
   :url "http://github.com/kelvin/too-hot"
-  :dependencies [ [org.clojure/clojure "1.8.0"] ])
+  :dependencies [ [org.clojure/clojure "1.10.3"] ])
 
 Now try pushing again:
 
 bc. lein deploy clojars
 
-Older versions of Leiningen (1.x) don't use https for Clojars and won't be able to push directly; see [[pushing]] for instructions on how to force https.
+If you want to create your own groups for deploying projects, read our "Groups":https://github.com/clojars/clojars-web/wiki/Groups page for more details.
