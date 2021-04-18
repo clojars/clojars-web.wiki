@@ -1,4 +1,4 @@
-bq. **See also:** Leiningen's own "tutorial":https://github.com/technomancy/leiningen/blob/master/doc/TUTORIAL.md and "deploy guide.":https://github.com/technomancy/leiningen/blob/stable/doc/DEPLOY.md and our [[Clojure CLI instructions|Clojure-CLI-deps.edn]] 
+bq. **See also:** Leiningen's own "tutorial":https://github.com/technomancy/leiningen/blob/master/doc/TUTORIAL.md and "deploy guide":https://github.com/technomancy/leiningen/blob/stable/doc/DEPLOY.md and our [[Clojure CLI instructions|Clojure-CLI-deps.edn]].
 
 Hi!  Today I'll walk you through creating and building a simple library with Leiningen and pushing it to Clojars.org.  First up, install Leiningen (this assumes you are on Linux or MacOS - see "leiningen.org":https://leiningen.org for installing on other platforms):
 
