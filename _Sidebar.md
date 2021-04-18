@@ -1,5 +1,6 @@
 ## Clojars help topics
 * [[About]] (and FAQ)
+* [[Clojure-CLI-deps.edn]]
 * [[Contact]]
 * [[Contributing]]
 * [[Data]] (and API)
