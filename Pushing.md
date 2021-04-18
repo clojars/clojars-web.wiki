@@ -8,7 +8,7 @@ This will prompt you for your username and password. For your password, you will
 
 ## Clojure CLI
 
-The Clojure CLI/tools.deps.alpha doesn't have a built-in deployment mechanism, but there some community projects that implement it. [deps-deploy](https://github.com/slipset/deps-deploy) is the most commonly used one - see it's README for deploy instructions. 
+The Clojure CLI/tools.deps.alpha doesn't have a built-in deployment mechanism, but there some community projects that implement it. See [[Clojure-CLI-deps.edn]] for instructions. 
 
 ## Maven
 
