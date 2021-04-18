@@ -15,7 +15,7 @@ The schedule for releasing this change should allow enough time for us to get th
 - **2021-03-21**: **DONE**
   - login via GitLab will be released
   - `com.gitlab.<gitlab-username>` and `io.gitlab.<gitlab-username>` groups verified automatically when you login via GitLab
-- **2021-04-18**: 
+- **2021-04-18**: **DONE** 
   - **creating new non-verified groups and creating new libraries in non-verified groups will be disabled**
 
 [2]: https://medium.com/@alex.birsan/dependency-confusion-4a5d60fec610
