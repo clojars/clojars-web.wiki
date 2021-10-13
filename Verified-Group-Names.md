@@ -35,6 +35,8 @@ If the group name is some other reverse-domain-based name, we'll ask you to crea
 
 If the group name isn't reverse-domain-based, it won't be verified.
 
+If the group name is a github/gitlab organisation name you will need to prove your clojars user has sufficient priveleges in your git hosts organisation.  To do this need to create an empty public repository in your github/gitlab organisation with the following name pattern `clojars-<your-clojars-username>` and notify us by [filing a group verification support issue on our clojars-administration repo](https://github.com/clojars/administration/issues/new/choose).
+
 If this is a new group (no libraries have yet been released to it), you will need to verify it before deploying the library after 2021-04-18.
 
 [4]: https://github.com/clojars/administration/issues/new?template=group_verification.md
