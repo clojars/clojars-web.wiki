@@ -1,22 +1,10 @@
-In light of the [recent announcement][2] of a method to inject libraries into internal builds by shadowing internal names (aka 'Dependency Confusion'), we have decided to take steps to make Clojars more secure. Clojars will soon require that all **new** libraries have a verified group name, and that group name needs to be reverse-domain-based. This will help protect against Clojars being used in the following attack vectors:
+In light of the [recent announcement][2] of a method to inject libraries into internal builds by shadowing internal names (aka 'Dependency Confusion'), we have decided to take steps to make Clojars more secure. Clojars now requires that all **new** libraries have a verified group name, and that group name needs to be reverse-domain-based.  This phased change came into effect on 2021-04-18.
+
+The changes are designed to protect against Clojars being used in the following attack vectors:
 
 - shadowing a company-internal library name, causing the version published on Clojars to be used instead in some situations
 - shadowing a library name that is also published to Maven Central or another public repository (Clojars already has checks in place to prevent shadowing anything on Maven Central, but they are brittle and could be removed once verification is in place)
 - "typo-squatting" - a library that is named very similarly to one published elsewhere; designed to capture cases where a developer makes a typo in the dependency specification
-
-The schedule for releasing this change should allow enough time for us to get the Clojars changes in place and to communicate the changes throughout the community:
-
-- **2021-02-28**: 
-  - `net.clojars.<clojars-username>`/`org.clojars.<clojars-username>` groups are already verified for all existing and future users (see below for details)
-  - the Clojars admins can start processing any manual verification requests (see below for details)
-  - **creating new non-verified groups and creating new libraries in non-verified groups is still allowed**
-- **2021-03-07**: **DONE**
-  - `com.github.<github-username>` and `io.github.<github-username>` groups will be verified automatically when when you log in via GitHub
-- **2021-03-21**: **DONE**
-  - login via GitLab will be released
-  - `com.gitlab.<gitlab-username>` and `io.gitlab.<gitlab-username>` groups verified automatically when you login via GitLab
-- **2021-04-18**: **DONE** 
-  - **creating new non-verified groups and creating new libraries in non-verified groups will be disabled**
 
 [2]: https://medium.com/@alex.birsan/dependency-confusion-4a5d60fec610
 
@@ -82,9 +70,23 @@ Great question! You can help by:
 - bringing any community documentation that needs to be updated to our attention, or updating it yourself
 - sharing this information throughout the community
 
-## Implementation
+### When were the verified group name changes implemented?
 
-The plan to implement these changes is being tracked in [this project](https://github.com/clojars/clojars-web/projects/1) if you are interested following along.
+The schedule for releasing this change was designed to allow enough time for us to get the Clojars changes in place and to communicate the changes throughout the community:
+
+- **2021-02-28**: 
+  - `net.clojars.<clojars-username>`/`org.clojars.<clojars-username>` groups are already verified for all existing and future users (see below for details)
+  - the Clojars admins can start processing any manual verification requests (see below for details)
+  - **creating new non-verified groups and creating new libraries in non-verified groups is still allowed**
+- **2021-03-07**: **DONE**
+  - `com.github.<github-username>` and `io.github.<github-username>` groups will be verified automatically when when you log in via GitHub
+- **2021-03-21**: **DONE**
+  - login via GitLab will be released
+  - `com.gitlab.<gitlab-username>` and `io.gitlab.<gitlab-username>` groups verified automatically when you login via GitLab
+- **2021-04-18**: **DONE** 
+  - **creating new non-verified groups and creating new libraries in non-verified groups will be disabled**
+
+The plan to implement these changes was tracked in [this project](https://github.com/clojars/clojars-web/projects/1).
 
 ## Discussion/feedback
 
