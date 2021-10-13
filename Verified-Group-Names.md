@@ -1,4 +1,4 @@
-In light of the [recent announcement][2] of a method to inject libraries into internal builds by shadowing internal names (aka 'Dependency Confusion'), we have decided to take steps to make Clojars more secure. Clojars now requires that all **new** libraries have a verified group name, and that group name needs to be reverse-domain-based.  This phased change came into effect on 2021-04-18.
+In light of the [recent announcement][2] of a method to inject libraries into internal builds by shadowing internal names (aka 'Dependency Confusion'), we have decided to take steps to make Clojars more secure. Clojars now requires that all **new** libraries have a verified group name, and that group name needs to be reverse-domain-based.  The final phase of [these scheduled changes](https://github.com/clojars/clojars-web/wiki/Verified-Group-Names#when-were-the-verified-group-name-changes-implemented) came into effect on 2021-04-18.
 
 The changes are designed to protect against Clojars being used in the following attack vectors:
 
