@@ -31,7 +31,7 @@ If you aren't using one of the auto-verified group names above, you will need to
 
 If the group name matches a GitHub/GitLab organization name (`com.github.<org>`/`com.gitlab.<org>`/`io.github.<org>`/`io.gitlab.<org>`), then we'll ask you to create a public repository with a specific name under that organization to prove ownership.
 
-If the group name is some other reverse-domain-based name, we'll ask you to create a TXT DNS record under that domain (or some alternate method) to prove ownership.
+If the group name is some other reverse-domain-based name, we'll ask you to create a TXT DNS record under that domain containing `clojars \<your clojars username>` to prove ownership.
 
 If the group name isn't reverse-domain-based, it won't be verified.
 
