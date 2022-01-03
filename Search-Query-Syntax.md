@@ -8,7 +8,6 @@ The following fields (with examples) are searchable using the `field-name:search
 
 * `group-id` - [`group-id:com.cemerick`](https://clojars.org/search?q=group-id%3Acom.cemerick)
 * `artifact-id` - [`artifact-id:clj*`](https://clojars.org/search?q=artifact-id%3Aclj*)
-* `version` - [`version:0.*`](https://clojars.org/search?q=version%3A0.*)
 * `description` - the description pulled from the pom: [`description:useful`](https://clojars.org/search?q=description%3Auseful)
 * `licenses` - a concatenation of any licenses listed in the pom: [`licenses:mit`](https://clojars.org/search?q=licenses%3Amit)
 * `url` - the homepage listed in the pom: [`url:gitlab.com`](https://clojars.org/search?q=url%3Agitlab.com)
