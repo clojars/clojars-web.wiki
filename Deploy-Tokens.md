@@ -14,6 +14,14 @@ By default, a deploy token can be used to deploy any artifact your user account 
 
 **Note**: you can't create a token that is scoped to a group or artifact before that group or artifact exists on Clojars - you will need to deploy with an unscoped token first to create the group & artifact.
 
+### Single Use
+
+By default, a deploy token can be used any number of times. You have the option at creation time to mark the token as single-use. A single-use token can be used to deploy only one version of a project.
+
+### Expiration
+
+By default, a deploy token never expires. You have the option to set an expiration time at creation time. After that time has passed, the deploy token can no longer be used.
+
 ### Disabling
 
 Tokens can be disabled on the token management page. Once disabled, a token cannot be re-enabled. 
