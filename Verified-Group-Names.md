@@ -41,6 +41,12 @@ If this is a new group (no libraries have yet been released to it), you will nee
 
 [4]: https://github.com/clojars/administration/issues/new?template=group_verification.md
 
+### Can I verify a sub-domain-based group of an already verified group?
+
+Yes. If you want to use a group that is based on a sub-domain, you just need to verify the base domain. You can then request verification of any sub-domain group by [filing an issue](https://github.com/clojars/administration/issues/new?assignees=&labels=&template=group_verification.md) and requesting the group; there is no additional verification step since the base domain is already verified. The sub-domain doesn't have to actually exist in DNS. The new group will initially have one member, and that will be the account that verified the base domain.
+
+For example, if you have already verified `org.tcrawley`, you can request `org.tcrawley.awesome-sauce`, and it will be verified without any additional proof. As another example, if you already verified `com.github.tobias`, you can use the same process above to verify `com.github.tobias.awesome-sauce`. 
+ 
 ### How does this impact existing libraries published to Clojars?
 
 This won't have an impact on releasing new versions of existing libraries; the group does not need to be verified for new versions. These changes only impact new libraries.
