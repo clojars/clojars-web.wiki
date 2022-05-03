@@ -41,6 +41,11 @@ bc. <project>
     <version>1.0</version>
 </project>
 
+h3. Creating/verifying sub-domain groups
+
+If you want to use a group that is based on a sub-domain, you just need to verify the base domain. You can then request verification of any sub-domain group by "filing an issue":https://github.com/clojars/administration/issues/new?assignees=&labels=&template=group_verification.md and requesting the group; there is no additional verification step since the base domain is already verified. The sub-domain doesn't have to actually exist in DNS. The new group will initially have one member, and that will be the account that verified the base domain.
+
+For example, if you have already verified <code>org.tcrawley</code>, you can request <code>org.tcrawley.awesome-sauce</code>, and it will be verified without any additional proof. As another example, if you already verified <code>com.github.tobias</code>, you can use the same process above to verify <code>com.github.tobias.awesome-sauce</code>. 
 
 h2. Adding members to a group
 
