@@ -4,19 +4,27 @@ By convention the Maven community uses a reversed domain name (like __org.apache
 
 h2. Canonical group
 
-A canonical group is for the main, official version of a project.  
+A canonical group is for the main, official version of a project.
 
 h2. Personal groups
 
 Each user automatically gets their own verified groups named <code>org.clojars.username</code> and <code>net.clojars.username</code>. The <code>org</code> groups have historically been used to hold things like throwaway alpha versions and forks of other projects, but the <code>net</code> groups don't have that history. You are free to use either group as you like.
 
-If you have a GitHub or GitLab.com account, you can "log in via GitHub or GitLab.com":https://clojars.org/login. Doing so will create additional verified groups for you to use for your projects (<code>com.github.clojars-username</code> & <code>io.github.clojars-username</code> or <code>com.gitlab.clojars-username</code> & <code>io.gitlab.clojars-username</code>, respectively). 
+If you have a GitHub or GitLab.com account, you can "log in via GitHub or GitLab.com":https://clojars.org/login. Doing so will create additional verified groups for you to use for your projects (<code>com.github.clojars-username</code> & <code>io.github.clojars-username</code> or <code>com.gitlab.clojars-username</code> & <code>io.gitlab.clojars-username</code>, respectively).
 
 h2. Creating a group
 
-In order to use a new group, you have to verify it first, and it has to either be a reverse domain name, or an organisation you control on your githost (either github or gitlab) i.e. either <code>com.github.github-organisation</code>, <code>io.github.github-organisation</code>, or <code>com.gitlab.gitlab-organisation</code>, <code>io.gitlab.gitlab-organisation</code> respectively . 
+In order to use a new group, you have to verify it first, and it has to either be a reverse domain name, or an organisation you control on your githost (either github or gitlab) i.e. either <code>com.github.github-organisation</code>, <code>io.github.github-organisation</code>, or <code>com.gitlab.gitlab-organisation</code>, <code>io.gitlab.gitlab-organisation</code> respectively .
 
-You can verify either of these by "filing a support request with the Clojars administrators":https://github.com/clojars/administration/issues/new/choose and using either a DNS <code>TXT</code> record to verify you have rights to use the domain as a group, or in the case of a githost  organisation creating a public repository in that organisation with the name <code>clojars-[your-clojars-username]</code>.
+You can verify either of these by creating either a DNS <code>TXT</code> record
+to verify you have rights to use the domain as a group, or in the case of a
+githost organisation creating a public repository in that organisation with the
+name <code>clojars-[your-clojars-username]</code>. You can then use the
+"self-service verification page on Clojars":https://clojars.org/verify/group to
+verify the group based on this information. Please "file a support request with
+the Clojars
+administrators":https://github.com/clojars/administration/issues/new/choose if
+you have any issues with this process.
 
 See "Verified-Group-Names":Verified-Group-Names for the rationale behind this requirement. If you don't have a domain name or githost organisation you can use for a group, feel free to use one of the auto-created groups outlined above.
 
@@ -45,7 +53,7 @@ h3. Creating/verifying sub-domain groups
 
 If you want to use a group that is based on a sub-domain, you just need to verify the base domain. You can then request verification of any sub-domain group by "filing an issue":https://github.com/clojars/administration/issues/new?assignees=&labels=&template=group_verification.md and requesting the group; there is no additional verification step since the base domain is already verified. The sub-domain doesn't have to actually exist in DNS. The new group will initially have one member, and that will be the account that verified the base domain.
 
-For example, if you have already verified <code>org.tcrawley</code>, you can request <code>org.tcrawley.awesome-sauce</code>, and it will be verified without any additional proof. As another example, if you already verified <code>com.github.tobias</code>, you can use the same process above to verify <code>com.github.tobias.awesome-sauce</code>. 
+For example, if you have already verified <code>org.tcrawley</code>, you can request <code>org.tcrawley.awesome-sauce</code>, and it will be verified without any additional proof. As another example, if you already verified <code>com.github.tobias</code>, you can use the same process above to verify <code>com.github.tobias.awesome-sauce</code>.
 
 h2. Adding members to a group
 
