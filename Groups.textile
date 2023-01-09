@@ -16,15 +16,7 @@ h2. Creating a group
 
 In order to use a new group, you have to verify it first, and it has to either be a reverse domain name, or an organisation you control on your githost (either github or gitlab) i.e. either <code>com.github.github-organisation</code>, <code>io.github.github-organisation</code>, or <code>com.gitlab.gitlab-organisation</code>, <code>io.gitlab.gitlab-organisation</code> respectively .
 
-You can verify either of these by creating either a DNS <code>TXT</code> record
-to verify you have rights to use the domain as a group, or in the case of a
-githost organisation creating a public repository in that organisation with the
-name <code>clojars-[your-clojars-username]</code>. You can then use the
-"self-service verification page on Clojars":https://clojars.org/verify/group to
-verify the group based on this information. Please "file a support request with
-the Clojars
-administrators":https://github.com/clojars/administration/issues/new/choose if
-you have any issues with this process.
+You can verify either of these by creating either a DNS <code>TXT</code> record to verify you have rights to use the domain as a group, or in the case of a githost organisation creating a public repository in that organisation with the name <code>clojars-[your-clojars-username]</code>. You can then use the "self-service verification page on Clojars":https://clojars.org/verify/group to verify the group based on this information. Please "file a support request with the Clojars administrators":https://github.com/clojars/administration/issues/new/choose if you have any issues with this process.
 
 See "Verified-Group-Names":Verified-Group-Names for the rationale behind this requirement. If you don't have a domain name or githost organisation you can use for a group, feel free to use one of the auto-created groups outlined above.
 
