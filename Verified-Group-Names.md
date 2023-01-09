@@ -27,23 +27,20 @@ No, you have quite a few automatically verified options if you don't have a doma
 
 ### How do I verify a group name?
 
-If you aren't using one of the auto-verified group names above, you will need to [open a verification request][4] with the Clojars staff. 
+If the group name matches a github/gitlab organisation name (`com.github.<org>`/`com.gitlab.<org>`/`io.github.<org>`/`io.gitlab.<org>`) you will need to prove your clojars user has sufficient priveleges in your githost's organisation.  To do this need to create an empty public repository in your github/gitlab organisation with the following name pattern `clojars-<your-clojars-username>` and use the [self-service verification page on Clojars][4] to verify the group based on this information. Please [file a support request on our clojars-administration repo][5] if you have any issues with this process.
 
-If the group name matches a GitHub/GitLab organization name (`com.github.<org>`/`com.gitlab.<org>`/`io.github.<org>`/`io.gitlab.<org>`), then we'll ask you to create a public repository with a specific name under that organization to prove ownership.
-
-If the group name is some other reverse-domain-based name, we'll ask you to create a TXT DNS record under that domain containing `clojars <your clojars username>` to prove ownership.
+If the group name is some other reverse-domain-based name, please create a TXT DNS record under that domain containing `clojars <your clojars username>` to prove ownership, then use the [self-service verification page on Clojars][4] to verify the group based on this information. Please [file a support request on our clojars-administration repo][5] if you have any issues with this process.
 
 If the group name isn't reverse-domain-based, it won't be verified.
 
-If the group name is a github/gitlab organisation name you will need to prove your clojars user has sufficient priveleges in your git hosts organisation.  To do this need to create an empty public repository in your github/gitlab organisation with the following name pattern `clojars-<your-clojars-username>` and notify us by [filing a group verification support issue on our clojars-administration repo](https://github.com/clojars/administration/issues/new/choose).
-
 If this is a new group (no libraries have yet been released to it), you will need to verify it before deploying the library after 2021-04-18.
 
-[4]: https://github.com/clojars/administration/issues/new?template=group_verification.md
+[4]: https://clojars.org/verify/group 
+[5]: https://github.com/clojars/administration/issues/new/choose
 
 ### Can I verify a sub-domain-based group of an already verified group?
 
-Yes. If you want to use a group that is based on a sub-domain, you just need to verify the base domain. You can then request verification of any sub-domain group by [filing an issue](https://github.com/clojars/administration/issues/new?assignees=&labels=&template=group_verification.md) and requesting the group; there is no additional verification step since the base domain is already verified. The sub-domain doesn't have to actually exist in DNS. The new group will initially have one member, and that will be the account that verified the base domain.
+Yes. If you want to use a group that is based on a sub-domain, you just need to verify the base domain. You can then just use the [self-service verification page on Clojars][4] to verify the group. Please [file a support request on our clojars-administration repo][5] if you have any issues with this process. The sub-domain doesn't have to actually exist in DNS. The new group will initially have one member, and that will be the account that verified the base domain.
 
 For example, if you have already verified `org.tcrawley`, you can request `org.tcrawley.awesome-sauce`, and it will be verified without any additional proof. As another example, if you already verified `com.github.tobias`, you can use the same process above to verify `com.github.tobias.awesome-sauce`. 
  
@@ -86,14 +83,16 @@ The schedule for releasing this change was designed to allow enough time for us 
   - `net.clojars.<clojars-username>`/`org.clojars.<clojars-username>` groups are already verified for all existing and future users (see below for details)
   - the Clojars admins can start processing any manual verification requests (see below for details)
   - **creating new non-verified groups and creating new libraries in non-verified groups is still allowed**
-- **2021-03-07**: **DONE**
+- **2021-03-07**:
   - `com.github.<github-username>` and `io.github.<github-username>` groups will be verified automatically when when you log in via GitHub
-- **2021-03-21**: **DONE**
+- **2021-03-21**:
   - login via GitLab will be released
   - `com.gitlab.<gitlab-username>` and `io.gitlab.<gitlab-username>` groups verified automatically when you login via GitLab
-- **2021-04-18**: **DONE** 
+- **2021-04-18**:
   - **creating new non-verified groups and creating new libraries in non-verified groups will be disabled**
-
+- **2023-01-09**:
+  - group verification is now [self-service within Clojars][4]
+  
 The plan to implement these changes was tracked in [this project](https://github.com/clojars/clojars-web/projects/1).
 
 ## Discussion/feedback
