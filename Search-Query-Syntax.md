@@ -1,6 +1,4 @@
-Hi! Today I'll walk you through Lucene search engine syntax to make the best use of clojars website.
-
-We can see a search query as a bunch of terms and operators, let's explore several ways to use our search engine:
+We can see a search query as a bunch of terms and operators, let's explore several ways to use our Lucene search engine:
 
 ### Available fields
 
@@ -12,6 +10,8 @@ The following fields (with examples) are searchable using the `field-name:search
 * `licenses` - a concatenation of any licenses listed in the pom: [`licenses:mit`](https://clojars.org/search?q=licenses%3Amit)
 * `url` - the homepage listed in the pom: [`url:gitlab.com`](https://clojars.org/search?q=url%3Agitlab.com)
 * `at` - the time the release was created. Times are best queried as ranges, either using the default Lucene syntax of specifying epoch times: [`at:[1515200516 TO 1515274516]`](https://clojars.org/search?q=at%3A%5B1515200516+TO+1515274516%5D) or as ISO-8601 datetime strings (a Clojars extension to Lucene's search syntax): [`at:[2017-12-24T00:00:00Z TO 2018-01-01T00:00:00Z]`](https://clojars.org/search?q=at%3A%5B2017-12-24T00%3A00%3A00Z+TO+2018-01-01T00%3A00%3A00Z%5D)
+
+As a convenience, the search API will expand `foo/bar` to `group-id:foo AND artifact-id:bar`. If you want to match `foo/bar` exactly, provide it as a quoted phrase (`"foo/bar"`).
 
 ### Terms
 There are 2 types of terms:
