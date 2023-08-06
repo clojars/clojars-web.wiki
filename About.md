@@ -56,6 +56,28 @@ Once a non-SNAPSHOT version has been deployed, it is immutable (barring a valid 
 
 See the [mailing list discussion](https://groups.google.com/d/msg/clojars-maintainers/y5z8mjZkcNc/E8_GFFCMCGkJ) for more details.
 
+### Where does Clojars get VCS host information from?
+
+Clojars attempts to show links to the VCS host in two places on a project page:
+* A link to the repository in the top left
+* A link to the git tree for release in the top right 
+
+Both of these values are derived from the [`<scm>` element in the POM file](https://maven.apache.org/pom.html#SCM). The repository link comes from the `<url>` element within `<scm>`, and the git tree link uses that url along with the value from the `<tag>` element (note that `tag` is a bit of a misnomer; the tag can be a git tag or a SHA).  
+
+For example, an SCM block like:
+
+```xml
+<scm>
+  <url>https://github.com/clojars/clojars-web/</url>
+  <tag>f5480c4f964010a12dfbba5394ac413634c868c5</tag>
+</scm>
+```
+
+Would result in Clojars using a repository url of `https://github.com/clojars/clojars-web/` and a git tree url of `https://github.com/clojars/clojars-web/tree/f5480c4f964010a12dfbba5394ac413634c868c5`.
+
+Note that the url and tag values must not have any maven template replacement (example: `"https://github.com/clojars/${project.artifactId}"`)  or shell escapes (example: `$(git rev-parse HEAD)`) in them, since Clojars does not process any of these directives. Values that have these directives will just be ignored and not displayed.
+
+
 ### What do I do if someone's taken my group name?
 
 Firstly, try to contact them.  Most of the time it's someone honestly trying to be helpful by deploying a project to a repository when there has been no official effort to do so.  We encourage people to perform third-party packaging under a org.clojars.username group name precisely to avoid this situation but it's not possible for us to enforce it.  If you're unable to find any contact details [[contact|Contact]] the caretakers and we'll forward your message to the email address the user registered with.
