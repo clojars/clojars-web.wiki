@@ -52,7 +52,7 @@ This won't have an impact on releasing new versions of existing libraries; the g
 
 No; existing libraries can continue to release new versions under their existing names and be referred to by their existing names.
 
-In fact. we recommend that you **do not** release new versions of existing libraries under a new group name, since that can lead to two versions of your library on a project's classpath if one (or both) of them are brought in transitively. This happens because the dependency resolution logic uses the group + artifact name to find and remove duplicate dependencies, and has no way to detect that `foo/bar` and `com.foo/bar` are ]really the same library. See [this discussion](https://github.com/clojars/clojars-web/discussions/870) for a deeper explanation. 
+In fact. we recommend that you **do not** release new versions of existing libraries under a new group name, since that can lead to two versions of your library on a project's classpath if one (or both) of them are brought in transitively. This happens because the dependency resolution logic uses the group + artifact name to find and remove duplicate dependencies, and has no way to detect that `foo/bar` and `com.foo/bar` are really the same library. See [this discussion](https://github.com/clojars/clojars-web/discussions/870) for a deeper explanation. 
 
 ### Does this impact how Clojure namespaces have to be named within libraries?
 
