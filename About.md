@@ -38,6 +38,16 @@ For example in a Markdown README.md use this:
 
 ![](https://clojars.org/compojure/latest-version.svg)
 
+### Can I require group members to have MFA (two-factor auth) enabled to deploy?
+
+COMING SOON! 
+
+Yes, you can control this by visiting the page for the group when logged in to Clojars as a group administrator. If active, a group member will get the following message if they try to deploy and don't have two-factor auth active on their account:
+
+```
+The group '<groupname>' requires you to have two-factor auth enabled to deploy.
+```
+
 ### What is the legal format for a group or project name?
 
 Project and group names must consist solely of ASCII lowercase letters, numbers, hyphens, and underscores, and are checked against `#"^[a-z0-9_.-]+$"`. This is at least as restrictive the standard [Maven naming conventions](https://maven.apache.org/guides/mini/guide-naming-conventions.html), but is tighter to support a wide range of tooling and to support non-Unicode systems.
