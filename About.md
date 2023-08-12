@@ -40,8 +40,6 @@ For example in a Markdown README.md use this:
 
 ### Can I require group members to have MFA (two-factor auth) enabled to deploy?
 
-COMING SOON! 
-
 Yes, you can control this by visiting the page for the group when logged in to Clojars as a group administrator. If active, a group member will get the following message if they try to deploy and don't have two-factor auth active on their account:
 
 ```
