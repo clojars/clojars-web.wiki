@@ -59,10 +59,30 @@ When you deploy to clojars, the deployment must pass a set of validations before
 
 * a pom file was uploaded
 * the pom parses successfully (is readable)
+* the pom includes at least one license (see below)
 * the group, name, and version are of a valid format
-* the group, name, and version  values in the pom match those in the url
+* the group, name, and version values in the pom match those in the url
 * the group and name don't already exist on [Maven Central](https://search.maven.org/)
 * this isn't a redeploy of a non-SNAPSHOT version 
 * a jar was uploaded if the pom packaging is jar 
 * the provided checksums match the artifacts
 * if any signature is uploaded, then every artifact has a signature
+
+## Licenses
+
+Clojars requires new projects and projects that provided a license in the prior version to include a license in the pom file. Clojars is a repository for open source software, and including the license in the pom allows consumers of your project to audit licensing with existing tooling.
+
+The license block takes the form of (see the official [Maven documentation](https://maven.apache.org/pom.html#Licenses) for more details):
+
+```xml
+licenses>
+  <license>
+    <name>Apache-2.0</name>
+    <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
+  </license>
+</licenses>
+```
+
+Note that if you use [`lein`](https://leiningen.org/) or [`clj-new`](https://github.com/seancorfield/clj-new), a pom with an appropriate license block will be generated for you by default.
+
+**This requirement will be extended to _all_ releases on or after 2024-01-01, not just new projects or projects that had a version with the previous release.**
