@@ -83,6 +83,6 @@ licenses>
 </licenses>
 ```
 
-Note that if you use [`lein`](https://leiningen.org/) or [`clj-new`](https://github.com/seancorfield/clj-new), a pom with an appropriate license block will be generated for you by default.
+Note that if you use [`lein`](https://leiningen.org/) or [`deps-new`](https://github.com/seancorfield/deps-new), a pom with an appropriate license block will be generated for you by default.
 
 **This requirement will be extended to _all_ releases on or after 2024-01-01, not just new projects or projects that had a version with the previous release.**
