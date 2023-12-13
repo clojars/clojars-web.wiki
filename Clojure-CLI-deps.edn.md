@@ -6,10 +6,10 @@ In order to publish a library to Clojars, you need a JAR file and a `pom.xml` fi
 
 The CLI can create a minimal `pom.xml` file for your project using the `clojure -Spom` command. It will "guess" the group and artifact IDs, based on your project's directory name, and it will use a default version, but it will ensure the `dependencies` section in the `pom.xml` file matches your `deps.edn` file. You will generally need to edit `pom.xml` manually to set the group, artifact, and version appropriately.
 
-There are several tools for building JAR files -- see the community tools page linked above -- but [`depstar`](https://github.com/seancorfield/depstar) seems to be the most popular and it is easy to work with. Assuming you have added a `:jar` alias to your `deps.edn` file per `depstar`'s README, you should be able to produce a JAR file with this command:
+To build a JAR file, the standard way is to use [`tools.build`](https://clojure.org/guides/tools_build). If you have a `build.clj` file like the example at `tools.build`, you should be able to produce a JAR file with this command:
 
 ```bash
-clojure -X:jar :jar MyProject.jar
+clj -T:build jar
 ```
 
 The final step is to deploy your JAR file to Clojars, for which you can either use Maven (as described on the [Deploying](https://github.com/clojars/clojars-web/wiki/Pushing#maven) page) or a tool like [`deps-deploy`](https://github.com/slipset/deps-deploy):
