@@ -85,4 +85,4 @@ licenses>
 
 Note that if you use [`lein`](https://leiningen.org/) or [`deps-new`](https://github.com/seancorfield/deps-new), a pom with an appropriate license block will be generated for you by default.
 
-If you are using [`clojure/tools.build`](https://clojure.org/guides/tools_build), the [`write-pom`](https://clojure.org/guides/tools_build#_source_library_jar_build) function can also generate a pom for you. See [this example](https://github.com/seancorfield/next-jdbc/blob/2b7f25ac785a4d420136bcf0a15a18c30634bc16/build.clj#L35-L60) from [next-jdbc](https://github.com/seancorfield/next-jdbc).
+If you are using [`clojure/tools.build`](https://clojure.org/guides/tools_build), the [`write-pom`](https://clojure.org/guides/tools_build#_source_library_jar_build) function can also generate a pom for you. See the [Clojure Guide](https://clojure-doc.org/articles/cookbooks/cli_build_projects/#the-generated-pomxml-file) for `tools.build` or [this example](https://github.com/seancorfield/next-jdbc/blob/2b7f25ac785a4d420136bcf0a15a18c30634bc16/build.clj#L35-L60) from [next-jdbc](https://github.com/seancorfield/next-jdbc).
