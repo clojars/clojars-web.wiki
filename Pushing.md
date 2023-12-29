@@ -70,7 +70,7 @@ When you deploy to clojars, the deployment must pass a set of validations before
 
 ## Licenses
 
-Clojars requires new projects and projects that provided a license in the prior version to include a license in the pom file. Clojars is a repository for open source software, and including the license in the pom allows consumers of your project to audit licensing with existing tooling.
+Clojars requires projects to include a license in the pom file. Clojars is a repository for open source software, and including the license in the pom allows consumers of your project to audit licensing with existing tooling.
 
 The license block takes the form of (see the official [Maven documentation](https://maven.apache.org/pom.html#Licenses) for more details):
 
@@ -85,4 +85,4 @@ licenses>
 
 Note that if you use [`lein`](https://leiningen.org/) or [`deps-new`](https://github.com/seancorfield/deps-new), a pom with an appropriate license block will be generated for you by default.
 
-**This requirement will be extended to _all_ releases on or after 2024-01-01, not just new projects or projects that had a version with the previous release.**
+If you are using [`clojure/tools.build`](https://clojure.org/guides/tools_build), the [`write-pom`](https://clojure.org/guides/tools_build#_source_library_jar_build) function can also generate a pom for you. See [this example](https://github.com/seancorfield/next-jdbc/blob/2b7f25ac785a4d420136bcf0a15a18c30634bc16/build.clj#L35-L60) from [next-jdbc](https://github.com/seancorfield/next-jdbc).
