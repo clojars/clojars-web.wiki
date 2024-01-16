@@ -75,7 +75,7 @@ Clojars requires projects to include a license in the pom file. Clojars is a rep
 The license block takes the form of (see the official [Maven documentation](https://maven.apache.org/pom.html#Licenses) for more details):
 
 ```xml
-licenses>
+<licenses>
   <license>
     <name>Apache-2.0</name>
     <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
