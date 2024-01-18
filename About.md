@@ -85,6 +85,27 @@ Would result in Clojars using a repository url of `https://github.com/clojars/cl
 
 Note that the url and tag values must not have any maven template replacement (example: `"https://github.com/clojars/${project.artifactId}"`)  or shell escapes (example: `$(git rev-parse HEAD)`) in them, since Clojars does not process any of these directives. Values that have these directives will just be ignored and not displayed.
 
+You can add an SCM block to the generated pom.xml in your chosen build tool:
+
+#### Adding VCS host information in Leiningen
+
+Leiningen has built-in support for extracting VCS host information for Git repositories. As long as the project lies at the root of the repository, the current commit hash and URL to the `origin` remote will be added automatically to the POM. However, if for some reason your project is set up differently, you may need to add some configuration:
+
+```clojure
+:scm {
+  ; If your remote is not called origin, both of the following will need to be set
+  :name "git" 
+  :url "https://example.com/user/repo"
+
+  ; Set this to override the tag set automatically
+  :tag "fedcba098765"
+
+  ; Set this if the repo root directory is not the project directory
+  :dir ".."
+}
+```
+
+Run `lein pom` to output a POM and test your settings.
 
 ### What do I do if someone's taken my group name?
 
