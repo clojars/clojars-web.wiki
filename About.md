@@ -11,7 +11,7 @@ We will delete JARs for two reasons:
 * There is a security vulnerability in a published JAR, i.e. malicious code
 * Private credentials or code have been published
 
-Deletion of entire projects or particular versions is discouraged as you will break anyone's build that depends on the project or version. There is also a cost associated with deletion, as it requires an admin's time. If you absolutely must remove it [open an issue](hhttps://github.com/clojars/administration/issues/new?template=deletion.md) against the Clojars Administration GitHub repo. If you need it done privately [contact the server caretakers](Contact). Before doing so, push a new revision with "Delete me" in the description in order to prove you're the owner of the project. We try to respond promptly to delete requests, but note that there may be a delay of several days if the request isn't security related. 
+Deletion of entire projects or particular versions is discouraged as you will break anyone's build that depends on the project or version. There is also a cost associated with deletion, as it requires an admin's time. If you absolutely must remove it [open an issue](https://github.com/clojars/administration/issues/new?template=deletion.md) against the Clojars Administration GitHub repo. If you need it done privately [contact the server caretakers](Contact). Before doing so, push a new revision with "Delete me" in the description in order to prove you're the owner of the project. We try to respond promptly to delete requests, but note that there may be a delay of several days if the request isn't security related. 
 
 If you just want to mark your project deprecated push a new version with the prefix "DEPRECATED: " in the description in your project.clj or POM.
 
