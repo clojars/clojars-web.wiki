@@ -43,6 +43,7 @@ Example: <https://clojars.org/api/artifacts/leiningen>
 
 Example: <https://clojars.org/api/artifacts/cljsjs/react>
 
+<a name="release-feed"></a>
 ### Release feed: `https://clojars.org/api/release-feed?from=yyyy-MM-ddTHH:mm:ssZ`
 
 Returns a page (up to 500 results) of releases after the given timestamp. Each response inclues a `next` parameter, which is a URI fragment that can be used to get the next page. 
