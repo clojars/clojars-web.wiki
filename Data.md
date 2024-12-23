@@ -24,24 +24,56 @@ curl -H "Accept: application/edn" https://clojars.org/api/groups/cljsjs
 
 ## Endpoints
 
+Note that the download counts provided by the API are calculated once
+daily, at 07:00 UTC.
+
 ### User: `https://clojars.org/api/users/{{user}}`
 
-<https://clojars.org/api/users/deraen>
+Example: <https://clojars.org/api/users/deraen>
 
 ### Group's artifacts: `https://clojars.org/api/groups/{{group_name}}`
 
-<https://clojars.org/api/groups/cljsjs>
+Example: <https://clojars.org/api/groups/cljsjs>
 
 ### Artifact: `https://clojars.org/api/artifacts/{{artifact_name}}`
 
-<https://clojars.org/api/artifacts/leiningen>
+Example: <https://clojars.org/api/artifacts/leiningen>
 
 ### Artifact: `https://clojars.org/api/artifacts/{{group_name}}/{{artifact_name}}`
 
-<https://clojars.org/api/artifacts/cljsjs/react>
+Example: <https://clojars.org/api/artifacts/cljsjs/react>
 
-Note that the download counts provided by the API are calculated once
-daily, at 07:00 UTC.
+### Release feed: `https://clojars.org/api/release-feed?from=yyyy-MM-ddTHH:mm:ssZ`
+
+Returns a page (up to 500 results) of releases after the given timestamp. Each response inclues a `next` parameter, which is a URI fragment that can be used to get the next page. 
+
+If you are paging through the results, you should not consider a response with less than 500 results to be the last page, as a page can be smaller than 500 to avoid the page boundary falling in a millisecond where there are multiple releases (resulting in releases dropped from the feed). If paging through results, you should continue until you get an empty `releases` array.
+
+You can store the `next` value from that last response, and use it in the future to continue paging subsequent releases.
+
+Example: <https://clojars.org/api/release-feed?from=2024-12-22T12:00:00Z>
+
+The response has the form:
+```json
+{
+  "next": "/api/release-feed?from=2024-12-23T10:04:44.520Z",
+  "releases": [
+    {
+      "artifact_id": "cognitect-http-client",
+      "group_id": "org.tcrawley",
+      "released_at": "2024-12-22T15:09:42.491Z",
+      "version": "1.11.130"
+    },
+    {
+      "artifact_id": "next.jdbc",
+      "group_id": "com.github.seancorfield",
+      "released_at": "2024-12-22T18:42:28.598Z",
+      "version": "1.3.999-SNAPSHOT"
+    },
+    ...
+  ]
+}
+```
 
 # JSON search results
 
