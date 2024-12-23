@@ -121,9 +121,7 @@ for more about how to use this.
 
 # Download stats
 
-Daily download stats are calculated and stored at
-
-"https://repo.clojars.org/stats/downloads-yyyyMMdd.edn"
+Daily download stats are calculated and stored at `https://repo.clojars.org/stats/downloads-yyyyMMdd.edn`.
 
 There is a combined file of downloads for all time at
 
