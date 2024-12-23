@@ -4,21 +4,23 @@ Clojars provides a couple of data feeds which you might find useful.
 
 Restful API provides few endpoints which can be used to retrieve data
 for users, groups and artifacts. The API supports multiple output
-formats which can be selected using request's
-[Accept-header](http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html#sec14.1).
+formats which can be selected using the request's
+[Accept-header](https://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html#sec14.1).
 
-Example:\
-`<code>`{=html}curl -H "Accept: application/edn"
-https://clojars.org/api/groups/cljsjs`</code>`{=html}
+Example:
+
+```sh
+curl -H "Accept: application/edn" https://clojars.org/api/groups/cljsjs
+```
 
 ### Formats
 
-  Format           Content-type
-  ---------------- ---------------------------------------------------------
-  JSON (default)   `<code>`{=html}application/json`</code>`{=html}
-  EDN              `<code>`{=html}application/edn`</code>`{=html}
-  YAML             `<code>`{=html}application/x-yaml`</code>`{=html}
-  Transit          `<code>`{=html}application/transit+json`</code>`{=html}
+  | Format           | Content-type  |
+  | ---------------- | ------------------------------------------------------- |
+  | JSON (default)   | `application/json` |
+  | EDN              | `application/edn` |
+  | YAML             | `application/x-yaml` |
+  | Transit          | `application/transit+json` |
 
 ### Endpoints
 
@@ -65,39 +67,44 @@ and have only an `error` element
 
 ## List of POM files
 
-<http://clojars.org/repo/all-poms.txt>\
-http://clojars.org/repo/all-poms.txt.gz
+<https://repo.clojars.org/all-poms.txt>\
+https://repo.clojars.org/all-poms.txt.gz
 
 It looks like this:
 
-    <code>./compojure/compojure/0.3.2/compojure-0.3.2.pom
-    ./compojure/compojure/0.4.0-SNAPSHOT/compojure-0.4.0-20100308.145053-1.pom
-    ./compojure/compojure/0.4.0-SNAPSHOT/compojure-0.4.0-20100308.145053-2.pom
-    </code>
+```
+./compojure/compojure/0.3.2/compojure-0.3.2.pom
+./compojure/compojure/0.4.0-SNAPSHOT/compojure-0.4.0-20100308.145053-1.pom
+./compojure/compojure/0.4.0-SNAPSHOT/compojure-0.4.0-20100308.145053-2.pom
+```
 
 **This list is regenerated once per hour.**
 
 ## List of jars and versions (in Leiningen syntax)
 
-<http://clojars.org/repo/all-jars.clj>\
-http://clojars.org/repo/all-jars.clj.gz
+<https://repo.clojars.org/all-jars.clj>\
+https://repo.clojars.org/all-jars.clj.gz
 
 It looks like this:
 
-    <code>[compojure "0.3.2"]
-    [compojure "0.4.0-SNAPSHOT"]
-    [concurrent "1.3.4"]</code>
+```clojure 
+[compojure "0.3.2"]
+[compojure "0.4.0-SNAPSHOT"]
+[concurrent "1.3.4"]
+```
 
 **This list is regenerated once per hour.**
 
 ## Useful extracts from the POMs
 
-http://clojars.org/repo/feed.clj.gz
+https://repo.clojars.org/feed.clj.gz
 
 The format is Clojure maps, one per line. It looks like this:
 
-    <code>{:description "Swank server connecting Clojure to Emacs SLIME", :scm {:connection "scm:git:git://github.com/technomancy/swank-clojure.git", :developer-connection "scm:git:ssh://git@github.com/technomancy/swank-clojure.git", :tag "1e4a12001bb52c4341b9bfbe1d9439cf698bc1e1", :url "https://github.com/technomancy/swank-clojure"}, :homepage "http://github.com/technomancy/swank-clojure", :group-id "org.tcrawley", :artifact-id "swank-clojure", :url "http://github.com/technomancy/swank-clojure", :versions ["1.5.0-sd" "1.5.0-sd-SNAPSHOT"], :versions-meta [{:version "1.5.0-sd", :release-date #inst "2012-03-08T21:38:31.525000000-00:00", :scm-tag "1e4a12001bb52c4341b9bfbe1d9439cf698bc1e1"} {:version "1.5.0-sd-SNAPSHOT", :release-date #inst "2012-03-02T02:38:34.060000000-00:00", :scm-tag "c9a36c5910c00416e26c698b542b617ac5066ffb"}]}
-    {:description "TJP Extensions for Clojure", :scm {:connection "scm:git:git://github.com/timothypratley/tjpext.git", :developer-connection "scm:git:ssh://git@github.com/timothypratley/tjpext.git", :tag "0afe7de60218d2a7fbf5ddd510a3644350b06cf6", :url "http://github.com/timothypratley/tjpext"}, :group-id "tjpext", :artifact-id "tjpext", :versions ["1.0.0-SNAPSHOT"], :versions-meta [{:version "1.0.0-SNAPSHOT", :release-date #inst "2010-02-25T13:43:47.766000000-00:00", :scm-tag "0afe7de60218d2a7fbf5ddd510a3644350b06cf6"}]}</code>
+```clojure
+{:description "Swank server connecting Clojure to Emacs SLIME", :scm {:connection "scm:git:git://github.com/technomancy/swank-clojure.git", :developer-connection "scm:git:ssh://git@github.com/technomancy/swank-clojure.git", :tag "1e4a12001bb52c4341b9bfbe1d9439cf698bc1e1", :url "https://github.com/technomancy/swank-clojure"}, :homepage "https://github.com/technomancy/swank-clojure", :group-id "org.tcrawley", :artifact-id "swank-clojure", :url "https://github.com/technomancy/swank-clojure", :versions ["1.5.0-sd" "1.5.0-sd-SNAPSHOT"], :versions-meta [{:version "1.5.0-sd", :release-date #inst "2012-03-08T21:38:31.525000000-00:00", :scm-tag "1e4a12001bb52c4341b9bfbe1d9439cf698bc1e1"} {:version "1.5.0-sd-SNAPSHOT", :release-date #inst "2012-03-02T02:38:34.060000000-00:00", :scm-tag "c9a36c5910c00416e26c698b542b617ac5066ffb"}]}
+{:description "TJP Extensions for Clojure", :scm {:connection "scm:git:git://github.com/timothypratley/tjpext.git", :developer-connection "scm:git:ssh://git@github.com/timothypratley/tjpext.git", :tag "0afe7de60218d2a7fbf5ddd510a3644350b06cf6", :url "https://github.com/timothypratley/tjpext"}, :group-id "tjpext", :artifact-id "tjpext", :versions ["1.0.0-SNAPSHOT"], :versions-meta [{:version "1.0.0-SNAPSHOT", :release-date #inst "2010-02-25T13:43:47.766000000-00:00", :scm-tag "0afe7de60218d2a7fbf5ddd510a3644350b06cf6"}]}
+```
 
 **This list is regenerated once per hour.**
 
@@ -106,10 +113,10 @@ The format is Clojure maps, one per line. It looks like this:
 Generated by the Nexus Indexer. This should be usable by M2eclipse,
 Netbeans, Nexus etc for searching jars.
 
-<http://clojars.org/repo/.index/>
+<https://repo.clojars.org/.index/>
 
 See [Sonatype's blog
-post](http://www.sonatype.com/people/2009/06/nexus-indexer-api-part-2/)
+post](https://www.sonatype.com/people/2009/06/nexus-indexer-api-part-2/)
 for more about how to use this.
 
 ## Download stats
