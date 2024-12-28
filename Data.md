@@ -46,18 +46,18 @@ Example: <https://clojars.org/api/artifacts/cljsjs/react>
 <a name="release-feed"></a>
 ### Release feed: `https://clojars.org/api/release-feed?from=yyyy-MM-ddTHH:mm:ssZ`
 
-Returns a page (up to 500 results) of releases after the given timestamp. Each response inclues a `next` parameter, which is a URI fragment that can be used to get the next page. 
+Returns a page (up to 500 results) of releases after the given timestamp. Each response includes a `next_from` property, which is the timestamp that can be used to get the next page. 
 
 If you are paging through the results, you should not consider a response with less than 500 results to be the last page, as a page can be smaller than 500 to avoid the page boundary falling in a millisecond where there are multiple releases (resulting in releases dropped from the feed). If paging through results, you should continue until you get an empty `releases` array.
 
-You can store the `next` value from that last response, and use it in the future to continue paging subsequent releases.
+You can store the `next_from` value from that last response, and use it in the future to continue paging subsequent releases.
 
 Example: <https://clojars.org/api/release-feed?from=2024-12-22T12:00:00Z>
 
 The response has the form:
 ```json
 {
-  "next": "/api/release-feed?from=2024-12-23T10:04:44.520Z",
+  "next_from": "2024-12-23T10:04:44.520Z",
   "releases": [
     {
       "artifact_id": "cognitect-http-client",
