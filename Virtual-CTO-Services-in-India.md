@@ -1,2 +1,0 @@
-[Virtual CTO Services in London](https://www.checkmateq.com/virtual-cto-services) for technology strategy and product development best practices. Visit us to learn more about Virtual CTO Services. 
-![Virtual CTO Services in London](https://www.checkmateq.com/virtual-cto-services)
