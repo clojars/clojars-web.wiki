@@ -19,7 +19,7 @@ curl -H "Accept: application/edn" https://clojars.org/api/groups/cljsjs
   | ---------------- | ------------------------------------------------------- |
   | JSON (default)   | `application/json` |
   | EDN              | `application/edn` |
-  | YAML             | `application/x-yaml` |
+  | YAML             | `application/yaml` |
   | Transit          | `application/transit+json` |
 
 ## Endpoints
