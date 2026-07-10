@@ -12,9 +12,7 @@ If you want to get involved in the maintenance/development of Clojars, you can:
 * Take a look at the list of
   [open issues](https://github.com/ato/clojars-web/issues), and see if
   there are any you can implement or contribute to the
-  design/discussion. Issues that the administrators have decided to
-  consider are generally marked with the
-  [:ready](https://github.com/ato/clojars-web/labels/ready) tag.
+  design/discussion. 
 
   
 ## Donate Money
