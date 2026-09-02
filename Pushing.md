@@ -67,6 +67,7 @@ When you deploy to clojars, the deployment must pass a set of validations before
 * a jar was uploaded if the pom packaging is jar 
 * the provided checksums match the artifacts
 * if any signature is uploaded, then every artifact has a signature
+* no dependencies have [unstable versions](https://github.com/clojars/clojars-web/wiki/Unstable-Dependency-Versions) (unless this release is a SNAPSHOT)
 
 ## Licenses
 
