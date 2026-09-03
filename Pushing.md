@@ -57,17 +57,18 @@ See [[Deploy Tokens]].
 
 When you deploy to clojars, the deployment must pass a set of validations before being finalized to the repository. If any validations fail, the deployment will be rejected with an appropriate error message and nothing will be written to the repository. The following things are validated:
 
-* a pom file was uploaded
-* the pom parses successfully (is readable)
-* the pom includes at least one license (see below)
-* the group, name, and version are of a valid format
-* the group, name, and version values in the pom match those in the url
-* the group and name don't already exist on [Maven Central](https://search.maven.org/)
-* this isn't a redeploy of a non-SNAPSHOT version 
-* a jar was uploaded if the pom packaging is jar 
-* the provided checksums match the artifacts
-* if any signature is uploaded, then every artifact has a signature
-* no dependencies have [unstable versions](https://github.com/clojars/clojars-web/wiki/Unstable-Dependency-Versions) (unless this release is a SNAPSHOT)
+* A pom file was uploaded
+* The pom parses successfully (is readable)
+* The pom includes at least one license (see below)
+* If this is a new project, the group is a [verified group](https://github.com/clojars/clojars-web/wiki/Verified-Group-Names)
+* The group, name, and version are of a valid format
+* The group, name, and version values in the pom match those in the url
+* The group and name don't already exist on [Maven Central](https://search.maven.org/)
+* This isn't a redeploy of a non-SNAPSHOT version 
+* A jar was uploaded if the pom packaging is jar 
+* The provided checksums match the artifacts
+* If any signature is uploaded, then every artifact has a signature
+* No dependencies have [unstable versions](https://github.com/clojars/clojars-web/wiki/Unstable-Dependency-Versions) (unless this release is a SNAPSHOT)
 
 ## Licenses
 
